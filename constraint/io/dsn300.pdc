@@ -1,0 +1,4 @@
+set_iobank -bank_name Bank6 -vcci 1.80 -fixed true
+set_io -port_name {start} -pin_name {H23} -fixed true -DIRECTION INPUT -io_std {LVCMOS18} -RES_PULL None
+set_io -port_name {done} -pin_name {F22} -fixed true -DIRECTION OUTPUT -io_std {LVCMOS18} -RES_PULL None
+set_io -port_name {pass} -pin_name {B26} -fixed true -DIRECTION OUTPUT -io_std {LVCMOS18} -RES_PULL None

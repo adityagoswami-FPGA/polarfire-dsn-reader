@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PolarFire DSN Reader - Knowledge Base Draft</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#222;font:13.8px/1.55 Arial,Helvetica,sans-serif}
+main{max-width:900px;margin:32px auto;padding:0 22px 40px}h1{font-size:20px;line-height:1.35;margin:0 0 24px;font-weight:700}
+h2{font-size:17px;margin:30px 0 12px;padding-top:14px;border-top:1px solid #ddd}h3{font-size:15px;margin:26px 0 12px;font-weight:700}
+p{margin:12px 0}a{color:#0070d2;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}
+code{font:12px/1.5 Consolas,'Courier New',monospace;background:#f4f4f4;border-radius:2px;padding:1px 3px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;border:1px solid #ddd;padding:12px;margin:14px 0;font:12px/1.5 Consolas,'Courier New',monospace}
+pre code{background:none;padding:0}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:12.5px}th,td{border:1px solid #d8d8d8;padding:8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{background:#f3f3f3;font-weight:700}ul{padding-left:22px;margin:12px 0}li{margin:7px 0}img{display:block;max-width:100%;height:auto;margin:16px 0;border:1px solid #ddd}
+em{color:#555;font-size:12.5px}h1,h2,h3{break-after:avoid}tr,img{break-inside:avoid}thead{display:table-header-group}
+@media(max-width:600px){main{margin:20px auto;padding:0 14px 24px}h1{font-size:18px}table{font-size:11.5px}th,td{padding:5px}}
+@media print{main{max-width:none;margin:0;padding:0}body{font-size:10pt}h1{font-size:15pt}h2{font-size:13pt}h3{font-size:11.5pt}pre,code{font-size:9pt}a{color:#222}table{font-size:9pt}img{max-height:220mm;object-fit:contain}}
+</style></head><body><main><h1>How to Read the 128-bit Device Serial Number of a PolarFire FPGA Using Libero SoC and SmartDebug</h1>
+<p><strong>Publication Status:</strong> KB draft for technical review. Not published.</p>
+<p><strong>Article Number:</strong> To be assigned.</p>
+<p><strong>Title:</strong> How to Read the 128-bit Device Serial Number of a PolarFire FPGA Using Libero SoC and SmartDebug</p>
+<p><strong>Article URL:</strong> To be assigned after publication.</p>
+<p><strong>URL Name:</strong> How-to-Read-the-128-bit-Device-Serial-Number-of-a-PolarFire-FPGA-Using-Libero-SoC-and-SmartDebug</p>
+<p><strong>Devices:</strong> PolarFire FPGA, MPF300TS, PF_SYSTEM_SERVICES, CoreAPB3, SmartDebug</p>
+<p><strong>Software:</strong> Libero SoC 2025.1</p>
+<p><strong>Draft Date:</strong> December 8, 2026</p>
+<h2>Question</h2>
+<p>How can I use a ready-made Libero project to read the unique 128-bit Device Serial Number (DSN) of a PolarFire FPGA, observe DONE and PASS LEDs, and view the complete value in SmartDebug without a processor or UART?</p>
+<h2>Answer</h2>
+<h3>Introduction</h3>
+<p>The PolarFire System Controller provides a Serial Number Service that returns the FPGA&#x27;s 16-byte DSN. This example uses Verilog logic in FPGA fabric to request that service through an APB3 initiator, CoreAPB3, and PF_SYSTEM_SERVICES. The four returned 32-bit words are stored in an internal register named <code>dsn[127:0]</code>.</p>
+<p>The project is supplied as a complete ZIP file. Users extract the project, open its <code>.prjx</code> file in <strong>Libero SoC 2025.1</strong>, and use the graphical Design Flow. No user-written Tcl script, command-line build, Mi-V processor, MSS, HSS, SoftConsole application, or UART is required.</p>
+<p>The reference design uses SW11 DIP1 as START and two LEDs as DONE/PASS. SmartDebug Active Probes read the internal DSN through JTAG; the 128-bit bus is not routed to FPGA package pins. This is a latched-value read, not Identify ME waveform acquisition, and does not require Identify instrumentation or Fabric Hardware Breakpoint insertion.</p>
+<h3>Prerequisites</h3>
+<ul>
+<li>Libero SoC 2025.1 with a suitable license and FlashPro drivers.</li>
+<li>The complete <code>PolarFire_DSN_Reader</code> project ZIP supplied with this article.</li>
+<li>The reference MPF300TS evaluation board with the FCG1152I target used by the project.</li>
+<li>A FlashPro5 JTAG connection and board power.</li>
+<li>User Debug Access and Active Probes permitted by the device security configuration.</li>
+<li>A supported ModelSim/Questa installation only if the optional RTL simulation is performed.</li>
+</ul>
+<p><strong>Project download:</strong> <strong>[INSERT FULL PROJECT ZIP DOWNLOAD LINK HERE]</strong></p>
+<p><em>Publisher note: this public source repository does not supply the full GUI ZIP. The archive includes restricted vendor IP; confirm the applicable redistribution approval and portability checks before hosting it or replacing this placeholder.</em></p>
+<p>Use the full, preconfigured project, not a source-only archive. Pin assignments in this article are specific to the reference board; verify the schematic before using another board. Libero 2025.2 migration is outside this procedure and is not required for the current demonstration.</p>
+<h3>Download and Open the Project</h3>
+<p><strong>Step 1. Download and extract the full project ZIP.</strong></p>
+<p>Extract the complete archive to a local folder with write permission. Do not run Libero directly against files still inside the ZIP. Keep the original sNVM demonstration project separate.</p>
+<p><strong>Step 2. Open the supplied project in Libero SoC 2025.1.</strong></p>
+<p>Select <strong>File &gt; Open Project</strong> and choose <code>PolarFire_DSN_Reader.prjx</code> from the extracted directory. Do not create a new project or recreate the SmartDesign.</p>
+<p>Confirm that the root is <code>dsn_top</code> and the device is MPF300TS-FCG1152I, industrial range, standard speed grade, and 1.0 V core supply. If Libero reports missing linked source files, stop and check the extracted archive; do not browse back to the author&#x27;s computer directories.</p>
+<p><a href="assets/01-project-open-placeholder.svg"><img src="assets/01-project-open-placeholder.svg" alt="Image 01 placeholder: open project, root dsn_top, and MPF300TS-FCG1152I target"></a></p>
+<p><em>Image 01: Insert a Libero screenshot showing the opened project, root `dsn_top`, and selected device. Avoid unrelated windows or private paths.</em></p>
+<h3>Review the Supplied Design</h3>
+<p><strong>Step 3. Open and inspect the <code>dsn_top</code> SmartDesign.</strong></p>
+<p>The connections are already provided:</p>
+<pre><code class="language-text">START -&gt; two-stage synchronizer -&gt; DSN reader FSM -&gt; APB3 initiator
+      -&gt; CoreAPB3 slot 0 -&gt; PF_SYSTEM_SERVICES -&gt; System Controller
+
+Returned mailbox data -&gt; dsn[127:0] -&gt; SmartDebug Active Probes</code></pre>
+<p>PF_OSC supplies the nominal 160 MHz RC oscillator and PF_CLK_DIV divides it by four for a nominal 40 MHz fabric clock. PF_INIT_MONITOR and CORERESET_PF provide initialization-aware reset. Only START, DONE, and PASS are external ports.</p>
+<p><a href="assets/02-smartdesign-placeholder.svg"><img src="assets/02-smartdesign-placeholder.svg" alt="Image 02 placeholder: complete DSN SmartDesign"></a></p>
+<p><em>Image 02: Insert the complete SmartDesign, including clock/reset, synchronizer, DSN reader, CoreAPB3, PF_SYSTEM_SERVICES, and the three top-level ports.</em></p>
+<p><strong>Step 4. Confirm that only Serial Number Service is enabled.</strong></p>
+<p>Open the PF_SYSTEM_SERVICES configurator and verify <strong>Serial Number Service</strong> is selected. All other services, including Secure NVM Read and Secure NVM Write, are disabled. Close the configurator without changing the supplied settings.</p>
+<p>No application sNVM page, payload generation, write-enable, verify-only, or data-comparison logic is required.</p>
+<p><a href="assets/03-service-configuration-placeholder.svg"><img src="assets/03-service-configuration-placeholder.svg" alt="Image 03 placeholder: only Serial Number Service enabled"></a></p>
+<p><em>Image 03: Insert the PF_SYSTEM_SERVICES configuration with Serial Number Service checked and all other services unchecked.</em></p>
+<p><strong>Step 5. Review the service operation.</strong></p>
+<p>The FSM performs the following operations automatically after START. Users do not need to write these registers manually.</p>
+<table><thead><tr><th>Order</th><th>Register</th><th>APB byte offset</th><th>Operation</th></tr></thead><tbody>
+<tr><td>1</td><td>SYS_SERV_CMD</td><td><code>0x04</code></td><td>Write <code>0x00</code>, Serial Number Service</td></tr>
+<tr><td>2</td><td>MBX_RCNT</td><td><code>0x18</code></td><td>Write <code>4</code>, the number of output words</td></tr>
+<tr><td>3</td><td>MBX_RADRDESC</td><td><code>0x20</code></td><td>Write <code>0</code>, mailbox output word offset zero</td></tr>
+<tr><td>4</td><td>SYS_SERV_REQ</td><td><code>0x0C</code></td><td>Write <code>1</code> to request the service</td></tr>
+<tr><td>5</td><td>SYS_SERV_USER</td><td><code>0x30</code></td><td>Poll read-valid bit 1 and check command-error bit 2</td></tr>
+<tr><td>6</td><td>MBX_RDATA</td><td><code>0x2C</code></td><td>Read the next word; repeat orders 5 and 6 four times</td></tr>
+<tr><td>7</td><td>SYS_SERV_USER</td><td><code>0x30</code></td><td>Wait for busy bit 0 to clear and check bit 2</td></tr>
+<tr><td>8</td><td>SYS_SERV_STAT</td><td><code>0x08</code></td><td>Read status bits 15:0; zero indicates success</td></tr>
+</tbody></table>
+<p>Read-valid is checked before <strong>each</strong> word. Waiting for busy to clear before draining the mailbox can deadlock the normal read operation. The service does not require mailbox input data or a software status-clear write.</p>
+<p>The first word becomes <code>dsn[31:0]</code>, followed by <code>[63:32]</code>, <code>[95:64]</code>, and <code>[127:96]</code>. PASS is asserted only after all four words are received and final service status is zero.</p>
+<h3>Verify Constraints and Run the Libero Flow</h3>
+<p><strong>Step 6. Verify the board pin assignments and preservation constraints.</strong></p>
+<p>Open <strong>Manage Constraints</strong> and inspect the supplied I/O constraints or I/O Editor:</p>
+<table><thead><tr><th>Signal</th><th>FPGA pin</th><th>Board function</th><th>Polarity</th></tr></thead><tbody>
+<tr><td>START</td><td>H23</td><td>SW11 DIP1</td><td>ON = 0, OFF = 1</td></tr>
+<tr><td>DONE</td><td>F22</td><td>LED4</td><td>Active-high</td></tr>
+<tr><td>PASS</td><td>B26</td><td>LED5</td><td>Active-high</td></tr>
+</tbody></table>
+<p>All three use Bank 6, 1.80 V VCCI, LVCMOS18, and no internal pull resistor. Their locations must remain fixed.</p>
+<p>Also confirm that <code>dsn_debug_preserve.ndc</code> remains enabled in the synthesis/compile constraint configuration. It preserves all 128 DSN, 16 service-status, and 8 error-code register bits. The project also includes Synplify preservation attributes, but these alone did not prevent subsequent Libero compile optimization from removing unused debug registers.</p>
+<p>Do not delete the NDC, remove its association, or promote the DSN bus to package pins. The clock and asynchronous-input timing constraints are already included.</p>
+<p><a href="assets/04-constraints-placeholder.svg"><img src="assets/04-constraints-placeholder.svg" alt="Image 04 placeholder: pin assignments and enabled preservation constraints"></a></p>
+<p><em>Image 04: Insert the I/O Editor pin table and, if needed as a second panel, the enabled `dsn_debug_preserve.ndc` constraint association.</em></p>
+<p><strong>Step 7. Optionally run the supplied RTL testbench through the GUI.</strong></p>
+<p>In <strong>Stimulus Hierarchy</strong>, select <code>tb_dsn_reader</code> and set it as the active stimulus. If it is not listed, import the supplied <code>tb_dsn_reader.v</code> as a stimulus/testbench using Libero&#x27;s import dialog.</p>
+<p>Right-click the testbench and select <strong>Simulate Pre-Synth Design &gt; Open Interactively</strong>. In the simulator, use <strong>Run All</strong> rather than stopping at 1,000 ns. Inspect the transcript for the PASS summary.</p>
+<p>The recorded Verilog-2001 regression passed 30 scenarios with 11,431 checks and zero errors/warnings. This checks the behavioral model, not the physical FPGA. Simulation is optional when using the supplied verified programming image.</p>
+<p><strong>Step 8. Execute synthesis, compile, place-and-route, and timing verification.</strong></p>
+<p>Use the Libero Design Flow to run <strong>Synthesize</strong>, <strong>Compile</strong>, <strong>Place and Route</strong>, and <strong>Verify Timing</strong>, in that order. Review errors and significant warnings before programming. Where the supplied outputs are already current and passed, rebuilding is not necessary merely to read the DSN.</p>
+<p>Confirm that all three I/O locations are fixed, timing is met, and the DSN/diagnostic registers remain preserved. Open the generated reports from Libero to inspect the results.</p>
+<p><strong>Step 9. Generate programming and SmartDebug data.</strong></p>
+<p>Under <strong>Program Design</strong>, run <strong>Generate FPGA Array Data</strong>, <strong>Generate Design Initialization Data</strong>, and <strong>Generate Bitstream</strong>, following any dependencies shown by Libero.</p>
+<p>Under <strong>Debug Design</strong>, run <strong>Generate SmartDebug FPGA Array Data</strong>. Programming array <code>.map</code> data is not the SmartDebug probe database. Always use debug data that matches the implementation loaded on the board.</p>
+<p>Libero adds its automatic initialization ROM client even though this design has no application sNVM client. The programming file therefore includes fabric plus initialization sNVM, not fabric alone.</p>
+<p><a href="assets/05-flow-results-placeholder.svg"><img src="assets/05-flow-results-placeholder.svg" alt="Image 05 placeholder: completed Libero flow and timing report"></a></p>
+<p><em>Image 05: Insert the completed Design Flow and timing summary. Show synthesis/compile, place-and-route, timing, bitstream, and SmartDebug data status.</em></p>
+<p>The recorded Libero 2025.1 reference implementation has the following results:</p>
+<table><thead><tr><th>Check</th><th>Reference result</th></tr></thead><tbody>
+<tr><td>SmartDesign / DRC</td><td>Passed; zero DRC warnings</td></tr>
+<tr><td>Synthesis, compile, place-and-route</td><td>Passed; required pins fixed</td></tr>
+<tr><td>Setup / hold slack</td><td><code>+18.740 ns</code> / <code>+0.072 ns</code></td></tr>
+<tr><td>Timing coverage</td><td>1,255 setup and hold checks each; zero unconstrained</td></tr>
+<tr><td>Required active-probe registers</td><td>All 152 bits verified in the implemented database</td></tr>
+<tr><td>Programming image</td><td><code>dsn_top</code>, checksum <code>D9C4</code></td></tr>
+</tbody></table>
+<p>These values describe the supplied reference build. A rebuilt image must use its own current reports, checksum, and debug data.</p>
+<h3>Program the FPGA and Trigger the Read</h3>
+<p><strong>Step 10. Prepare the board and select the correct programming action.</strong></p>
+<p>Connect FlashPro and board power. Set SW11 DIP1 ON so START is low. Verify the selected device and programming image before programming.</p>
+<p>Under <strong>Program Design</strong>, use <strong>Select Action</strong> or <strong>Configure Actions and Procedures</strong> to choose <strong>PROGRAM</strong>. The flow node may currently display <strong>Run DEVICE_INFO Action</strong>; that read-only action does not load a new FPGA image.</p>
+<p>After the required authorization and implementation checks, run PROGRAM and confirm it passes. If the correct design is already loaded, do not reprogram merely to retrieve its serial number; use DEVICE_INFO and SmartDebug readback instead.</p>
+<p><strong>Step 11. Trigger the DSN read and check the LEDs.</strong></p>
+<p>Wait for device initialization, then move DIP1 from ON to OFF. This creates a rising START edge.</p>
+<table><thead><tr><th>DONE</th><th>PASS</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>0</td><td>0</td><td>Idle or operation in progress</td></tr>
+<tr><td>1</td><td>0</td><td>Operation failed; inspect diagnostics</td></tr>
+<tr><td>1</td><td>1</td><td>Four words captured and service status is zero</td></tr>
+</tbody></table>
+<p>To repeat the read, return DIP1 to ON, allow synchronization, and move it to OFF again. Holding START high does not retrigger.</p>
+<p><a href="assets/07-board-leds-placeholder.svg"><img src="assets/07-board-leds-placeholder.svg" alt="Image 07 placeholder: physical DONE and PASS LEDs"></a></p>
+<p><em>Image 07: Insert a genuine board photograph showing LED4/DONE and LED5/PASS illuminated and identifying SW11 DIP1. Do not substitute a software diagram for physical LED observation.</em></p>
+<h3>Read the Complete DSN in SmartDebug</h3>
+<p><strong>Step 12. Open SmartDebug through Libero.</strong></p>
+<p>Under <strong>Debug Design</strong>, right-click <strong>SmartDebug Design</strong> and choose <strong>Open Interactively</strong>. Select the correct FlashPro programmer and FPGA, click <strong>Debug FPGA Array</strong>, and open <strong>Active Probes</strong>.</p>
+<p>If another programming/debug application owns the programmer, finish its operation and release the connection before opening SmartDebug. Do not interrupt an active programming operation.</p>
+<p><strong>Step 13. Add all DSN bits and diagnostics.</strong></p>
+<p>Expand <code>dsn_reader_0</code> or filter Netlist View with <code>*dsn*</code>. Add every bit of the 128-bit register, not the APB data bus. In the reference build, probe names run from:</p>
+<pre><code class="language-text">dsn[0]:dsn_reader_0/dsn_1[0]:Q
+...
+dsn[127]:dsn_reader_0/dsn_1[127]:Q</code></pre>
+<p>Form a bus with bit 127 as the most significant displayed bit and bit 0 as the least significant. Select <strong>Hexadecimal</strong> radix. Alternatively, create W0 = <code>[31:0]</code>, W1 = <code>[63:32]</code>, W2 = <code>[95:64]</code>, and W3 = <code>[127:96]</code>.</p>
+<p>Add <code>service_status[15:0]</code> and <code>error_code[7:0]</code> for diagnostics. These reference probes have noninverted <code>Q</code> polarity; do not invert their values. Recheck names and polarity after implementation changes.</p>
+<p><strong>Step 14. Expand the Read Value column and read the completed result.</strong></p>
+<p>Trigger the read as in Step 11 and wait for DONE/PASS. Drag the <strong>Read Value</strong> column boundary until all <strong>32 hexadecimal digits</strong> are visible. Click <strong>Read Active Probes</strong> again.</p>
+<p>Confirm that the bus is 128 bits, hexadecimal display is selected, and service-status/error-code are zero. Keep START unchanged during capture. Do not use write-probe controls to overwrite the identity registers.</p>
+<p>Active Probes do not provide an atomic 128-bit snapshot. Reading the latched, stable DSN after completion makes sequential group reads coherent, provided no new START, reset, or programming occurs between them.</p>
+<p><a href="assets/06-smartdebug-result-placeholder.svg"><img src="assets/06-smartdebug-result-placeholder.svg" alt="Image 06 placeholder: full SmartDebug DSN and zero diagnostics"></a></p>
+<p><em>Image 06: Insert a genuine Active Probes screenshot showing `dsn[127:0]`, DFF type if displayed, 128-bit width, hexadecimal radix, the complete 32-digit Read Value, and zero service-status/error-code. Widen the column before capturing the image.</em></p>
+<h3>Independently Verify the Device Serial Number</h3>
+<p><strong>Step 15. Retrieve the full device-reported DSN.</strong></p>
+<p>The reference <strong>View Device Status</strong> report shows IDCODE, design information, certificate information, and programming details, but does <strong>not</strong> show the full DSN. IDCODE <code>5F8131CF</code> is a 32-bit device-type identifier, not the unique 128-bit serial number.</p>
+<p>Close or release the SmartDebug connection. In Libero, select the read-only <strong>DEVICE_INFO</strong> action under Program Design and run it. Search the Log window for <code>DSN</code> or <code>EXPORT DSN[128]</code>. Do not select PROGRAM or ERASE for this read-only check.</p>
+<p><a href="assets/08-device-info-placeholder.svg"><img src="assets/08-device-info-placeholder.svg" alt="Image 08 placeholder: DEVICE_INFO DSN output"></a></p>
+<p><em>Image 08: Insert the DEVICE_INFO log showing the complete `EXPORT DSN[128]` value. An optional companion image can show DEVICE_INFO selected in the action dialog. Keep the DSN and design/checksum visible; redact unrelated sensitive information.</em></p>
+<p><strong>Step 16. Compare the complete values and record the result.</strong></p>
+<p>The supplied hardware capture and the independent reference DEVICE_INFO log contain the following matching value:</p>
+<pre><code class="language-text">SmartDebug capture supplied by the user:
+8B01E9F71A6E5FA0730165F3CA5B8B8F
+
+Independent DEVICE_INFO log, EXPORT DSN[128]:
+8B01E9F71A6E5FA0730165F3CA5B8B8F</code></pre>
+<p>The comparison is an <strong>exact match</strong>, ignoring hexadecimal letter case. No byte reversal is needed for this reference result. The corresponding words are:</p>
+<table><thead><tr><th>Word</th><th>Register bits</th><th>Reference value</th></tr></thead><tbody>
+<tr><td>W3</td><td><code>[127:96]</code></td><td><code>8B01E9F7</code></td></tr>
+<tr><td>W2</td><td><code>[95:64]</code></td><td><code>1A6E5FA0</code></td></tr>
+<tr><td>W1</td><td><code>[63:32]</code></td><td><code>730165F3</code></td></tr>
+<tr><td>W0</td><td><code>[31:0]</code></td><td><code>CA5B8B8F</code></td></tr>
+</tbody></table>
+<p>This is a device-specific example, not a value that another board should return. Each device has its own DSN.</p>
+<p>The complete vector display is W3-W2-W1-W0. If a different reporting tool prints the increasing-address byte stream, the reference value in reversed byte order would be <code>8F8B5BCAF3650173A05F6E1AF7E9018B</code>. Do not apply this reversal when the original values already match, and do not reverse individual bits.</p>
+<h3>Reference Evidence and Completion Criteria</h3>
+<table><thead><tr><th>Check</th><th>Evidence/status</th></tr></thead><tbody>
+<tr><td>FPGA programming</td><td>Reference PROGRAM log records <code>PROGRAM PASSED</code>, design <code>dsn_top</code>, checksum <code>D9C4</code>, Libero 2025.1</td></tr>
+<tr><td>128-bit register preservation</td><td>All 128 DSN bits plus 24 diagnostic bits verified in the implemented active-probe database</td></tr>
+<tr><td>DSN capture</td><td>Complete 32-digit SmartDebug value supplied by the user</td></tr>
+<tr><td>Independent DSN comparison</td><td>Exact match with <code>EXPORT DSN[128]</code> in the reference DEVICE_INFO log</td></tr>
+<tr><td>Device certificate</td><td>Reported valid in the user&#x27;s View Device Status report</td></tr>
+<tr><td>Physical DONE/PASS LEDs and zero diagnostics</td><td>Confirm manually and insert the requested evidence images</td></tr>
+</tbody></table>
+<p>The DSN agreement is confirmed from the supplied capture and independently inspected device log. Do not describe an automated fresh capture, zero diagnostic readback, or physical LED observation as completed unless that evidence has actually been obtained.</p>
+<p><strong>Device Integrity Status note:</strong> The reference DEVICE_INFO log also reports <code>Device Integrity Status: FAIL</code>. According to the PolarFire Family FPGA Security User Guide, this check concerns factory-pristine integrity bits, which are invalidated by events including loading a bitstream in Program mode. It is separate from DSN agreement, certificate validation, and fabric-content digest verification. Retain this result; do not label it a security PASS or attempt security/fuse changes or zeroization to clear it.</p>
+<h3>Troubleshooting</h3>
+<table><thead><tr><th>Symptom</th><th>Action/check</th></tr></thead><tbody>
+<tr><td>Missing source files after extraction</td><td>Use a complete, portable project ZIP; check that sources and constraints are inside the extracted project</td></tr>
+<tr><td>DSN register missing from Active Probes</td><td>Matching debug data, preservation NDC enabled before compile, correct instance names, and debug security permissions</td></tr>
+<tr><td>Value is truncated</td><td>Widen Read Value, then click Read Active Probes again</td></tr>
+<tr><td>DSN is zero before START</td><td>Trigger a read and require DONE/PASS before interpreting the result</td></tr>
+<tr><td>DONE is high and PASS is low</td><td>Inspect service-status/error-code; do not accept a partial DSN</td></tr>
+<tr><td>START does not retrigger</td><td>Return DIP1 to ON before OFF; a held-high signal is not a new rising edge</td></tr>
+<tr><td>Device Status value is only eight hex digits</td><td>It may be IDCODE; obtain the full <code>DSN[128]</code> using DEVICE_INFO</td></tr>
+<tr><td>DSNs differ</td><td>Same device, all 32 digits, leading zeroes, bus order, byte order, mapped polarity, and stale capture data</td></tr>
+<tr><td>Programmer cannot be opened</td><td>Release another application&#x27;s connection after its current operation completes</td></tr>
+</tbody></table>
+<p>Application error codes are <code>0x01</code> for service failure, <code>0x04</code> for polling timeout, <code>0x05</code> for command-interface error, <code>0x06</code> for APB error, <code>0x07</code> for incomplete payload, and <code>0x09</code> for APB wait-state timeout. A stalled APB transaction remains stable until PREADY or reset; reset/recovery may be required.</p>
+<p>The switch is synchronized but not debounced. <code>busy</code> and <code>fail</code> exist in RTL but are not preserved in this final active-probe map; use the preserved status/error registers and physical DONE/PASS indicators. The DSN is an identifier, not a secret or authentication credential.</p>
+<p><strong>Is a DIP switch required?</strong> Not by the Serial Number Service itself. This supplied project retains DIP1 for repeatable manual reads. An automatic-start variant is not included.</p>
+<h3>References</h3>
+<ul>
+<li><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/swdocs/libero/PolarFire-System-Services-SgCore-User-Guide_2025_2.pdf">PolarFire System Services SgCore User Guide, DS50003177D</a>: Serial Number Service, mailbox flow, and register definitions. The documented interface was checked against the implemented PF_SYSTEM_SERVICES 3.0.103 design.</li>
+<li><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/swdocs/libero/smartdebug_ug_2025_2.pdf">SmartDebug User Guide, DS50003094Q</a>: Active Probes and bus/group ordering.</li>
+<li><a href="https://ww1.microchip.com/downloads/aemdocuments/documents/FPGA/swdocs/libero/libero_ecf_ug_2025_2.pdf">Libero Design Flow User Guide, DS00003754R</a>: programming actions and SmartDebug data generation.</li>
+<li><a href="https://onlinedocs.microchip.com/oxy/GUID-DF33D7C4-5604-4C6B-92AF-8C864323C016-en-US-16/GUID-49DE8374-E938-442A-9108-466DFE87FC52.html">PolarFire Family FPGA Security User Guide, Device Integrity Protection</a>: factory-pristine integrity bits and invalidation events.</li>
+</ul>
+<h2>Manual Image and Publication Checklist</h2>
+<p>Replace the labelled placeholders with genuine screenshots or photographs. They are intentionally not simulated application results.</p>
+<table><thead><tr><th>Image</th><th>What to insert</th><th>Essential visible details</th></tr></thead><tbody>
+<tr><td>01</td><td>Opened Libero project</td><td><code>dsn_top</code>, MPF300TS-FCG1152I, project name</td></tr>
+<tr><td>02</td><td>SmartDesign</td><td>Entire DSN path, clock/reset, START/DONE/PASS</td></tr>
+<tr><td>03</td><td>Service configurator</td><td>Only Serial Number Service checked</td></tr>
+<tr><td>04</td><td>I/O/constraint view</td><td>H23/F22/B26, LVCMOS18, preservation NDC enabled</td></tr>
+<tr><td>05</td><td>Completed flow/timing report</td><td>Implementation/debug generation status, timing result</td></tr>
+<tr><td>06</td><td>SmartDebug Active Probes</td><td>DFF/128-bit DSN, Hex, full 32-digit Read Value, zero diagnostics</td></tr>
+<tr><td>07</td><td>Physical board photograph</td><td>DONE/PASS LEDs illuminated, SW11 DIP1 identified</td></tr>
+<tr><td>08</td><td>DEVICE_INFO output</td><td>Full independent DSN; optional action-selection companion image</td></tr>
+</tbody></table>
+<p>Before publication, replace the project-download placeholder with the hosted full ZIP URL and test extraction/opening on another directory or computer. Include all linked HDL, SmartDesign/IP files, constraints, programming data, and matching debug data; do not require the reader to run author-side automation.</p>
+<p>Confirm vendor-IP redistribution rights before attaching or publicly hosting the full GUI archive. The public repository contains custom source and reconstruction scripts, not the vendor RTL or ready-made programming/debug project.</p>
+<p>Assign the Article Number and Article URL through the publisher. Review device identifiers and private paths before public publication. Libero 2025.2 migration can be documented separately later; it is not a prerequisite for this article.</p></main></body></html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="180" viewBox="0 0 920 180" role="img" aria-label="Image 04 placeholder: I/O and debug constraints">
+  <rect x="1" y="1" width="918" height="178" rx="6" fill="#f5f7f9" stroke="#9ca7b2" stroke-dasharray="7 5"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#344454">
+    <text x="460" y="43" font-size="19" font-weight="bold">IMAGE 04 PLACEHOLDER - CONSTRAINTS</text>
+    <text x="460" y="80" font-size="15">Insert I/O Editor and preservation-constraint views.</text>
+    <text x="460" y="108" font-size="14">H23 START, F22 DONE, B26 PASS, LVCMOS18; debug preservation NDC enabled.</text>
+    <text x="460" y="145" font-size="12" fill="#647382">Manual image required. This panel is not an application screenshot.</text>
+  </g>
+</svg>

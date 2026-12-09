@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="180" viewBox="0 0 920 180" role="img" aria-label="Image 03 placeholder: Serial Number Service configuration">
+  <rect x="1" y="1" width="918" height="178" rx="6" fill="#f5f7f9" stroke="#9ca7b2" stroke-dasharray="7 5"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#344454">
+    <text x="460" y="43" font-size="19" font-weight="bold">IMAGE 03 PLACEHOLDER - SERVICE CONFIGURATION</text>
+    <text x="460" y="80" font-size="15">Insert the PF_SYSTEM_SERVICES configurator screenshot.</text>
+    <text x="460" y="108" font-size="14">Only Serial Number Service checked; all other services unchecked.</text>
+    <text x="460" y="145" font-size="12" fill="#647382">Manual image required. This panel is not an application screenshot.</text>
+  </g>
+</svg>
