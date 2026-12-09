@@ -1,0 +1,34 @@
+{
+  "captured_on": "2026-12-08",
+  "application": "Libero SoC 2025.1",
+  "project": "PolarFire_DSN_Reader",
+  "hardware_access_performed": false,
+  "notes": "Genuine project-window captures. No FPGA query or programming and no fabricated DSN values. The service configurator was opened for inspection without changing settings.",
+  "images": [
+    {
+      "file": "dsn_smartdesign.png",
+      "source": "Native DSN project SmartDesign window",
+      "source_dimensions": [1938, 1038],
+      "crop": [574, 166, 1360, 632],
+      "annotation": "None"
+    },
+    {
+      "file": "serial_number_service.png",
+      "source": "Native pa5coresysservicesgui configurator, PF_SYSTEM_SERVICES 3.0.103, child of the DSN Libero session",
+      "source_dimensions": [1182, 1004],
+      "crop": [0, 0, 1182, 744],
+      "annotation": "Red rectangle around the existing enabled Serial Number Service setting; no setting/value modification"
+    },
+    {
+      "file": "smartdebug_flow.png",
+      "source": "Native DSN project Design Flow, Debug Design section",
+      "source_dimensions": [1938, 1038],
+      "crop": [20, 688, 535, 96],
+      "annotation": "None; navigation only, no active-probe capture"
+    }
+  ],
+  "not_captured": [
+    "Physical-board DONE/PASS photo",
+    "Live SmartDebug DSN values"
+  ]
+}

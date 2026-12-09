@@ -10,26 +10,36 @@ The original sNVM demonstration remains a separate project.
 
 ## Getting Started
 
+- [Download the full Libero 2025.1 project ZIP](https://github.com/adityagoswami-FPGA/polarfire-dsn-reader/raw/refs/heads/main/docs/kb/downloads/PolarFire_DSN_Reader_Libero_2025_1.zip)
+- [Download the original working-project archive (.7z)](https://github.com/adityagoswami-FPGA/polarfire-dsn-reader/raw/refs/heads/main/PolarFire_DSN_Reader.7z)
 - [GUI-only KB article](docs/kb/PolarFire_DSN_Reader_KB.md)
 - [KB article PDF](docs/kb/PolarFire_DSN_Reader_KB.pdf)
 - [KB article HTML](docs/kb/PolarFire_DSN_Reader_KB.html)
 
-This public repository contains custom source, constraints, testbench,
-reconstruction scripts, and documentation. It does **not** redistribute the
-prebuilt GUI project, vendor RTL, programming/debug binaries, or full-project
-ZIP. The bundled CoreAPB3 and System Services RTL requires prior written
-redistribution approval under its vendor license, which is not established here.
+This repository includes the full working project, vendor IP, generated
+implementation/programming/debug data, reports, screenshots, testbench, source,
+and project archives. The project owner confirmed applicable redistribution
+approval. Vendor copyright notices and licensing terms remain in force; no
+broader license or ownership of vendor IP is asserted.
 
-Use a licensed Libero installation and its IP Catalog to reconstruct the project
-from source, as described below. A separately supplied full GUI project can be
-used only subject to its vendor licensing and appropriate distribution approval.
-The KB retains a publisher-controlled download placeholder; this repository's
-source ZIP is not a ready-made prebuilt Libero GUI project.
+For GUI use, extract the dedicated project ZIP and open
+`PolarFire_DSN_Reader/PolarFire_DSN_Reader.prjx`. The original working copy is
+also included at `libero_2025_1/PolarFire_DSN_Reader.prjx`.
+
+**Relocation caveat:** The dedicated ZIP was opened from an independent
+extraction and all 60 registered files resolved. Its D9C4 programming data and
+all 152 active-probe bits were retained. However, cached tool stages report
+settings/input changes, and six generated metadata/data files retain machine
+paths. Run the necessary GUI flow after relocation; do not interpret the archive
+as a validated all-green cached build on every computer. See the
+[archive audit manifest](docs/kb/downloads/PolarFire_DSN_Reader_Libero_2025_1.manifest.json).
+Portability of the original `.7z` archive has not been independently established.
 
 ### Reconstruct from Source
 
-Use a fresh Libero 2025.1 batch session with the required IP available in the
-licensed Catalog:
+This is optional developer automation, not a requirement for GUI users. To
+recreate the design in a clean source-only directory, use a fresh Libero 2025.1
+batch session with the required IP available in the licensed Catalog:
 
 ```powershell
 $repo = (Get-Location).Path
@@ -39,17 +49,18 @@ $env:DSN_BUILD_STAGE = "full"
 ```
 
 Adjust the executable path to the installed version. This generates a separate
-`libero_2025_1/PolarFire_DSN_Reader.prjx`, using the installed vendor IP rather
-than vendor files from GitHub. The creator refuses to overwrite an existing
-generated project. For subsequent builds, use `scripts/run_flow.tcl` in a fresh
-batch session with the same 2025.1 opt-in. No script programs the physical FPGA.
+`libero_2025_1/PolarFire_DSN_Reader.prjx` from the installed Catalog. The creator
+refuses to overwrite an existing project, including the working project shipped
+in this repository. For subsequent builds in its original directory, use
+`scripts/run_flow.tcl` in a fresh batch session with the same 2025.1 opt-in.
+No script programs the physical FPGA.
 
 ### GUI Workflow
 
-After reconstruction, or when using an appropriately licensed full GUI project:
+Use the included full GUI project or the dedicated project ZIP:
 
-1. Locate the generated project, or extract the separately supplied full-project
-   ZIP to a writable local directory.
+1. Extract the dedicated full-project ZIP to a writable local directory, or
+   locate the included working project. Prefer the dedicated ZIP after relocation.
 2. In Libero SoC 2025.1, select **File > Open Project** and open the included
    `PolarFire_DSN_Reader.prjx`. Confirm root `dsn_top` and the correct device.
 3. Check the supplied I/O, timing, and `dsn_debug_preserve.ndc` constraints.
@@ -102,6 +113,11 @@ pipeline. START is synchronized with two flip-flops and detected on a rising edg
 | `simulation/` | Optional developer simulation wrapper and simulator commands |
 | `scripts/` | Optional project creation, implementation, and offline audit automation |
 | `docs/kb/` | GUI article, PDF/HTML copies, and manual screenshot placeholders |
+| `libero_2025_1/` | Full original working Libero project, vendor IP, and generated outputs |
+| `component/` | Custom HDL+ component interface metadata |
+| `logs/` | Recorded build, programming/debug audit, and implementation evidence |
+| `docs/kb/downloads/` | Dedicated GUI project ZIP and its audit manifest |
+| `PolarFire_DSN_Reader.7z` | Original project archive supplied by the project owner |
 
 Despite its legacy name, `snvm_apb3_master` contains generic APB logic, not an
 sNVM application. The reader exposes `dsn`, `busy`, `done`, `pass`, `fail`,
@@ -238,10 +254,12 @@ generated project; `run_flow.tcl` rebuilds that separate project.
 - The DSN is an identifier, not a secret or authentication credential.
 - Programming changes the loaded FPGA design and initialization sNVM; preserve
   other projects and obtain the required authorization before programming.
-- License credentials, private hardware logs, author archives, and generated
-  tool caches are intentionally excluded from Git history.
-- Vendor IP and full GUI archives are excluded from this public repository.
-  Obtain vendor IP through the licensed Libero Catalog and comply with its terms.
+- The project owner approved full-project redistribution. Vendor IP, archives,
+  reports, and generated data are included with their existing vendor notices.
+- Credentials, private keys, and license activation material remain excluded.
+- The original working project and reports can contain machine paths and
+  device/programmer identifiers; the dedicated archive has its own audit caveats.
+- Use a licensed Libero installation and comply with the bundled vendor terms.
   This repository is not an official Microchip reference design.
 
 ## References

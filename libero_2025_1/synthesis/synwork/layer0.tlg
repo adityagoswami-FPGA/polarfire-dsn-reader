@@ -1,0 +1,1093 @@
+Selecting top level module dsn_top
+@N: CG775 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":31:7:31:14|Component CoreAPB3 not found in library "work" or "__hyper__lib__", but found in library COREAPB3_LIB
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v":30:7:30:23|Synthesizing module COREAPB3_MUXPTOB3 in library COREAPB3_LIB.
+Running optimization stage 1 on COREAPB3_MUXPTOB3 .......
+Finished optimization stage 1 on COREAPB3_MUXPTOB3 (CPU Time 0h:00m:00s, Memory Used current: 104MB peak: 104MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":31:7:31:14|Synthesizing module CoreAPB3 in library COREAPB3_LIB.
+
+	APB_DWIDTH=6'b100000
+	IADDR_OPTION=32'b00000000000000000000000000000000
+	APBSLOT0ENABLE=1'b1
+	APBSLOT1ENABLE=1'b0
+	APBSLOT2ENABLE=1'b0
+	APBSLOT3ENABLE=1'b0
+	APBSLOT4ENABLE=1'b0
+	APBSLOT5ENABLE=1'b0
+	APBSLOT6ENABLE=1'b0
+	APBSLOT7ENABLE=1'b0
+	APBSLOT8ENABLE=1'b0
+	APBSLOT9ENABLE=1'b0
+	APBSLOT10ENABLE=1'b0
+	APBSLOT11ENABLE=1'b0
+	APBSLOT12ENABLE=1'b0
+	APBSLOT13ENABLE=1'b0
+	APBSLOT14ENABLE=1'b0
+	APBSLOT15ENABLE=1'b0
+	SC_0=1'b0
+	SC_1=1'b0
+	SC_2=1'b0
+	SC_3=1'b0
+	SC_4=1'b0
+	SC_5=1'b0
+	SC_6=1'b0
+	SC_7=1'b0
+	SC_8=1'b0
+	SC_9=1'b0
+	SC_10=1'b0
+	SC_11=1'b0
+	SC_12=1'b0
+	SC_13=1'b0
+	SC_14=1'b0
+	SC_15=1'b0
+	MADDR_BITS=6'b100000
+	UPR_NIBBLE_POSN=4'b0110
+	FAMILY=32'b00000000000000000000000000011010
+	SYNC_RESET=32'b00000000000000000000000000000000
+	IADDR_NOTINUSE=32'b00000000000000000000000000000000
+	IADDR_EXTERNAL=32'b00000000000000000000000000000001
+	IADDR_SLOT0=32'b00000000000000000000000000000010
+	IADDR_SLOT1=32'b00000000000000000000000000000011
+	IADDR_SLOT2=32'b00000000000000000000000000000100
+	IADDR_SLOT3=32'b00000000000000000000000000000101
+	IADDR_SLOT4=32'b00000000000000000000000000000110
+	IADDR_SLOT5=32'b00000000000000000000000000000111
+	IADDR_SLOT6=32'b00000000000000000000000000001000
+	IADDR_SLOT7=32'b00000000000000000000000000001001
+	IADDR_SLOT8=32'b00000000000000000000000000001010
+	IADDR_SLOT9=32'b00000000000000000000000000001011
+	IADDR_SLOT10=32'b00000000000000000000000000001100
+	IADDR_SLOT11=32'b00000000000000000000000000001101
+	IADDR_SLOT12=32'b00000000000000000000000000001110
+	IADDR_SLOT13=32'b00000000000000000000000000001111
+	IADDR_SLOT14=32'b00000000000000000000000000010000
+	IADDR_SLOT15=32'b00000000000000000000000000010001
+	SL0=16'b0000000000000001
+	SL1=16'b0000000000000000
+	SL2=16'b0000000000000000
+	SL3=16'b0000000000000000
+	SL4=16'b0000000000000000
+	SL5=16'b0000000000000000
+	SL6=16'b0000000000000000
+	SL7=16'b0000000000000000
+	SL8=16'b0000000000000000
+	SL9=16'b0000000000000000
+	SL10=16'b0000000000000000
+	SL11=16'b0000000000000000
+	SL12=16'b0000000000000000
+	SL13=16'b0000000000000000
+	SL14=16'b0000000000000000
+	SL15=16'b0000000000000000
+	SC=16'b0000000000000000
+	SC_qual=16'b0000000000000000
+   Generated name = CoreAPB3_Z1
+@W: CG360 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":244:12:244:20|Removing wire IA_PRDATA, as there is no assignment to it.
+Running optimization stage 1 on CoreAPB3_Z1 .......
+Finished optimization stage 1 on CoreAPB3_Z1 (CPU Time 0h:00m:00s, Memory Used current: 104MB peak: 105MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v":57:7:57:17|Synthesizing module CoreAPB3_C0 in library work.
+Running optimization stage 1 on CoreAPB3_C0 .......
+Finished optimization stage 1 on CoreAPB3_C0 (CPU Time 0h:00m:00s, Memory Used current: 104MB peak: 105MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v":21:7:21:52|Synthesizing module CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF in library work.
+Running optimization stage 1 on CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF .......
+Finished optimization stage 1 on CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF (CPU Time 0h:00m:00s, Memory Used current: 104MB peak: 105MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v":21:7:21:21|Synthesizing module CORERESET_PF_C0 in library work.
+Running optimization stage 1 on CORERESET_PF_C0 .......
+Finished optimization stage 1 on CORERESET_PF_C0 (CPU Time 0h:00m:00s, Memory Used current: 104MB peak: 105MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v":2:7:2:22|Synthesizing module snvm_apb3_master in library work.
+
+	MAX_WAIT_CYCLES=32'b00000010011000100101101000000000
+	IDLE=2'b00
+	SETUP=2'b01
+	ACCESS=2'b10
+	RESPONSE=2'b11
+   Generated name = snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2
+Running optimization stage 1 on snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2 .......
+Finished optimization stage 1 on snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2 (CPU Time 0h:00m:00s, Memory Used current: 105MB peak: 105MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":3:7:3:16|Synthesizing module dsn_reader in library work.
+
+	MAX_POLLS=32'b00000000010011000100101101000000
+	MAX_APB_WAIT_CYCLES=32'b00000010011000100101101000000000
+	SYS_SERV_CMD=32'b00000000000000000000000000000100
+	SYS_SERV_STAT=32'b00000000000000000000000000001000
+	SYS_SERV_REQ=32'b00000000000000000000000000001100
+	MBX_RCNT=32'b00000000000000000000000000011000
+	MBX_RADRDESC=32'b00000000000000000000000000100000
+	MBX_RDATA=32'b00000000000000000000000000101100
+	SYS_SERV_USER=32'b00000000000000000000000000110000
+	CMD=3'b000
+	COUNT=3'b001
+	ADDRESS=3'b010
+	REQUEST=3'b011
+	POLL_VALID=3'b100
+	READ_WORD=3'b101
+	POLL_BUSY=3'b110
+	STATUS=3'b111
+	IDLE=2'b00
+	ISSUE=2'b01
+	WAIT_APB=2'b10
+	HANDLE=2'b11
+	ERR_SERVICE=8'b00000001
+	ERR_POLL_TIMEOUT=8'b00000100
+	ERR_COMMAND=8'b00000101
+	ERR_APB=8'b00000110
+	ERR_INCOMPLETE=8'b00000111
+	ERR_APB_TIMEOUT=8'b00001001
+   Generated name = dsn_reader_Z3
+Running optimization stage 1 on dsn_reader_Z3 .......
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[0] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[1] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[6] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[7] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[8] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[9] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[10] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[11] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[12] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[13] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[14] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[15] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[16] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[17] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[18] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[19] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[20] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[21] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[22] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[23] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[24] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[25] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[26] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[27] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[28] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[29] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[30] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Optimizing register bit apb_req_addr[31] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Pruning register bits 31 to 6 of apb_req_addr[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Pruning register bits 1 to 0 of apb_req_addr[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on dsn_reader_Z3 (CPU Time 0h:00m:00s, Memory Used current: 105MB peak: 107MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":1553:7:1553:16|Synthesizing module ICB_CLKDIV in library work.
+Running optimization stage 1 on ICB_CLKDIV .......
+Finished optimization stage 1 on ICB_CLKDIV (CPU Time 0h:00m:00s, Memory Used current: 105MB peak: 107MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":504:7:504:9|Synthesizing module VCC in library work.
+Running optimization stage 1 on VCC .......
+Finished optimization stage 1 on VCC (CPU Time 0h:00m:00s, Memory Used current: 105MB peak: 107MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":500:7:500:9|Synthesizing module GND in library work.
+Running optimization stage 1 on GND .......
+Finished optimization stage 1 on GND (CPU Time 0h:00m:00s, Memory Used current: 105MB peak: 107MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v":5:7:5:46|Synthesizing module PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV in library work.
+Running optimization stage 1 on PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV .......
+Finished optimization stage 1 on PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v":24:7:24:19|Synthesizing module PF_CLK_DIV_C0 in library work.
+Running optimization stage 1 on PF_CLK_DIV_C0 .......
+Finished optimization stage 1 on PF_CLK_DIV_C0 (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":1702:7:1702:10|Synthesizing module INIT in library work.
+Running optimization stage 1 on INIT .......
+Finished optimization stage 1 on INIT (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":156:7:156:19|Synthesizing module BANKCTRL_HSIO in library work.
+Running optimization stage 1 on BANKCTRL_HSIO .......
+Finished optimization stage 1 on BANKCTRL_HSIO (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":107:7:107:19|Synthesizing module BANKCTRL_GPIO in library work.
+Running optimization stage 1 on BANKCTRL_GPIO .......
+Finished optimization stage 1 on BANKCTRL_GPIO (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v":5:7:5:61|Synthesizing module PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR in library work.
+Running optimization stage 1 on PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR .......
+Finished optimization stage 1 on PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v":87:7:87:24|Synthesizing module PF_INIT_MONITOR_C0 in library work.
+Running optimization stage 1 on PF_INIT_MONITOR_C0 .......
+Finished optimization stage 1 on PF_INIT_MONITOR_C0 (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":2199:7:2199:18|Synthesizing module OSC_RC160MHZ in library work.
+Running optimization stage 1 on OSC_RC160MHZ .......
+Finished optimization stage 1 on OSC_RC160MHZ (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v":5:7:5:34|Synthesizing module PF_OSC_C0_PF_OSC_C0_0_PF_OSC in library work.
+Running optimization stage 1 on PF_OSC_C0_PF_OSC_C0_0_PF_OSC .......
+@W: CL168 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v":15:8:15:15|Removing instance gnd_inst because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+Finished optimization stage 1 on PF_OSC_C0_PF_OSC_C0_0_PF_OSC (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v":27:7:27:15|Synthesizing module PF_OSC_C0 in library work.
+Running optimization stage 1 on PF_OSC_C0 .......
+Finished optimization stage 1 on PF_OSC_C0 (CPU Time 0h:00m:00s, Memory Used current: 109MB peak: 110MB)
+@N: CG775 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v":43:7:43:70|Component PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES not found in library "work" or "__hyper__lib__", but found in library CORESYSSERVICES_PF_LIB
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":31:7:31:29|Synthesizing module CoreSysServices_PF_APBS in library CORESYSSERVICES_PF_LIB.
+
+	FAMILY=32'b00000000000000000000000000011010
+	SNSERVICE=32'b00000000000000000000000000000001
+	UCSERVICE=32'b00000000000000000000000000000000
+	DVSERVICE=32'b00000000000000000000000000000000
+	DCSERVICE=32'b00000000000000000000000000000000
+	RDDIGEST=32'b00000000000000000000000000000000
+	QUERYSECSERVICE=32'b00000000000000000000000000000000
+	RDDEBUGINFO=32'b00000000000000000000000000000000
+	RDENVMPARAMETERS=32'b00000000000000000000000000000000
+	AUTHBITSTREAM=32'b00000000000000000000000000000000
+	AUTHIAPIMG=32'b00000000000000000000000000000000
+	DIGSIGSERVICE=32'b00000000000000000000000000000000
+	SECNVMWR=32'b00000000000000000000000000000000
+	SECNVMRD=32'b00000000000000000000000000000000
+	PUFEMSERVICE=32'b00000000000000000000000000000000
+	NONCESERVICE=32'b00000000000000000000000000000000
+	FFSERVICE=32'b00000000000000000000000000000000
+	DIGESTCHECK=32'b00000000000000000000000000000000
+	IAPSERVICE=32'b00000000000000000000000000000000
+	IAPAUTOUPD=32'b00000000000000000000000000000000
+	HI_REL=32'b00000000000000000000000000000000
+	SYS_SERV_CMD=4'b0001
+	SYS_SERV_STAT=4'b0010
+	SYS_SERV_REQ=4'b0011
+	MBX_ECCSTATUS=4'b0100
+	MBX_WCNT=4'b0101
+	MBX_RCNT=4'b0110
+	MBX_WADRDESC=4'b0111
+	MBX_RADRDESC=4'b1000
+	MBX_WDATA=4'b1010
+	MBX_RDATA=4'b1011
+	SYS_SERV_USER=4'b1100
+   Generated name = CoreSysServices_PF_APBS_Z4
+Running optimization stage 1 on CoreSysServices_PF_APBS_Z4 .......
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":732:3:732:8|Pruning unused register ca_sysserv_inprog_r. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":643:3:643:8|Pruning unused register ac_mbx_rddone_r. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":406:3:406:8|Pruning unused register ca_unrecog_cmd_r1. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":406:3:406:8|Pruning unused register ca_unrecog_cmd_r2. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":406:3:406:8|Pruning unused register ca_unrecog_cmd_r3. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":406:3:406:8|Pruning unused register ca_unrecog_cmd_r4. Make sure that there are no unused intermediate registers.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 3 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 4 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 5 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 6 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 7 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 8 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 9 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 10 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 11 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 12 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 13 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 14 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 15 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 16 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 17 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 18 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 19 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 20 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 21 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 22 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 23 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 24 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 25 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 26 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 27 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 28 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 29 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 30 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL208 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":358:3:358:8|All reachable assignments to bit 31 of reg_sysservuser[31:0] assign 0, register removed by optimization.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[16] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[17] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[18] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[19] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[20] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[21] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[22] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[23] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[24] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[25] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[26] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[27] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[28] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[29] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[30] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Optimizing register bit reg_sysservcmd[31] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[16] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[17] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[18] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[19] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[20] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[21] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[22] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[23] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[24] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[25] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[26] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[27] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[28] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[29] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[30] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Optimizing register bit reg_sysservstat[31] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[6] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[7] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[8] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[9] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[10] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[11] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[12] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[13] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[14] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[15] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[16] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[17] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[18] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[19] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[20] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[21] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[22] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[23] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[24] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[25] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[26] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[27] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[28] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[29] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[30] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Optimizing register bit reg_sysservreq[31] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[2] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[3] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[4] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[5] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[6] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[7] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[8] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[9] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[10] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[11] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[12] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[13] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[14] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Optimizing register bit reg_mbxeccstat[15] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+
+Only the first 100 messages of id 'CL190' are reported. To see all messages use 'report_messages -log D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis\synlog\dsn_top_compiler.srr -id CL190' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {CL190} -count unlimited' in the Tcl shell.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":437:3:437:8|Pruning register bits 31 to 6 of reg_sysservreq[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":380:3:380:8|Pruning register bits 31 to 16 of reg_sysservcmd[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":553:3:553:8|Pruning register bits 31 to 9 of reg_mbxradrdesc[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":566:3:566:8|Pruning register bits 31 to 9 of reg_mbxwadrdesc[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":394:3:394:8|Pruning register bits 31 to 16 of reg_sysservstat[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":485:3:485:8|Pruning register bits 31 to 2 of reg_mbxeccstat[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on CoreSysServices_PF_APBS_Z4 (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+@N: CG774 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":3937:7:3937:18|Found Component SYS_SERVICES in library work
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v":38:7:38:35|Synthesizing module CoreSysServices_PF_ReqArbiter in library CORESYSSERVICES_PF_LIB.
+
+	FAMILY=32'b00000000000000000000000000011010
+	SNSERVICE=32'b00000000000000000000000000000000
+	UCSERVICE=32'b00000000000000000000000000000000
+	DVSERVICE=32'b00000000000000000000000000000000
+	DCSERVICE=32'b00000000000000000000000000000000
+	RDDIGEST=32'b00000000000000000000000000000000
+	QUERYSECSERVICE=32'b00000000000000000000000000000000
+	RDDEBUGINFO=32'b00000000000000000000000000000000
+	AUTHBITSTREAM=32'b00000000000000000000000000000000
+	AUTHIAPIMG=32'b00000000000000000000000000000000
+	DIGSIGSERVICE=32'b00000000000000000000000000000000
+	SECNVMWR=32'b00000000000000000000000000000000
+	SECNVMRD=32'b00000000000000000000000000000000
+	PUFEMSERVICE=32'b00000000000000000000000000000000
+	NONCESERVICE=32'b00000000000000000000000000000000
+	FFSERVICE=32'b00000000000000000000000000000000
+	DIGESTCHECK=32'b00000000000000000000000000000000
+	IAPSERVICE=32'b00000000000000000000000000000000
+	IAPAUTOUPD=32'b00000000000000000000000000000000
+	HI_REL=32'b00000000000000000000000000000000
+	ARB_IDLE_ST=3'b000
+	ARB_FFNONTIMED_ST=3'b001
+	ARB_FFTIMED_ST=3'b010
+	ARB_SYSSERV_ST=3'b011
+	ARB_DONE_ST=3'b100
+	ARB_IDLE_ST_H3_0=9'b100000011
+	ARB_IDLE_ST_H3_1=9'b000000011
+	ARB_IDLE_ST_H3_2=9'b100000001
+	ARB_IDLE_ST_H3_3=9'b100000010
+	ARB_IDLE_ST_H3_4=9'b100000111
+	ARB_IDLE_ST_H3_5=9'b100001011
+	ARB_IDLE_ST_H3_6=9'b100010011
+	ARB_IDLE_ST_H3_7=9'b100100011
+	ARB_IDLE_ST_H3_8=9'b101000011
+	ARB_IDLE_ST_H3_9=9'b110000011
+	ARB_FFNONTIMED_ST_H3_0=9'b110100100
+	ARB_FFNONTIMED_ST_H3_1=9'b010100100
+	ARB_FFNONTIMED_ST_H3_2=9'b100100100
+	ARB_FFNONTIMED_ST_H3_3=9'b110000100
+	ARB_FFNONTIMED_ST_H3_4=9'b110100000
+	ARB_FFNONTIMED_ST_H3_5=9'b110100101
+	ARB_FFNONTIMED_ST_H3_6=9'b110100110
+	ARB_FFNONTIMED_ST_H3_7=9'b110101100
+	ARB_FFNONTIMED_ST_H3_8=9'b110110100
+	ARB_FFNONTIMED_ST_H3_9=9'b111100100
+	ARB_FFTIMED_ST_H3_0=9'b010101000
+	ARB_FFTIMED_ST_H3_1=9'b000101000
+	ARB_FFTIMED_ST_H3_2=9'b010001000
+	ARB_FFTIMED_ST_H3_3=9'b010100000
+	ARB_FFTIMED_ST_H3_4=9'b010101001
+	ARB_FFTIMED_ST_H3_5=9'b010101010
+	ARB_FFTIMED_ST_H3_6=9'b010101100
+	ARB_FFTIMED_ST_H3_7=9'b010111000
+	ARB_FFTIMED_ST_H3_8=9'b011101000
+	ARB_FFTIMED_ST_H3_9=9'b110101000
+	ARB_SYSSERV_ST_H3_0=9'b100110000
+	ARB_SYSSERV_ST_H3_1=9'b000110000
+	ARB_SYSSERV_ST_H3_2=9'b100010000
+	ARB_SYSSERV_ST_H3_3=9'b100100000
+	ARB_SYSSERV_ST_H3_4=9'b100110001
+	ARB_SYSSERV_ST_H3_5=9'b100110010
+	ARB_SYSSERV_ST_H3_6=9'b100110100
+	ARB_SYSSERV_ST_H3_7=9'b100111000
+	ARB_SYSSERV_ST_H3_8=9'b101110000
+	ARB_SYSSERV_ST_H3_9=9'b110110000
+	ARB_DONE_ST_H3_0=9'b111000000
+	ARB_DONE_ST_H3_1=9'b011000000
+	ARB_DONE_ST_H3_2=9'b101000000
+	ARB_DONE_ST_H3_3=9'b110000000
+	ARB_DONE_ST_H3_4=9'b111000001
+	ARB_DONE_ST_H3_5=9'b111000010
+	ARB_DONE_ST_H3_6=9'b111000100
+	ARB_DONE_ST_H3_7=9'b111001000
+	ARB_DONE_ST_H3_8=9'b111010000
+	ARB_DONE_ST_H3_9=9'b111100000
+	OPTIMIZE=32'b00000000000000000000000000000001
+	arb_curr_state_width=32'b00000000000000000000000000000011
+	arb_next_state_width=32'b00000000000000000000000000000011
+   Generated name = CoreSysServices_PF_ReqArbiter_Z5
+@W: CG133 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v":170:14:170:37|Object FAULT_DET_FSM_REQARBITER is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on CoreSysServices_PF_ReqArbiter_Z5 .......
+Finished optimization stage 1 on CoreSysServices_PF_ReqArbiter_Z5 (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":30:7:30:30|Synthesizing module CoreSysServices_PF_SSIIF in library CORESYSSERVICES_PF_LIB.
+
+	HI_REL=32'b00000000000000000000000000000000
+	SSI_IDLE=3'b000
+	SSI_CMD_PHASE=3'b001
+	SSI_REQ_PHASE=3'b010
+	SSI_ACK_WAIT=3'b011
+	SSI_RESP_PHASE=3'b100
+	SSI_RESP_WAIT=3'b101
+	SSI_IDLE_H3_0=10'b0100000101
+	SSI_IDLE_H3_1=10'b0000000101
+	SSI_IDLE_H3_2=10'b0100000001
+	SSI_IDLE_H3_3=10'b0100000100
+	SSI_IDLE_H3_4=10'b0100000111
+	SSI_IDLE_H3_5=10'b0100001101
+	SSI_IDLE_H3_6=10'b0100010101
+	SSI_IDLE_H3_7=10'b0100100101
+	SSI_IDLE_H3_8=10'b0101000101
+	SSI_IDLE_H3_9=10'b0110000101
+	SSI_IDLE_H3_10=10'b1100000101
+	SSI_CMD_PHASE_H3_0=10'b1000000110
+	SSI_CMD_PHASE_H3_1=10'b0000000110
+	SSI_CMD_PHASE_H3_2=10'b1000000010
+	SSI_CMD_PHASE_H3_3=10'b1000000100
+	SSI_CMD_PHASE_H3_4=10'b1000000111
+	SSI_CMD_PHASE_H3_5=10'b1000001110
+	SSI_CMD_PHASE_H3_6=10'b1000010110
+	SSI_CMD_PHASE_H3_7=10'b1000100110
+	SSI_CMD_PHASE_H3_8=10'b1001000110
+	SSI_CMD_PHASE_H3_9=10'b1010000110
+	SSI_CMD_PHASE_H3_10=10'b1100000110
+	SSI_REQ_PHASE_H3_0=10'b1101001000
+	SSI_REQ_PHASE_H3_1=10'b0101001000
+	SSI_REQ_PHASE_H3_2=10'b1001001000
+	SSI_REQ_PHASE_H3_3=10'b1100001000
+	SSI_REQ_PHASE_H3_4=10'b1101000000
+	SSI_REQ_PHASE_H3_5=10'b1101001001
+	SSI_REQ_PHASE_H3_6=10'b1101001010
+	SSI_REQ_PHASE_H3_7=10'b1101001100
+	SSI_REQ_PHASE_H3_8=10'b1101011000
+	SSI_REQ_PHASE_H3_9=10'b1101101000
+	SSI_REQ_PHASE_H3_10=10'b1111001000
+	SSI_ACK_WAIT_H3_0=10'b0101010000
+	SSI_ACK_WAIT_H3_1=10'b0001010000
+	SSI_ACK_WAIT_H3_2=10'b0100010000
+	SSI_ACK_WAIT_H3_3=10'b0101000000
+	SSI_ACK_WAIT_H3_4=10'b0101010001
+	SSI_ACK_WAIT_H3_5=10'b0101010010
+	SSI_ACK_WAIT_H3_6=10'b0101010100
+	SSI_ACK_WAIT_H3_7=10'b0101011000
+	SSI_ACK_WAIT_H3_8=10'b0101110000
+	SSI_ACK_WAIT_H3_9=10'b0111010000
+	SSI_ACK_WAIT_H3_10=10'b1101010000
+	SSI_RESP_PHASE_H3_0=10'b1001100000
+	SSI_RESP_PHASE_H3_1=10'b0001100000
+	SSI_RESP_PHASE_H3_2=10'b1000100000
+	SSI_RESP_PHASE_H3_3=10'b1001000000
+	SSI_RESP_PHASE_H3_4=10'b1001100001
+	SSI_RESP_PHASE_H3_5=10'b1001100010
+	SSI_RESP_PHASE_H3_6=10'b1001100100
+	SSI_RESP_PHASE_H3_7=10'b1001101000
+	SSI_RESP_PHASE_H3_8=10'b1001110000
+	SSI_RESP_PHASE_H3_9=10'b1011100000
+	SSI_RESP_PHASE_H3_10=10'b1101100000
+	SSI_RESP_WAIT_H3_0=10'b1110000000
+	SSI_RESP_WAIT_H3_1=10'b0110000000
+	SSI_RESP_WAIT_H3_2=10'b1010000000
+	SSI_RESP_WAIT_H3_3=10'b1100000000
+	SSI_RESP_WAIT_H3_4=10'b1110000001
+	SSI_RESP_WAIT_H3_5=10'b1110000010
+	SSI_RESP_WAIT_H3_6=10'b1110000100
+	SSI_RESP_WAIT_H3_7=10'b1110001000
+	SSI_RESP_WAIT_H3_8=10'b1110010000
+	SSI_RESP_WAIT_H3_9=10'b1110100000
+	SSI_RESP_WAIT_H3_10=10'b1111000000
+	OPTIMIZE=32'b00000000000000000000000000000001
+	ssi_curr_state_width=32'b00000000000000000000000000000011
+	ssi_next_state_width=32'b00000000000000000000000000000011
+   Generated name = CoreSysServices_PF_SSIIF_Z6
+@W: CG133 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":181:14:181:32|Object FAULT_DET_FSM_SSIIF is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on CoreSysServices_PF_SSIIF_Z6 .......
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":535:3:535:8|Pruning unused register SS_BUSY_r. Make sure that there are no unused intermediate registers.
+@W: CL207 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":575:3:575:8|All reachable assignments to SS_ABORT assign 0, register removed by optimization.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":535:3:535:8|Sharing sequential element cs_req_r and merging SS_REQ. Add a syn_preserve attribute to the element to prevent sharing.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":535:3:535:8|Sharing sequential element cs_cmd_r and merging SS_CMD. Add a syn_preserve attribute to the element to prevent sharing.
+Finished optimization stage 1 on CoreSysServices_PF_SSIIF_Z6 (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":32:7:32:30|Synthesizing module CoreSysServices_PF_MBXIF in library CORESYSSERVICES_PF_LIB.
+
+	HI_REL=32'b00000000000000000000000000000000
+	MBX_IDLE=4'b0000
+	MBXWR_LD_PHASE=4'b0001
+	MBXWR_PHASE=4'b0010
+	MBXWR_DONE_PHASE=4'b0011
+	MBXRD_LD_PHASE=4'b0100
+	MBXRD_PHASE=4'b0101
+	MBXRD_WAIT_PHASE1=4'b0110
+	MBXRD_WAIT_PHASE2=4'b0111
+	MBXRD_WAIT_PHASE3=4'b1000
+	MBXRD_WAIT_PHASE4=4'b1001
+	MBXRD_DONEWAIT_PHASE=4'b1010
+	MBXRD_DONE_PHASE=4'b1011
+	MBX_IDLE_H3_0=17'b10000000000000011
+	MBX_IDLE_H3_1=17'b00000000000000011
+	MBX_IDLE_H3_2=17'b10000000000000001
+	MBX_IDLE_H3_3=17'b10000000000000010
+	MBX_IDLE_H3_4=17'b10000000000000111
+	MBX_IDLE_H3_5=17'b10000000000001011
+	MBX_IDLE_H3_6=17'b10000000000010011
+	MBX_IDLE_H3_7=17'b10000000000100011
+	MBX_IDLE_H3_8=17'b10000000001000011
+	MBX_IDLE_H3_9=17'b10000000010000011
+	MBX_IDLE_H3_10=17'b10000000100000011
+	MBX_IDLE_H3_11=17'b10000001000000011
+	MBX_IDLE_H3_12=17'b10000010000000011
+	MBX_IDLE_H3_13=17'b10000100000000011
+	MBX_IDLE_H3_14=17'b10001000000000011
+	MBX_IDLE_H3_15=17'b10010000000000011
+	MBX_IDLE_H3_16=17'b10100000000000011
+	MBX_IDLE_H3_17=17'b11000000000000011
+	MBXWR_LD_PHASE_H3_0=17'b11010001000000100
+	MBXWR_LD_PHASE_H3_1=17'b01010001000000100
+	MBXWR_LD_PHASE_H3_2=17'b10010001000000100
+	MBXWR_LD_PHASE_H3_3=17'b11000001000000100
+	MBXWR_LD_PHASE_H3_4=17'b11010000000000100
+	MBXWR_LD_PHASE_H3_5=17'b11010001000000000
+	MBXWR_LD_PHASE_H3_6=17'b11010001000000101
+	MBXWR_LD_PHASE_H3_7=17'b11010001000000110
+	MBXWR_LD_PHASE_H3_8=17'b11010001000001100
+	MBXWR_LD_PHASE_H3_9=17'b11010001000010100
+	MBXWR_LD_PHASE_H3_10=17'b11010001000100100
+	MBXWR_LD_PHASE_H3_11=17'b11010001001000100
+	MBXWR_LD_PHASE_H3_12=17'b11010001010000100
+	MBXWR_LD_PHASE_H3_13=17'b11010001100000100
+	MBXWR_LD_PHASE_H3_14=17'b11010011000000100
+	MBXWR_LD_PHASE_H3_15=17'b11010101000000100
+	MBXWR_LD_PHASE_H3_16=17'b11011001000000100
+	MBXWR_LD_PHASE_H3_17=17'b11110001000000100
+	MBXWR_PHASE_H3_0=17'b01010001000001000
+	MBXWR_PHASE_H3_1=17'b00010001000001000
+	MBXWR_PHASE_H3_2=17'b01000001000001000
+	MBXWR_PHASE_H3_3=17'b01010000000001000
+	MBXWR_PHASE_H3_4=17'b01010001000000000
+	MBXWR_PHASE_H3_5=17'b01010001000001001
+	MBXWR_PHASE_H3_6=17'b01010001000001010
+	MBXWR_PHASE_H3_7=17'b01010001000001100
+	MBXWR_PHASE_H3_8=17'b01010001000011000
+	MBXWR_PHASE_H3_9=17'b01010001000101000
+	MBXWR_PHASE_H3_10=17'b01010001001001000
+	MBXWR_PHASE_H3_11=17'b01010001010001000
+	MBXWR_PHASE_H3_12=17'b01010001100001000
+	MBXWR_PHASE_H3_13=17'b01010011000001000
+	MBXWR_PHASE_H3_14=17'b01010101000001000
+	MBXWR_PHASE_H3_15=17'b01011001000001000
+	MBXWR_PHASE_H3_16=17'b01110001000001000
+	MBXWR_PHASE_H3_17=17'b11010001000001000
+	MBXWR_DONE_PHASE_H3_0=17'b10010001000010000
+	MBXWR_DONE_PHASE_H3_1=17'b00010001000010000
+	MBXWR_DONE_PHASE_H3_2=17'b10000001000010000
+	MBXWR_DONE_PHASE_H3_3=17'b10010000000010000
+	MBXWR_DONE_PHASE_H3_4=17'b10010001000000000
+	MBXWR_DONE_PHASE_H3_5=17'b10010001000010001
+	MBXWR_DONE_PHASE_H3_6=17'b10010001000010010
+	MBXWR_DONE_PHASE_H3_7=17'b10010001000010100
+	MBXWR_DONE_PHASE_H3_8=17'b10010001000011000
+	MBXWR_DONE_PHASE_H3_9=17'b10010001000110000
+	MBXWR_DONE_PHASE_H3_10=17'b10010001001010000
+	MBXWR_DONE_PHASE_H3_11=17'b10010001010010000
+	MBXWR_DONE_PHASE_H3_12=17'b10010001100010000
+	MBXWR_DONE_PHASE_H3_13=17'b10010011000010000
+	MBXWR_DONE_PHASE_H3_14=17'b10010101000010000
+	MBXWR_DONE_PHASE_H3_15=17'b10011001000010000
+	MBXWR_DONE_PHASE_H3_16=17'b10110001000010000
+	MBXWR_DONE_PHASE_H3_17=17'b11010001000010000
+	MBXRD_LD_PHASE_H3_0=17'b00010001000100000
+	MBXRD_LD_PHASE_H3_1=17'b00000001000100000
+	MBXRD_LD_PHASE_H3_2=17'b00010000000100000
+	MBXRD_LD_PHASE_H3_3=17'b00010001000000000
+	MBXRD_LD_PHASE_H3_4=17'b00010001000100001
+	MBXRD_LD_PHASE_H3_5=17'b00010001000100010
+	MBXRD_LD_PHASE_H3_6=17'b00010001000100100
+	MBXRD_LD_PHASE_H3_7=17'b00010001000101000
+	MBXRD_LD_PHASE_H3_8=17'b00010001000110000
+	MBXRD_LD_PHASE_H3_9=17'b00010001001100000
+	MBXRD_LD_PHASE_H3_10=17'b00010001010100000
+	MBXRD_LD_PHASE_H3_11=17'b00010001100100000
+	MBXRD_LD_PHASE_H3_12=17'b00010011000100000
+	MBXRD_LD_PHASE_H3_13=17'b00010101000100000
+	MBXRD_LD_PHASE_H3_14=17'b00011001000100000
+	MBXRD_LD_PHASE_H3_15=17'b00110001000100000
+	MBXRD_LD_PHASE_H3_16=17'b01010001000100000
+	MBXRD_LD_PHASE_H3_17=17'b10010001000100000
+	MBXRD_PHASE_H3_0=17'b11000001001000000
+	MBXRD_PHASE_H3_1=17'b01000001001000000
+	MBXRD_PHASE_H3_2=17'b10000001001000000
+	MBXRD_PHASE_H3_3=17'b11000000001000000
+	MBXRD_PHASE_H3_4=17'b11000001000000000
+	MBXRD_PHASE_H3_5=17'b11000001001000001
+	MBXRD_PHASE_H3_6=17'b11000001001000010
+	MBXRD_PHASE_H3_7=17'b11000001001000100
+	MBXRD_PHASE_H3_8=17'b11000001001001000
+	MBXRD_PHASE_H3_9=17'b11000001001010000
+	MBXRD_PHASE_H3_10=17'b11000001001100000
+	MBXRD_PHASE_H3_11=17'b11000001011000000
+	MBXRD_PHASE_H3_12=17'b11000001101000000
+	MBXRD_PHASE_H3_13=17'b11000011001000000
+	MBXRD_PHASE_H3_14=17'b11000101001000000
+	MBXRD_PHASE_H3_15=17'b11001001001000000
+	MBXRD_PHASE_H3_16=17'b11010001001000000
+	MBXRD_PHASE_H3_17=17'b11100001001000000
+	MBXRD_WAIT_PHASE1_H3_0=17'b01000001010000000
+	MBXRD_WAIT_PHASE1_H3_1=17'b00000001010000000
+	MBXRD_WAIT_PHASE1_H3_2=17'b01000000010000000
+	MBXRD_WAIT_PHASE1_H3_3=17'b01000001000000000
+	MBXRD_WAIT_PHASE1_H3_4=17'b01000001010000001
+	MBXRD_WAIT_PHASE1_H3_5=17'b01000001010000010
+	MBXRD_WAIT_PHASE1_H3_6=17'b01000001010000100
+	MBXRD_WAIT_PHASE1_H3_7=17'b01000001010001000
+	MBXRD_WAIT_PHASE1_H3_8=17'b01000001010010000
+	MBXRD_WAIT_PHASE1_H3_9=17'b01000001010100000
+	MBXRD_WAIT_PHASE1_H3_10=17'b01000001011000000
+	MBXRD_WAIT_PHASE1_H3_11=17'b01000001110000000
+	MBXRD_WAIT_PHASE1_H3_12=17'b01000011010000000
+	MBXRD_WAIT_PHASE1_H3_13=17'b01000101010000000
+	MBXRD_WAIT_PHASE1_H3_14=17'b01001001010000000
+	MBXRD_WAIT_PHASE1_H3_15=17'b01010001010000000
+	MBXRD_WAIT_PHASE1_H3_16=17'b01100001010000000
+	MBXRD_WAIT_PHASE1_H3_17=17'b11000001010000000
+	MBXRD_WAIT_PHASE2_H3_0=17'b10000001100000000
+	MBXRD_WAIT_PHASE2_H3_1=17'b00000001100000000
+	MBXRD_WAIT_PHASE2_H3_2=17'b10000000100000000
+	MBXRD_WAIT_PHASE2_H3_3=17'b10000001000000000
+	MBXRD_WAIT_PHASE2_H3_4=17'b10000001100000001
+	MBXRD_WAIT_PHASE2_H3_5=17'b10000001100000010
+	MBXRD_WAIT_PHASE2_H3_6=17'b10000001100000100
+	MBXRD_WAIT_PHASE2_H3_7=17'b10000001100001000
+	MBXRD_WAIT_PHASE2_H3_8=17'b10000001100010000
+	MBXRD_WAIT_PHASE2_H3_9=17'b10000001100100000
+	MBXRD_WAIT_PHASE2_H3_10=17'b10000001101000000
+	MBXRD_WAIT_PHASE2_H3_11=17'b10000001110000000
+	MBXRD_WAIT_PHASE2_H3_12=17'b10000011100000000
+	MBXRD_WAIT_PHASE2_H3_13=17'b10000101100000000
+	MBXRD_WAIT_PHASE2_H3_14=17'b10001001100000000
+	MBXRD_WAIT_PHASE2_H3_15=17'b10010001100000000
+	MBXRD_WAIT_PHASE2_H3_16=17'b10100001100000000
+	MBXRD_WAIT_PHASE2_H3_17=17'b11000001100000000
+	MBXRD_WAIT_PHASE3_H3_0=17'b11010010000000000
+	MBXRD_WAIT_PHASE3_H3_1=17'b01010010000000000
+	MBXRD_WAIT_PHASE3_H3_2=17'b10010010000000000
+	MBXRD_WAIT_PHASE3_H3_3=17'b11000010000000000
+	MBXRD_WAIT_PHASE3_H3_4=17'b11010000000000000
+	MBXRD_WAIT_PHASE3_H3_5=17'b11010010000000001
+	MBXRD_WAIT_PHASE3_H3_6=17'b11010010000000010
+	MBXRD_WAIT_PHASE3_H3_7=17'b11010010000000100
+	MBXRD_WAIT_PHASE3_H3_8=17'b11010010000001000
+	MBXRD_WAIT_PHASE3_H3_9=17'b11010010000010000
+	MBXRD_WAIT_PHASE3_H3_10=17'b11010010000100000
+	MBXRD_WAIT_PHASE3_H3_11=17'b11010010001000000
+	MBXRD_WAIT_PHASE3_H3_12=17'b11010010010000000
+	MBXRD_WAIT_PHASE3_H3_13=17'b11010010100000000
+	MBXRD_WAIT_PHASE3_H3_14=17'b11010011000000000
+	MBXRD_WAIT_PHASE3_H3_15=17'b11010110000000000
+	MBXRD_WAIT_PHASE3_H3_16=17'b11011010000000000
+	MBXRD_WAIT_PHASE3_H3_17=17'b11110010000000000
+	MBXRD_WAIT_PHASE4_H3_0=17'b01010100000000000
+	MBXRD_WAIT_PHASE4_H3_1=17'b00010100000000000
+	MBXRD_WAIT_PHASE4_H3_2=17'b01000100000000000
+	MBXRD_WAIT_PHASE4_H3_3=17'b01010000000000000
+	MBXRD_WAIT_PHASE4_H3_4=17'b01010100000000001
+	MBXRD_WAIT_PHASE4_H3_5=17'b01010100000000010
+	MBXRD_WAIT_PHASE4_H3_6=17'b01010100000000100
+	MBXRD_WAIT_PHASE4_H3_7=17'b01010100000001000
+	MBXRD_WAIT_PHASE4_H3_8=17'b01010100000010000
+	MBXRD_WAIT_PHASE4_H3_9=17'b01010100000100000
+	MBXRD_WAIT_PHASE4_H3_10=17'b01010100001000000
+	MBXRD_WAIT_PHASE4_H3_11=17'b01010100010000000
+	MBXRD_WAIT_PHASE4_H3_12=17'b01010100100000000
+	MBXRD_WAIT_PHASE4_H3_13=17'b01010101000000000
+	MBXRD_WAIT_PHASE4_H3_14=17'b01010110000000000
+	MBXRD_WAIT_PHASE4_H3_15=17'b01011100000000000
+	MBXRD_WAIT_PHASE4_H3_16=17'b01110100000000000
+	MBXRD_WAIT_PHASE4_H3_17=17'b11010100000000000
+	MBXRD_DONEWAIT_PHASE_H3_0=17'b10011000000000000
+	MBXRD_DONEWAIT_PHASE_H3_1=17'b00011000000000000
+	MBXRD_DONEWAIT_PHASE_H3_2=17'b10001000000000000
+	MBXRD_DONEWAIT_PHASE_H3_3=17'b10010000000000000
+	MBXRD_DONEWAIT_PHASE_H3_4=17'b10011000000000001
+	MBXRD_DONEWAIT_PHASE_H3_5=17'b10011000000000010
+	MBXRD_DONEWAIT_PHASE_H3_6=17'b10011000000000100
+	MBXRD_DONEWAIT_PHASE_H3_7=17'b10011000000001000
+	MBXRD_DONEWAIT_PHASE_H3_8=17'b10011000000010000
+	MBXRD_DONEWAIT_PHASE_H3_9=17'b10011000000100000
+	MBXRD_DONEWAIT_PHASE_H3_10=17'b10011000001000000
+	MBXRD_DONEWAIT_PHASE_H3_11=17'b10011000010000000
+	MBXRD_DONEWAIT_PHASE_H3_12=17'b10011000100000000
+	MBXRD_DONEWAIT_PHASE_H3_13=17'b10011001000000000
+	MBXRD_DONEWAIT_PHASE_H3_14=17'b10011010000000000
+	MBXRD_DONEWAIT_PHASE_H3_15=17'b10011100000000000
+	MBXRD_DONEWAIT_PHASE_H3_16=17'b10111000000000000
+	MBXRD_DONEWAIT_PHASE_H3_17=17'b11011000000000000
+	MBXRD_DONE_PHASE_H3_0=17'b11100000000000000
+	MBXRD_DONE_PHASE_H3_1=17'b01100000000000000
+	MBXRD_DONE_PHASE_H3_2=17'b10100000000000000
+	MBXRD_DONE_PHASE_H3_3=17'b11000000000000000
+	MBXRD_DONE_PHASE_H3_4=17'b11100000000000001
+	MBXRD_DONE_PHASE_H3_5=17'b11100000000000010
+	MBXRD_DONE_PHASE_H3_6=17'b11100000000000100
+	MBXRD_DONE_PHASE_H3_7=17'b11100000000001000
+	MBXRD_DONE_PHASE_H3_8=17'b11100000000010000
+	MBXRD_DONE_PHASE_H3_9=17'b11100000000100000
+	MBXRD_DONE_PHASE_H3_10=17'b11100000001000000
+	MBXRD_DONE_PHASE_H3_11=17'b11100000010000000
+	MBXRD_DONE_PHASE_H3_12=17'b11100000100000000
+	MBXRD_DONE_PHASE_H3_13=17'b11100001000000000
+	MBXRD_DONE_PHASE_H3_14=17'b11100010000000000
+	MBXRD_DONE_PHASE_H3_15=17'b11100100000000000
+	MBXRD_DONE_PHASE_H3_16=17'b11101000000000000
+	MBXRD_DONE_PHASE_H3_17=17'b11110000000000000
+	OPTIMIZE=32'b00000000000000000000000000000001
+	mbx_curr_state_width=32'b00000000000000000000000000000100
+	mbx_next_state_width=32'b00000000000000000000000000000100
+   Generated name = CoreSysServices_PF_MBXIF_Z7
+@W: CG133 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":373:14:373:32|Object FAULT_DET_FSM_MBXIF is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on CoreSysServices_PF_MBXIF_Z7 .......
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":1235:3:1235:8|Pruning unused register BKIF_WRHOLD_READY. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":1185:3:1185:8|Pruning unused register BKIF_MBXWDATA_NXTREQ_r. Make sure that there are no unused intermediate registers.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":1185:3:1185:8|Sharing sequential element cm_addr_r and merging MBX_ADDR. Add a syn_preserve attribute to the element to prevent sharing.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":1185:3:1185:8|Sharing sequential element BKIF_MBX_WEN and merging MBX_WRITE. Add a syn_preserve attribute to the element to prevent sharing.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":1185:3:1185:8|Sharing sequential element BKIF_MBX_REN and merging MBX_READ. Add a syn_preserve attribute to the element to prevent sharing.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":1185:3:1185:8|Sharing sequential element BKIF_MBXWDATA_CLRREQ and merging MBX_WRITE. Add a syn_preserve attribute to the element to prevent sharing.
+Finished optimization stage 1 on CoreSysServices_PF_MBXIF_Z7 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v":3937:7:3937:18|Synthesizing module SYS_SERVICES in library work.
+Running optimization stage 1 on SYS_SERVICES .......
+Finished optimization stage 1 on SYS_SERVICES (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":45:7:45:29|Synthesizing module CoreSysServices_PF_Ctrl in library CORESYSSERVICES_PF_LIB.
+
+	FAMILY=32'b00000000000000000000000000011010
+	SNSERVICE=32'b00000000000000000000000000000001
+	UCSERVICE=32'b00000000000000000000000000000000
+	DVSERVICE=32'b00000000000000000000000000000000
+	DCSERVICE=32'b00000000000000000000000000000000
+	RDDIGEST=32'b00000000000000000000000000000000
+	QUERYSECSERVICE=32'b00000000000000000000000000000000
+	RDDEBUGINFO=32'b00000000000000000000000000000000
+	RDENVMPARAMETERS=32'b00000000000000000000000000000000
+	EXECUICSCRIPT=32'b00000000000000000000000000000000
+	UICAUTHBITSTREAM=32'b00000000000000000000000000000000
+	AUTHBITSTREAM=32'b00000000000000000000000000000000
+	AUTHIAPIMG=32'b00000000000000000000000000000000
+	DIGSIGSERVICE=32'b00000000000000000000000000000000
+	SECNVMWR=32'b00000000000000000000000000000000
+	SECNVMRD=32'b00000000000000000000000000000000
+	PUFEMSERVICE=32'b00000000000000000000000000000000
+	NONCESERVICE=32'b00000000000000000000000000000000
+	FFSERVICE=32'b00000000000000000000000000000000
+	FF_TIMEOUT_VAL=32'b00100000000000000000000000000000
+	FF_MAILBOX_ADDR=32'b00000000000000000000000100000000
+	DIGESTCHECK=32'b00000000000000000000000000000000
+	IAPSERVICE=32'b00000000000000000000000000000000
+	IAPAUTOUPD=32'b00000000000000000000000000000000
+	OSC_2MHZ_ON=32'b00000000000000000000000000000000
+	HI_REL=32'b00000000000000000000000000000000
+	DIE_RTPF500ZT=32'b00000000000000000000000000000000
+	C_IDLE=3'b000
+	C_MBXWR_PHASE=3'b001
+	C_SSIREQ_PHASE=3'b010
+	C_MBXRDWAIT_PHASE=3'b011
+	C_MBXRD_PHASE=3'b100
+	C_STATUS_PHASE=3'b101
+	C_IDLE_H3_0=10'b0100000101
+	C_IDLE_H3_1=10'b0000000101
+	C_IDLE_H3_2=10'b0100000001
+	C_IDLE_H3_3=10'b0100000100
+	C_IDLE_H3_4=10'b0100000111
+	C_IDLE_H3_5=10'b0100001101
+	C_IDLE_H3_6=10'b0100010101
+	C_IDLE_H3_7=10'b0100100101
+	C_IDLE_H3_8=10'b0101000101
+	C_IDLE_H3_9=10'b0110000101
+	C_IDLE_H3_10=10'b1100000101
+	C_MBXWR_PHASE_H3_0=10'b1000000110
+	C_MBXWR_PHASE_H3_1=10'b0000000110
+	C_MBXWR_PHASE_H3_2=10'b1000000010
+	C_MBXWR_PHASE_H3_3=10'b1000000100
+	C_MBXWR_PHASE_H3_4=10'b1000000111
+	C_MBXWR_PHASE_H3_5=10'b1000001110
+	C_MBXWR_PHASE_H3_6=10'b1000010110
+	C_MBXWR_PHASE_H3_7=10'b1000100110
+	C_MBXWR_PHASE_H3_8=10'b1001000110
+	C_MBXWR_PHASE_H3_9=10'b1010000110
+	C_MBXWR_PHASE_H3_10=10'b1100000110
+	C_SSIREQ_PHASE_H3_0=10'b1101001000
+	C_SSIREQ_PHASE_H3_1=10'b0101001000
+	C_SSIREQ_PHASE_H3_2=10'b1001001000
+	C_SSIREQ_PHASE_H3_3=10'b1100001000
+	C_SSIREQ_PHASE_H3_4=10'b1101000000
+	C_SSIREQ_PHASE_H3_5=10'b1101001001
+	C_SSIREQ_PHASE_H3_6=10'b1101001010
+	C_SSIREQ_PHASE_H3_7=10'b1101001100
+	C_SSIREQ_PHASE_H3_8=10'b1101011000
+	C_SSIREQ_PHASE_H3_9=10'b1101101000
+	C_SSIREQ_PHASE_H3_10=10'b1111001000
+	C_MBXRDWAIT_PHASE_H3_0=10'b0101010000
+	C_MBXRDWAIT_PHASE_H3_1=10'b0001010000
+	C_MBXRDWAIT_PHASE_H3_2=10'b0100010000
+	C_MBXRDWAIT_PHASE_H3_3=10'b0101000000
+	C_MBXRDWAIT_PHASE_H3_4=10'b0101010001
+	C_MBXRDWAIT_PHASE_H3_5=10'b0101010010
+	C_MBXRDWAIT_PHASE_H3_6=10'b0101010100
+	C_MBXRDWAIT_PHASE_H3_7=10'b0101011000
+	C_MBXRDWAIT_PHASE_H3_8=10'b0101110000
+	C_MBXRDWAIT_PHASE_H3_9=10'b0111010000
+	C_MBXRDWAIT_PHASE_H3_10=10'b1101010000
+	C_MBXRD_PHASE_H3_0=10'b1001100000
+	C_MBXRD_PHASE_H3_1=10'b0001100000
+	C_MBXRD_PHASE_H3_2=10'b1000100000
+	C_MBXRD_PHASE_H3_3=10'b1001000000
+	C_MBXRD_PHASE_H3_4=10'b1001100001
+	C_MBXRD_PHASE_H3_5=10'b1001100010
+	C_MBXRD_PHASE_H3_6=10'b1001100100
+	C_MBXRD_PHASE_H3_7=10'b1001101000
+	C_MBXRD_PHASE_H3_8=10'b1001110000
+	C_MBXRD_PHASE_H3_9=10'b1011100000
+	C_MBXRD_PHASE_H3_10=10'b1101100000
+	C_STATUS_PHASE_H3_0=10'b1110000000
+	C_STATUS_PHASE_H3_1=10'b0110000000
+	C_STATUS_PHASE_H3_2=10'b1010000000
+	C_STATUS_PHASE_H3_3=10'b1100000000
+	C_STATUS_PHASE_H3_4=10'b1110000001
+	C_STATUS_PHASE_H3_5=10'b1110000010
+	C_STATUS_PHASE_H3_6=10'b1110000100
+	C_STATUS_PHASE_H3_7=10'b1110001000
+	C_STATUS_PHASE_H3_8=10'b1110010000
+	C_STATUS_PHASE_H3_9=10'b1110100000
+	C_STATUS_PHASE_H3_10=10'b1111000000
+	OPTIMIZE=32'b00000000000000000000000000000001
+	main_curr_state_width=32'b00000000000000000000000000000011
+	main_next_state_width=32'b00000000000000000000000000000011
+   Generated name = CoreSysServices_PF_Ctrl_Z8
+@N: CG179 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1740:23:1740:31|Removing redundant assignment.
+@W: CG133 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":424:15:424:35|Object FAULT_DET_FSM_PF_CTRL is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on CoreSysServices_PF_Ctrl_Z8 .......
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1563:3:1563:8|Pruning unused register ff_usr_busy. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1252:3:1252:8|Pruning unused register usr_ff_inprog. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1225:3:1225:8|Pruning unused register usr_sysserv_inprog. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":969:3:969:8|Pruning unused register ac_mbxwdata_upd_r. Make sure that there are no unused intermediate registers.
+@W: CL169 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":969:3:969:8|Pruning unused register ac_mbxrdata_upd_r. Make sure that there are no unused intermediate registers.
+@W: CL113 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1590:3:1590:8|Feedback mux created for signal ff_osc2mhz_on. To avoid the feedback mux, assign values explicitly under all conditions of conditional assignment statements.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1137:3:1137:8|Sharing sequential element serv_req and merging sysserv_req_r1. Add a syn_preserve attribute to the element to prevent sharing.
+@W: CL250 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":1590:3:1590:8|All reachable assignments to ff_osc2mhz_on assign 0, register removed by optimization
+Finished optimization stage 1 on CoreSysServices_PF_Ctrl_Z8 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v":43:7:43:70|Synthesizing module PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES in library CORESYSSERVICES_PF_LIB.
+
+	FAMILY=32'b00000000000000000000000000011010
+	SNSERVICE=32'b00000000000000000000000000000001
+	UCSERVICE=32'b00000000000000000000000000000000
+	DVSERVICE=32'b00000000000000000000000000000000
+	DCSERVICE=32'b00000000000000000000000000000000
+	RDDIGEST=32'b00000000000000000000000000000000
+	QUERYSECSERVICE=32'b00000000000000000000000000000000
+	RDDEBUGINFO=32'b00000000000000000000000000000000
+	RDENVMPARAMETERS=32'b00000000000000000000000000000000
+	AUTHBITSTREAM=32'b00000000000000000000000000000000
+	AUTHIAPIMG=32'b00000000000000000000000000000000
+	DIGSIGSERVICE=32'b00000000000000000000000000000000
+	SECNVMWR=32'b00000000000000000000000000000000
+	SECNVMRD=32'b00000000000000000000000000000000
+	PUFEMSERVICE=32'b00000000000000000000000000000000
+	NONCESERVICE=32'b00000000000000000000000000000000
+	DIGESTCHECK=32'b00000000000000000000000000000000
+	IAPSERVICE=32'b00000000000000000000000000000000
+	IAPAUTOUPD=32'b00000000000000000000000000000000
+	FFSERVICE=32'b00000000000000000000000000000000
+	FF_TIMEOUT_VAL=32'b00100000000000000000000000000000
+	FF_MAILBOX_ADDR=32'b00000000000000000000000100000000
+	OSC_2MHZ_ON=32'b00000000000000000000000000000000
+	HI_REL=32'b00000000000000000000000000000000
+	DIE_RTPF500ZT=32'b00000000000000000000000000000000
+	EXECUICSCRIPT=32'b00000000000000000000000000000000
+	UICAUTHBITSTREAM=32'b00000000000000000000000000000000
+   Generated name = PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_Z9
+@W: CG360 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v":198:17:198:20|Removing wire busy, as there is no assignment to it.
+Running optimization stage 1 on PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_Z9 .......
+Finished optimization stage 1 on PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_Z9 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v":46:7:46:27|Synthesizing module PF_SYSTEM_SERVICES_C0 in library work.
+Running optimization stage 1 on PF_SYSTEM_SERVICES_C0 .......
+Finished optimization stage 1 on PF_SYSTEM_SERVICES_C0 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v":1:7:1:16|Synthesizing module start_sync in library work.
+Running optimization stage 1 on start_sync .......
+Finished optimization stage 1 on start_sync (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+@N: CG364 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Synthesizing module dsn_top in library work.
+Running optimization stage 1 on dsn_top .......
+Finished optimization stage 1 on dsn_top (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on dsn_top .......
+Finished optimization stage 2 on dsn_top (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+Running optimization stage 2 on start_sync .......
+Finished optimization stage 2 on start_sync (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+Running optimization stage 2 on PF_SYSTEM_SERVICES_C0 .......
+Finished optimization stage 2 on PF_SYSTEM_SERVICES_C0 (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+Running optimization stage 2 on PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_Z9 .......
+Finished optimization stage 2 on PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_Z9 (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 132MB)
+Running optimization stage 2 on CoreSysServices_PF_Ctrl_Z8 .......
+@W: CL246 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":229:16:229:25|Input port bits 3 to 2 of ac_reg_req[3:0] are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":235:16:235:32|Input port bits 31 to 9 of ac_calc_mbxwraddr[31:0] are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v":236:16:236:32|Input port bits 31 to 9 of ac_calc_mbxrdaddr[31:0] are unused. Assign logic for all port bits or change the input port size.
+Finished optimization stage 2 on CoreSysServices_PF_Ctrl_Z8 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on SYS_SERVICES .......
+Finished optimization stage 2 on SYS_SERVICES (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on CoreSysServices_PF_MBXIF_Z7 .......
+@A: CL153 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":373:14:373:32|*Unassigned bits of FAULT_DET_FSM_MBXIF are referenced and tied to 0 -- simulation mismatch possible.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v":336:17:336:26|Input BKIF_ABORT is unused.
+Finished optimization stage 2 on CoreSysServices_PF_MBXIF_Z7 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on CoreSysServices_PF_SSIIF_Z6 .......
+@A: CL153 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":181:14:181:32|*Unassigned bits of FAULT_DET_FSM_SSIIF are referenced and tied to 0 -- simulation mismatch possible.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v":161:16:161:22|Input SS_BUSY is unused.
+Finished optimization stage 2 on CoreSysServices_PF_SSIIF_Z6 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on CoreSysServices_PF_ReqArbiter_Z5 .......
+@A: CL153 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v":170:14:170:37|*Unassigned bits of FAULT_DET_FSM_REQARBITER are referenced and tied to 0 -- simulation mismatch possible.
+Finished optimization stage 2 on CoreSysServices_PF_ReqArbiter_Z5 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on CoreSysServices_PF_APBS_Z4 .......
+@N: CL135 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":521:3:521:8|Found sequential shift ca_mbx_ren_r4 with address depth of 4 words and data bit width of 1.
+@W: CL177 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":272:3:272:8|Sharing sequential element reg_sysservreq_bit_1_r and merging ac_reg_req. Add a syn_preserve attribute to the element to prevent sharing.
+@W: CL246 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":143:16:143:20|Input port bits 31 to 6 of PADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":143:16:143:20|Input port bits 1 to 0 of PADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v":154:16:154:30|Input ca_main_reg_wen is unused.
+Finished optimization stage 2 on CoreSysServices_PF_APBS_Z4 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on PF_OSC_C0 .......
+Finished optimization stage 2 on PF_OSC_C0 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on PF_OSC_C0_PF_OSC_C0_0_PF_OSC .......
+Finished optimization stage 2 on PF_OSC_C0_PF_OSC_C0_0_PF_OSC (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on OSC_RC160MHZ .......
+Finished optimization stage 2 on OSC_RC160MHZ (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on PF_INIT_MONITOR_C0 .......
+Finished optimization stage 2 on PF_INIT_MONITOR_C0 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR .......
+Finished optimization stage 2 on PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on BANKCTRL_GPIO .......
+Finished optimization stage 2 on BANKCTRL_GPIO (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on BANKCTRL_HSIO .......
+Finished optimization stage 2 on BANKCTRL_HSIO (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on INIT .......
+Finished optimization stage 2 on INIT (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on PF_CLK_DIV_C0 .......
+Finished optimization stage 2 on PF_CLK_DIV_C0 (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV .......
+Finished optimization stage 2 on PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on GND .......
+Finished optimization stage 2 on GND (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on VCC .......
+Finished optimization stage 2 on VCC (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on ICB_CLKDIV .......
+Finished optimization stage 2 on ICB_CLKDIV (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 132MB)
+Running optimization stage 2 on dsn_reader_Z3 .......
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Pruning register bits 31 to 23 of poll_count[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CL201 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Trying to extract state machine for register state.
+Extracted state machine for register state
+State machine has 4 reachable states with original encodings of:
+   00
+   01
+   10
+   11
+@N: CL201 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Trying to extract state machine for register stage.
+Extracted state machine for register stage
+State machine has 8 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+   101
+   110
+   111
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Pruning register bits 31 to 3 of apb_req_wdata[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL260 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v":56:4:56:9|Pruning register bit 1 of apb_req_wdata[2:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+Finished optimization stage 2 on dsn_reader_Z3 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2 .......
+@W: CL279 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v":38:4:38:9|Pruning register bits 31 to 26 of wait_count[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CL201 :"D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v":38:4:38:9|Trying to extract state machine for register state.
+Extracted state machine for register state
+State machine has 4 reachable states with original encodings of:
+   00
+   01
+   10
+   11
+Finished optimization stage 2 on snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on CORERESET_PF_C0 .......
+Finished optimization stage 2 on CORERESET_PF_C0 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF .......
+@N: CL135 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v":58:0:58:5|Found sequential shift dff with address depth of 16 words and data bit width of 1.
+Finished optimization stage 2 on CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on CoreAPB3_C0 .......
+Finished optimization stage 2 on CoreAPB3_C0 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on CoreAPB3_Z1 .......
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":72:36:72:40|Input IADDR is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":73:13:73:19|Input PRESETN is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":74:13:74:16|Input PCLK is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":105:18:105:25|Input PRDATAS1 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":106:18:106:25|Input PRDATAS2 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":107:18:107:25|Input PRDATAS3 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":108:18:108:25|Input PRDATAS4 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":109:18:109:25|Input PRDATAS5 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":110:18:110:25|Input PRDATAS6 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":111:18:111:25|Input PRDATAS7 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":112:18:112:25|Input PRDATAS8 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":113:18:113:25|Input PRDATAS9 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":114:18:114:26|Input PRDATAS10 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":115:18:115:26|Input PRDATAS11 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":116:18:116:26|Input PRDATAS12 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":117:18:117:26|Input PRDATAS13 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":118:18:118:26|Input PRDATAS14 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":119:18:119:26|Input PRDATAS15 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":122:13:122:20|Input PREADYS1 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":123:13:123:20|Input PREADYS2 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":124:13:124:20|Input PREADYS3 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":125:13:125:20|Input PREADYS4 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":126:13:126:20|Input PREADYS5 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":127:13:127:20|Input PREADYS6 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":128:13:128:20|Input PREADYS7 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":129:13:129:20|Input PREADYS8 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":130:13:130:20|Input PREADYS9 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":131:13:131:21|Input PREADYS10 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":132:13:132:21|Input PREADYS11 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":133:13:133:21|Input PREADYS12 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":134:13:134:21|Input PREADYS13 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":135:13:135:21|Input PREADYS14 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":136:13:136:21|Input PREADYS15 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":139:13:139:21|Input PSLVERRS1 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":140:13:140:21|Input PSLVERRS2 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":141:13:141:21|Input PSLVERRS3 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":142:13:142:21|Input PSLVERRS4 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":143:13:143:21|Input PSLVERRS5 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":144:13:144:21|Input PSLVERRS6 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":145:13:145:21|Input PSLVERRS7 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":146:13:146:21|Input PSLVERRS8 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":147:13:147:21|Input PSLVERRS9 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":148:13:148:22|Input PSLVERRS10 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":149:13:149:22|Input PSLVERRS11 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":150:13:150:22|Input PSLVERRS12 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":151:13:151:22|Input PSLVERRS13 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":152:13:152:22|Input PSLVERRS14 is unused.
+@N: CL159 :"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":153:13:153:22|Input PSLVERRS15 is unused.
+Finished optimization stage 2 on CoreAPB3_Z1 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+Running optimization stage 2 on COREAPB3_MUXPTOB3 .......
+Finished optimization stage 2 on COREAPB3_MUXPTOB3 (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 132MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis\synwork\layer0.duruntime
+
+

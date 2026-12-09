@@ -1,0 +1,200 @@
+#OPTIONS:"|-layerid|0|-orig_srs|D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\synthesis\\synwork\\dsn_top_comp.srs|-top|dsn_top|-prodtype|synplify_pro|-infer_seqShift|-primux|-dspmac|-pqdpadd|-fixsmult|-sdff_counter|-divnmod|-nram|-actel|-I|D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\synthesis\\|-I|C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\lib|-sysv|-devicelib|C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\lib\\generic\\acg5.v|-encrypt|-pro|-ui|-fid2|-ram|-sharing|on|-ll|2000|-autosm|-lib|work|-lib|work|-lib|work|-lib|COREAPB3_LIB|-lib|COREAPB3_LIB|-lib|COREAPB3_LIB|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|CORESYSSERVICES_PF_LIB|-lib|CORESYSSERVICES_PF_LIB|-lib|CORESYSSERVICES_PF_LIB|-lib|CORESYSSERVICES_PF_LIB|-lib|CORESYSSERVICES_PF_LIB|-lib|CORESYSSERVICES_PF_LIB|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work"
+#CUR:"C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\bin64\\c_ver.exe":1745943498
+#CUR:"C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\lib\\generic\\acg5.v":1745932376
+#CUR:"C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\lib\\vlog\\hypermods.v":1745942006
+#CUR:"C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\lib\\vlog\\scemi_objects.v":1745942006
+#CUR:"C:\\Microchip\\Libero_SoC_2025.1\\Libero_SoC\\Synplify_Pro\\lib\\vlog\\scemi_pipes.svh":1745942006
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\syn_comps.v":1796638340
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\CORERESET_PF_C0\\CORERESET_PF_C0_0\\core\\corereset_pf.v":1796636446
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\CORERESET_PF_C0\\CORERESET_PF_C0.v":1796636447
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\DirectCore\\CoreAPB3\\4.2.100\\rtl\\vlog\\core\\coreapb3_muxptob3.v":1796316248
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\DirectCore\\CoreAPB3\\4.2.100\\rtl\\vlog\\core\\coreapb3_iaddr_reg.v":1796316248
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\DirectCore\\CoreAPB3\\4.2.100\\rtl\\vlog\\core\\coreapb3.v":1796316248
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\CoreAPB3_C0\\CoreAPB3_C0.v":1796636447
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_CLK_DIV_C0\\PF_CLK_DIV_C0_0\\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v":1796636445
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_CLK_DIV_C0\\PF_CLK_DIV_C0.v":1796636445
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_INIT_MONITOR_C0\\PF_INIT_MONITOR_C0_0\\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v":1796636446
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_INIT_MONITOR_C0\\PF_INIT_MONITOR_C0.v":1796636446
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_OSC_C0\\PF_OSC_C0_0\\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v":1796636445
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_OSC_C0\\PF_OSC_C0.v":1796636445
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\SgCore\\PF_SYSTEM_SERVICES\\3.0.103\\rtl\\vlog\\core\\CoreSysServices_PF_APBS.v":1796360976
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\SgCore\\PF_SYSTEM_SERVICES\\3.0.103\\rtl\\vlog\\core\\CoreSysServices_PF_MBXIF.v":1796360976
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\SgCore\\PF_SYSTEM_SERVICES\\3.0.103\\rtl\\vlog\\core\\CoreSysServices_PF_ReqArbiter.v":1796360976
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\SgCore\\PF_SYSTEM_SERVICES\\3.0.103\\rtl\\vlog\\core\\CoreSysServices_PF_SSIIF.v":1796360976
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\Actel\\SgCore\\PF_SYSTEM_SERVICES\\3.0.103\\rtl\\vlog\\core\\CoreSysServices_PF_Ctrl.v":1796360976
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_SYSTEM_SERVICES_C0\\PF_SYSTEM_SERVICES_C0_0\\rtl\\vlog\\core\\PF_System_Services.v":1796636447
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\PF_SYSTEM_SERVICES_C0\\PF_SYSTEM_SERVICES_C0.v":1796636447
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\hdl\\snvm_apb3_master.v":1796636006
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\hdl\\dsn_reader.v":1796636303
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\hdl\\start_sync.v":1796636101
+#CUR:"D:\\AdiSan\\PolarFire_DSN_Reader\\libero_2025_1\\component\\work\\dsn_top\\dsn_top.v":1796636448
+0			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v" verilog
+1			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v" verilog
+2			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v" verilog
+3			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v" verilog
+4			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v" verilog
+5			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v" verilog
+6			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v" verilog
+7			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v" verilog
+8			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v" verilog
+9			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v" verilog
+10			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v" verilog
+11			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v" verilog
+12			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v" verilog
+13			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v" verilog
+14			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v" verilog
+15			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v" verilog
+16			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v" verilog
+17			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v" verilog
+18			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v" verilog
+19			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v" verilog
+20			"D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v" verilog
+21			"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v" verilog
+22			"D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v" verilog
+23			"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v" verilog
+#Dependency Lists(Uses List)
+0 -1
+1 -1
+2 1
+3 -1
+4 -1
+5 4 3
+6 5
+7 0
+8 7
+9 0
+10 9
+11 0
+12 11
+13 -1
+14 -1
+15 -1
+16 -1
+17 0 14 16 15
+18 17 13
+19 18
+20 -1
+21 20
+22 -1
+23 22 19 12 10 8 21 2 6
+#Dependency Lists(Users Of)
+0 17 11 9 7
+1 2
+2 23
+3 5
+4 5
+5 6
+6 23
+7 8
+8 23
+9 10
+10 23
+11 12
+12 23
+13 18
+14 17
+15 17
+16 17
+17 18
+18 19
+19 23
+20 21
+21 23
+22 23
+23 -1
+#Design Unit to File Association
+module CORESYSSERVICES_PF_LIB PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES 18
+module CORESYSSERVICES_PF_LIB CoreSysServices_PF_Ctrl 17
+module CORESYSSERVICES_PF_LIB CoreSysServices_PF_SSIIF 16
+module CORESYSSERVICES_PF_LIB CoreSysServices_PF_ReqArbiter 15
+module CORESYSSERVICES_PF_LIB CoreSysServices_PF_MBXIF 14
+module CORESYSSERVICES_PF_LIB CoreSysServices_PF_APBS 13
+module COREAPB3_LIB CoreAPB3 5
+module COREAPB3_LIB coreapb3_iaddr_reg 4
+module COREAPB3_LIB COREAPB3_MUXPTOB3 3
+module work dsn_top 23
+module work start_sync 22
+module work dsn_reader 21
+module work snvm_apb3_master 20
+module work PF_SYSTEM_SERVICES_C0 19
+module work PF_OSC_C0 12
+module work PF_OSC_C0_PF_OSC_C0_0_PF_OSC 11
+module work PF_INIT_MONITOR_C0 10
+module work PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR 9
+module work PF_CLK_DIV_C0 8
+module work PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV 7
+module work CoreAPB3_C0 6
+module work CORERESET_PF_C0 2
+module work CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF 1
+module work CLKBUF_DIFF_ODT 0
+module work CLKBUF_DIFF 0
+module work MCHP_BLIC 0
+module work PFSOC_SCSM 0
+module work CORELNKTMR_V 0
+module work XCVR 0
+module work XCVR_VV 0
+module work XCVR_TEST 0
+module work XCVR_REF_CLK 0
+module work XCVR_REF_CLK_P 0
+module work XCVR_REF_CLK_N 0
+module work XCVR_PMA 0
+module work XCVR_PIPE 0
+module work XCVR_PIPE_AXI1 0
+module work XCVR_PIPE_AXI0 0
+module work XCVR_DUAL_PCS 0
+module work XCVR_APB_LINK_V2 0
+module work XCVR_APB_LINK_V 0
+module work XCVR_APB_LINK 0
+module work XCVR_8B10B 0
+module work XCVR_64B6XB 0
+module work VREFCTRL 0
+module work VREFBANKDYN 0
+module work VOLTAGEDETECT 0
+module work USPI 0
+module work UPROM 0
+module work TX_PLL 0
+module work TVS 0
+module work TAMPER 0
+module work SYS_SERVICES 0
+module work SYSRESET 0
+module work SYSCTRL_RESET_STATUS 0
+module work SCB 0
+module work QUADRST 0
+module work QUADRST_PCIE 0
+module work PLL 0
+module work PF_SPI 0
+module work PCIE 0
+module work PCIE_COMMON 0
+module work OSC_RC2MHZ 0
+module work OSC_RC200MHZ 0
+module work OSC_RC160MHZ 0
+module work LANERST 0
+module work LANECTRL 0
+module work IOD 0
+module work INIT 0
+module work ICB_NGMUX 0
+module work ICB_MUXING 0
+module work ICB_INT 0
+module work ICB_CLKSTOP 0
+module work ICB_CLKSTOP_EN 0
+module work ICB_CLKINT 0
+module work ICB_CLKDIV 0
+module work ICB_CLKDIVDELAY 0
+module work ICB_BANKCLK 0
+module work HS_IO_CLK 0
+module work GPSS_COMMON 0
+module work GLITCHDETECT 0
+module work ENFORCE 0
+module work DRI 0
+module work DLL 0
+module work DEBUG 0
+module work CRYPTO_SOC 0
+module work CRYPTO 0
+module work CRN_INT 0
+module work CRN_COMMON 0
+module work BANKEN 0
+module work BANKCTRL_HSIO 0
+module work BANKCTRL_GPIO 0
+module work BANKCTRLM 0
+module work APBS 0
+module work APBM 0

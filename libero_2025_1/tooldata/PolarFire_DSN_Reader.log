@@ -1,0 +1,16 @@
+Project Name: PolarFire_DSN_Reader
+Location: D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1
+Description: 
+Preferred HDL Type: Verilog
+
+#-----------------------------------------------------
+                  Device Details
+#-----------------------------------------------------
+
+Part Number    : MPF300TS-FCG1152I
+Family         : PolarFire
+Die            : MPF300TS
+Package        : FCG1152
+Speed          : STD
+Core Voltage   : 1.0
+Range          : IND

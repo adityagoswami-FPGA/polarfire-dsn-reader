@@ -1,0 +1,12 @@
+@N: MF472 |Synthesis running in Automatic Compile Point mode
+@N: MF474 |No compile point is identified in Automatic Compile Point mode
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_apbs.v":655:3:655:8|Removing sequential instance ac_mbx_rddone (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_APBS_Z4(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: FP130 |Promoting Net PF_CLK_DIV_C0_0.PF_CLK_DIV_C0_0.CLK_OUT on CLKINT  I_1 
+@N: FX1184 |Applying syn_allowed_resources blockrams=952 on top level netlist dsn_top 
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+@N: BN225 |Writing default property annotation file D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis\dsn_top.sap.
+@N: MO225 :"d:\adisan\polarfire_dsn_reader\hdl\snvm_apb3_master.v":38:4:38:9|There are no possible illegal states for state machine state[3:0] (in view: work.snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2(verilog)); safe FSM implementation is not required.
+@N: MO225 :"d:\adisan\polarfire_dsn_reader\hdl\dsn_reader.v":56:4:56:9|There are no possible illegal states for state machine state[3:0] (in view: work.dsn_reader_Z3(verilog)); safe FSM implementation is not required.

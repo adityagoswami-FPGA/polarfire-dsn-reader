@@ -1,0 +1,14 @@
+Detailed Resource Usage
+Module Name,Fabric 4LUT,Fabric DFF,Single-Ended I/O,Chip Globals
+CORERESET_PF_C0_0/CORERESET_PF_C0_0/Primitives,1,16,0,0
+CoreAPB3_C0_0/CoreAPB3_C0_0/u_mux_p_to_b3/Primitives,33,0,0,0
+PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/Primitives,0,0,0,1
+PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/Primitives,99,126,0,0
+PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/Primitives,92,52,0,0
+PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/Primitives,82,21,0,0
+PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_ReqArbiter/Primitives,11,7,0,0
+PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_SSIIF/Primitives,18,14,0,0
+Primitives/Primitives,0,0,3,0
+dsn_reader_0/Primitives,143,199,0,0
+dsn_reader_0/u_master/Primitives,169,69,0,0
+start_sync_0/Primitives,0,2,0,0

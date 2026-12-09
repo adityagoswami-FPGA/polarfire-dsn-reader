@@ -1,0 +1,45 @@
+Resource Usage Report for dsn_top 
+
+Mapping to part: mpf300tfcg1152std
+Cell usage:
+BANKCTRL_GPIO   3 uses
+BANKCTRL_HSIO   4 uses
+CLKINT          1 use
+ICB_CLKDIV      1 use
+INIT            1 use
+OSC_RC160MHZ    1 use
+SYS_SERVICES    1 use
+CFG1           3 uses
+CFG2           132 uses
+CFG3           84 uses
+CFG4           339 uses
+
+Carry cells:
+ARI1            93 uses - used for arithmetic functions
+
+
+Sequential Cells: 
+SLE            508 uses
+
+DSP Blocks:    0 of 924 (0%)
+
+I/O ports: 3
+I/O primitives: 3
+INBUF          1 use
+OUTBUF         2 uses
+
+
+Global Clock Buffers: 1
+
+Total LUTs:    651
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 0; LUTs = 0;
+RAM1K20  Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  508 + 0 + 0 + 0 = 508;
+Total number of LUTs after P&R:  651 + 0 + 0 + 0 = 651;
+

@@ -1,0 +1,28 @@
+#List of actual used RTLs.
+
+File                                                                                                                                                                   Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v"                                                                                     verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v"                                                                                                                   verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v"                                                         verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v"                      verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v"                            verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v"                                                                                                verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v"                           verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v"                           verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v"                      verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v"                            verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v"                                                                                 verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v"                                                  verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v"                                                               verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v"     verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v"                                                                         verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v"                              verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v"                                                                                                                   verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v"                                                                                                             verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v"                                                                     verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v"                                                 verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v"                                                                             verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v"                                                 verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v"                                       verilog                      IN PROJECT
+"D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v"                                        verilog                      IN PROJECT

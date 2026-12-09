@@ -1,0 +1,3 @@
+Info: Current Vault Location = C:\Microchip\Libero_SoC_2025.1\MicrochipCommon\vault
+Error: Failure when executing Tcl script. [ Line 9: Required Libero SoC 2025.2; found 2025.1 (2025.1.0.14). No project created. ]
+Error: The Execute Script command failed.

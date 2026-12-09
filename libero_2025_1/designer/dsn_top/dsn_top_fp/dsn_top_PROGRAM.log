@@ -1,0 +1,59 @@
+Software Version: 2025.1.0.14
+Programmer 'E20092RNDN' : JTAG TCK / SPI SCK frequency = 1 MHz
+programmer 'E20092RNDN' : FlashPro5
+Warning: The programmer with id 'E2008FAHWC' in the project file cannot be detected and connected.
+Opened 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_fp\dsn_top.pro'
+The 'open_project' command succeeded.
+Info: Programming is already enabled for device 'MPF300TS'.
+The 'enable_device' command succeeded.
+PPD file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/designer/dsn_top/dsn_top.ppd' has been loaded successfully.
+DESIGN : dsn_top;  CHECKSUM : D9C4;  PDB_VERSION : 1.0
+The 'set_programming_file' command succeeded.
+The 'set_programming_action' command succeeded.
+programmer 'E20092RNDN' : Scan Chain...
+Programmer 'E20092RNDN' : JTAG TCK / SPI SCK frequency = 1 MHz
+programmer 'E20092RNDN' : Check Chain...
+programmer 'E20092RNDN' : Scan and Check Chain PASSED.
+programmer 'E20092RNDN' : device 'MPF300TS' : Executing action PROGRAM
+Programmer 'E20092RNDN' : JTAG TCK / SPI SCK frequency = 4 MHz
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT Algo_version[16] = 0002
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT IDCODE[32] = 5f8131cf
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT ISC_ENABLE_RESULT[32] = 00000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT CRCERR[1] = 0
+programmer 'E20092RNDN' : device 'MPF300TS' : Programming Mode: JTAG
+programmer 'E20092RNDN' : device 'MPF300TS' : Programming FPGA Array and sNVM...
+programmer 'E20092RNDN' : device 'MPF300TS' : Calculating component bitstream digests using programming file...
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT Fabric component bitstream digest[256] = 7115fb543a987b39dc7b0bf2944b12227fda49f9a913e8f15599df8c87f7f263
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT sNVM component bitstream digest[256] = 79dfc8f8733ab3227a151990d92f5f1338fe8053c53c26cc7616cd593c8fd566
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT Entire bitstream digest[256] = 6468ae447908a9154834ca2040b557f3dc62bd3b4a537238cd1169488c88461b
+programmer 'E20092RNDN' : device 'MPF300TS' : Reading digests for all the segments from the device...
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT CHECK FABRIC digest[256] = 18cad6eccbfac5685b5f94e6b97c1d38272ffc4a69160daac0e30a89a74e5728
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT CC digest[256] = 41a03441dc0d59aad57e98fac7f650850bd3bae8318000ffdc8181fe185f94b2
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT SNVM digest[256] = 042a1b26dd273282f17848cce8913053f2412c9e46cdb5c0b19389d64b1ba3a4
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UL digest[256] = 50c11730db7a6ce3ca82e6016510ab99c27d2a09456c670649d2f5e2f6b04b0a
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST0 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST1 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST2 digest[256] = d45264ac8021c51b0e1a01764b865b74ccf1bec3d20c40078063d19891aba92e
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST3 digest[256] = 4bfb5927a93198eae8f0d920233d00439b9709d36eef982730206ad142fda5f5
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST4 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST5 digest[256] = d45264ac8021c51b0e1a01764b865b74ccf1bec3d20c40078063d19891aba92e
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST6 digest[256] = 4bfb5927a93198eae8f0d920233d00439b9709d36eef982730206ad142fda5f5
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UPERM digest[256] = 49a5818c4fff9561dff202eddf5d7b9dca9189afe8e0c6eb76de64f6726abb93
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT SYS digest[256] = e7250cf6e8a29ec2c90df8786357490888b1a25c723d4cb689103f277c1a5db8
+programmer 'E20092RNDN' : device 'MPF300TS' : Please refer to System Services User Guide for more details about different digests.
+programmer 'E20092RNDN' : device 'MPF300TS' : ===================================================================================
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT DSN[128] = 371f58cca6aa0513eccafc2bbc0f9d17
+programmer 'E20092RNDN' : device 'MPF300TS' : ===================================================================================
+programmer 'E20092RNDN' : Finished: Tue Dec  8 16:48:17 2026 (Elapsed time 00:01:46)
+programmer 'E20092RNDN' : device 'MPF300TS' : Executing action PROGRAM PASSED.
+programmer 'E20092RNDN' : Chain programming PASSED.
+Chain Programming Finished: Tue Dec  8 16:48:17 2026 (Elapsed time 00:01:46)
+
+                        o - o - o - o - o - o
+
+The 'run_selected_actions' command succeeded.
+Project saved.
+The 'save_project' command succeeded.
+Project closed.
+The 'close_project' command succeeded.
+The Execute Script command succeeded.

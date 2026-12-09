@@ -1,0 +1,11 @@
+DESIGN=dsn_top
+DESDIR=D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top
+TARGET_DIR=D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top
+FAM=PolarFire
+DIE=PA5M300TS
+PACKAGE=fcg1152
+PINRPT_BY_NAME=1
+PINRPT_BY_NUMBER=1
+PINRPT_BOARDLAYOUT=1
+BANK_REPORT=1
+IOREG_REPORT=1

@@ -1,0 +1,623 @@
+# Mon Dec  7 15:42:44 2026
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: HYD-LT-I77707A
+
+Implementation : synthesis
+Synopsys Microchip Technology Mapper, Version map202309act, Build 395R, Built Apr 29 2025 06:36:49, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 187MB peak: 187MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 189MB peak: 202MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 189MB peak: 202MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 191MB peak: 202MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 192MB peak: 202MB)
+
+
+Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 254MB peak: 254MB)
+
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1716:3:1716:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.NONFF_TIMED_ENTRY_FLAG because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FF_TIMED_ENTRY_FLAG. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1281:3:1281:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.fftimed_req_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ffnontimed_req_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BZ173 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":481:6:481:9|ROM BKIF_MBXWR_DONE_1[2:0] (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_MBXIF_Z7(verilog)) mapped in logic.
+@N: MO106 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":481:6:481:9|Found ROM BKIF_MBXWR_DONE_1[2:0] (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_MBXIF_Z7(verilog)) with 12 words by 3 bits.
+@N: BZ173 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":481:6:481:9|ROM mbx_wrinprog (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_MBXIF_Z7(verilog)) mapped in logic.
+@N: MO106 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":481:6:481:9|Found ROM mbx_wrinprog (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_MBXIF_Z7(verilog)) with 12 words by 1 bit.
+@N: BZ173 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1018:9:1018:12|ROM ucvalid_cmd_2 (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) mapped in logic.
+@N: MO106 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1018:9:1018:12|Found ROM ucvalid_cmd_2 (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) with 8 words by 1 bit.
+@N: BZ173 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1018:9:1018:12|ROM invalid_cmd_2 (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) mapped in logic.
+@N: MO106 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1018:9:1018:12|Found ROM invalid_cmd_2 (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) with 4 words by 1 bit.
+@N: BZ173 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\directcore\coreapb3\4.2.100\rtl\vlog\core\coreapb3.v":267:2:267:5|ROM CoreAPB3_C0_0.CoreAPB3_C0_0.iPSELS_raw_2[0] (in view: work.dsn_top(verilog)) mapped in logic.
+@N: MO106 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\directcore\coreapb3\4.2.100\rtl\vlog\core\coreapb3.v":267:2:267:5|Found ROM CoreAPB3_C0_0.CoreAPB3_C0_0.iPSELS_raw_2[0] (in view: work.dsn_top(verilog)) with 1 words by 1 bit.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_apbs.v":711:12:711:17|Removing sequential instance genblk1\.rd_cnt[8:0] (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_APBS_Z4(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 258MB peak: 258MB)
+
+Encoding state machine state[3:0] (in view: work.dsn_reader_Z3(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"d:\adisan\polarfire_dsn_reader\hdl\dsn_reader.v":56:4:56:9|There are no possible illegal states for state machine state[3:0] (in view: work.dsn_reader_Z3(verilog)); safe FSM implementation is not required.
+Encoding state machine stage[7:0] (in view: work.dsn_reader_Z3(verilog))
+original code -> new code
+   000 -> 00000001
+   001 -> 00000010
+   010 -> 00000100
+   011 -> 00001000
+   100 -> 00010000
+   101 -> 00100000
+   110 -> 01000000
+   111 -> 10000000
+@N: MO231 :"d:\adisan\polarfire_dsn_reader\hdl\dsn_reader.v":56:4:56:9|Found counter in view:work.dsn_reader_Z3(verilog) instance poll_count[22:0] 
+Encoding state machine state[3:0] (in view: work.snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"d:\adisan\polarfire_dsn_reader\hdl\snvm_apb3_master.v":38:4:38:9|There are no possible illegal states for state machine state[3:0] (in view: work.snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2(verilog)); safe FSM implementation is not required.
+@N: MO231 :"d:\adisan\polarfire_dsn_reader\hdl\snvm_apb3_master.v":38:4:38:9|Found counter in view:work.snvm_apb3_master_40000000_0s_1s_18446744073709551614s_18446744073709551615s_Z2(verilog) instance wait_count[25:0] 
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_apbs.v":804:3:804:8|Removing sequential instance ac_reg_req[2] (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_APBS_Z4(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_apbs.v":804:3:804:8|Removing sequential instance ac_reg_req[3] (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_APBS_Z4(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: MO231 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":877:12:877:17|Found counter in view:CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog) instance genblk1\.mbxwr_cnt[9:0] 
+@N: MO231 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":817:3:817:8|Found counter in view:CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog) instance calc_mbxwraddr[8:0] 
+@N: MO231 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":940:12:940:17|Found counter in view:CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog) instance genblk2\.mbxrd_cnt[9:0] 
+@N: MO231 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":798:3:798:8|Found counter in view:CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog) instance calc_mbxrdaddr[8:0] 
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance u_SSIIF.clr_ff_timed_entry_r (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":483:3:483:8|Removing sequential instance ca_reg_busy_r (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":455:3:455:8|Removing sequential instance USR_BUSY_int_r (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: MF179 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":900:82:900:113|Found 10 by 10 bit equality operator ('==') genblk1\.un6_mbxwr_done (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog))
+@N: MF179 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":960:71:960:102|Found 10 by 10 bit equality operator ('==') genblk2\.mbxrd_done (in view: CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl_Z8(verilog))
+@W: MO129 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1151:3:1151:8|Sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ca_unrecog_cmd is reduced to a combinational gate by constant propagation.
+
+Starting factoring (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 260MB peak: 260MB)
+
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":1252:3:1252:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_MBXIF.mbxrd_active_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbxrd_active_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_reqarbiter.v":401:3:401:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_FF_BUSY_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.SS_BUSY_SYNC_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.SS_BUSY_SYNC_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.ca_ss_busy_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":1252:3:1252:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_MBXIF.mbxwr_active_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbxwr_active_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1528:3:1528:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.sysserv_init_req (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[0] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[1] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[2] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[3] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[4] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[5] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[6] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[7] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[8] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[9] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[10] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[11] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[12] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[13] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[14] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1541:3:1541:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_exit_status[15] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1553:3:1553:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ff_init_req (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1731:2:1731:7|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FAULT_DET (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[0] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[1] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[2] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[3] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[4] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[5] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[6] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[7] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[8] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[9] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[10] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[11] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[12] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[13] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[14] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1491:3:1491:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_status[15] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1481:3:1481:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ss_req (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1500:3:1500:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbx_write (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1509:3:1509:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbx_read (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1518:3:1518:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbx_ecc[0] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1518:3:1518:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbx_ecc[1] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+
+Finished factoring (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 269MB peak: 269MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+NConnInternalConnection caching is on
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[0] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[1] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[2] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[3] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[4] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[5] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[10] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[11] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[12] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[13] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[14] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.BKIF_REG_STATUS_r[15] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_apbs.v":358:3:358:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservuser[2] (in view: work.dsn_top(verilog)) because it does not drive other instances.
+@N: BN362 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_apbs.v":307:3:307:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.apb_unrecog_cmd (in view: work.dsn_top(verilog)) because it does not drive other instances.
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 269MB peak: 270MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 269MB peak: 270MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 269MB peak: 270MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 269MB peak: 270MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 270MB peak: 270MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 277MB peak: 277MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:07s		    13.88ns		 655 /       508
+
+Added 0 Buffers
+Added 0 Cells via replication
+	Added 0 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+
+Added 0 Buffers
+Added 0 Cells via replication
+	Added 0 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 277MB peak: 278MB)
+
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 277MB peak: 278MB)
+
+
+Starting CDBProcessSetClockGroups... (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 277MB peak: 278MB)
+
+
+Finished with CDBProcessSetClockGroups (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 277MB peak: 278MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 228MB peak: 278MB)
+
+Writing Analyst data base D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis\synwork\dsn_top_m.srm
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:09s; Memory used current: 276MB peak: 278MB)
+
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+Writing Verilog Simulation files
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@N: BW103 |The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns.
+@N: BW107 |Synopsys Constraint File capacitance units using default value of 1pF 
+
+Finished Writing Verilog Simulation files (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 277MB peak: 278MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 277MB peak: 278MB)
+
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+  work
+  CORESYSSERVICES_PF_LIB
+  work
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+
+Start final timing analysis (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 274MB peak: 278MB)
+
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_osc_c0\pf_osc_c0_0\pf_osc_c0_pf_osc_c0_0_pf_osc.v":13:17:13:25|Blackbox OSC_RC160MHZ is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_init_monitor_c0\pf_init_monitor_c0_0\pf_init_monitor_c0_pf_init_monitor_c0_0_pf_init_monitor.v":107:12:107:25|Blackbox BANKCTRL_GPIO is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_init_monitor_c0\pf_init_monitor_c0_0\pf_init_monitor_c0_pf_init_monitor_c0_0_pf_init_monitor.v":86:12:86:25|Blackbox BANKCTRL_HSIO is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_init_monitor_c0\pf_init_monitor_c0_0\pf_init_monitor_c0_pf_init_monitor_c0_0_pf_init_monitor.v":52:53:52:58|Blackbox INIT is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@N: MT615 |Found clock osc_rc160mhz with period 5.87ns 
+@N: MT615 |Found clock PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV with period 23.47ns 
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Mon Dec  7 15:42:55 2026
+#
+
+
+Top view:               dsn_top
+Requested Frequency:    42.6 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\synthesis.fdc
+                       
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 15.555
+
+                                               Requested     Estimated     Requested     Estimated                Clock                             Clock           
+Starting Clock                                 Frequency     Frequency     Period        Period        Slack      Type                              Group           
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     42.6 MHz      126.3 MHz     23.474        7.919         15.555     generated (from osc_rc160mhz)     default_clkgroup
+osc_rc160mhz                                   170.4 MHz     NA            5.869         NA            NA         declared                          default_clkgroup
+System                                         100.0 MHz     NA            10.000        NA            21.977     system                            system_clkgroup 
+====================================================================================================================================================================
+Estimated period and frequency reported as NA means no slack depends directly on the clock waveform
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                                                                  |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Starting                                    Ending                                      |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                      PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV  |  23.474      21.977  |  No paths    -      |  No paths    -      |  No paths    -    
+PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV  PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV  |  23.474      15.555  |  No paths    -      |  No paths    -      |  No paths    -    
+===============================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                                                                    Starting                                                                               Arrival           
+Instance                                                                                                            Reference                                      Type     Pin     Net                    Time        Slack 
+                                                                                                                    Clock                                                                                                    
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_FFNONTIMEDREQ_INPROG     PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       ffnontimed_inprog      0.257       15.555
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FSM_WITH_ONEHOT\.main_curr_state[0]       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       main_curr_state[0]     0.237       15.683
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FSM_WITH_ONEHOT\.main_curr_state[1]       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       main_curr_state[1]     0.237       15.738
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FSM_WITH_ONEHOT\.main_curr_state[2]       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       main_curr_state[2]     0.237       15.796
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_FFTIMEDREQ_INPROG        PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       fftimed_inprog         0.257       16.035
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_SYSSERVREQ_INPROG        PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       ca_sysserv_inprog      0.237       16.180
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.ac_reg_req[0]                             PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       ac_reg_req[0]          0.237       16.596
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.genblk1\.mbxwr_cnt[0]                     PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       mbxwr_cnt[0]           0.257       16.643
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.genblk1\.mbxwr_cnt[2]                     PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       mbxwr_cnt[2]           0.257       16.742
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.genblk1\.mbxwr_cnt[1]                     PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      Q       mbxwr_cnt[1]           0.257       16.795
+=============================================================================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                  Starting                                                                                           Required           
+Instance                                                                                                          Reference                                      Type     Pin     Net                                Time         Slack 
+                                                                                                                  Clock                                                                                                                 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq[1]                       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       reg_sysservreq_7[1]                23.474       15.555
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq[2]                       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       reg_sysservreq_7[2]                23.474       15.555
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq[0]                       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       reg_sysservreq_7[0]                23.474       15.602
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservuser[1]                      PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       reg_sysservuser_6_iv_i[1]          23.474       15.641
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservuser[0]                      PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      EN      un2_ca_clrmbxrdata_upd_pedge_i     23.324       15.700
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.ac_mbxrdata_upd                         PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      EN      un2_ca_clrmbxrdata_upd_pedge       23.324       15.719
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.apb_rdvld                               PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      EN      un2_ca_clrmbxrdata_upd_pedge       23.324       15.719
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.apb_rdvld                               PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       apb_rdvld8_i_0                     23.474       15.739
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FSM_WITH_ONEHOT\.main_curr_state[0]     PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       main_next_state[0]                 23.474       15.785
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq[3]                       PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     SLE      D       reg_sysservreq_7[3]                23.474       15.798
+========================================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      23.474
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         23.474
+
+    - Propagation time:                      7.919
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     15.555
+
+    Number of logic level(s):                11
+    Starting point:                          PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_FFNONTIMEDREQ_INPROG / Q
+    Ending point:                            PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq[1] / D
+    The start point is clocked by            PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV [rising] (rise=0.000 fall=11.737 period=23.474) on pin CLK
+    The end   point is clocked by            PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV [rising] (rise=0.000 fall=11.737 period=23.474) on pin CLK
+
+Instance / Net                                                                                                               Pin      Pin               Arrival     No. of    
+Name                                                                                                                Type     Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_FFNONTIMEDREQ_INPROG     SLE      Q        Out     0.257     0.257 r     -         
+ffnontimed_inprog                                                                                                   Net      -        -       0.665     -           4         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ca_ff_inprog                              CFG2     A        In      -         0.922 r     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ca_ff_inprog                              CFG2     Y        Out     0.060     0.982 r     -         
+ca_ff_inprog                                                                                                        Net      -        -       0.766     -           10        
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.calc_mbxwraddr7                           CFG2     A        In      -         1.748 r     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.calc_mbxwraddr7                           CFG2     Y        Out     0.060     1.808 r     -         
+calc_mbxwraddr7                                                                                                     Net      -        -       0.701     -           6         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ucvalid_cmd8                              CFG3     B        In      -         2.510 r     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ucvalid_cmd8                              CFG3     Y        Out     0.103     2.613 f     -         
+ucvalid_cmd8                                                                                                        Net      -        -       0.139     -           1         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ucvalid_cmd_4_u                           CFG4     C        In      -         2.752 f     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ucvalid_cmd_4_u                           CFG4     Y        Out     0.172     2.924 f     -         
+ucvalid_cmd_4                                                                                                       Net      -        -       0.665     -           4         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.do_mbxwr                                  CFG3     B        In      -         3.589 f     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.do_mbxwr                                  CFG3     Y        Out     0.091     3.680 f     -         
+do_mbxwr                                                                                                            Net      -        -       0.665     -           4         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.PREADY_1_2                                CFG4     D        In      -         4.345 f     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.PREADY_1_2                                CFG4     Y        Out     0.274     4.618 r     -         
+PREADY_1_2                                                                                                          Net      -        -       0.139     -           1         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.PREADY_1                                  CFG4     B        In      -         4.758 r     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.PREADY_1                                  CFG4     Y        Out     0.098     4.856 r     -         
+PREADY_1                                                                                                            Net      -        -       0.665     -           4         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.apb_wren                                  CFG4     D        In      -         5.520 r     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.apb_wren                                  CFG4     Y        Out     0.250     5.770 f     -         
+apb_wren                                                                                                            Net      -        -       0.719     -           7         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.un1_apb_wren                              CFG3     A        In      -         6.489 f     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.un1_apb_wren                              CFG3     Y        Out     0.056     6.545 f     -         
+un1_apb_wren_i                                                                                                      Net      -        -       0.719     -           7         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq_7_1[1]                     CFG4     D        In      -         7.264 f     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq_7_1[1]                     CFG4     Y        Out     0.274     7.537 r     -         
+reg_sysservreq_7_1[1]                                                                                               Net      -        -       0.139     -           1         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq_7[1]                       CFG4     B        In      -         7.676 r     -         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq_7[1]                       CFG4     Y        Out     0.103     7.780 f     -         
+reg_sysservreq_7[1]                                                                                                 Net      -        -       0.139     -           1         
+PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.reg_sysservreq[1]                         SLE      D        In      -         7.919 f     -         
+==============================================================================================================================================================================
+Total path delay (propagation time + setup) of 7.919 is 1.798(22.7%) logic and 6.121(77.3%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+Detailed Report for Clock: System
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                     Starting                                                                           Arrival           
+Instance                                             Reference     Type     Pin               Net                                       Time        Slack 
+                                                     Clock                                                                                                
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+PF_INIT_MONITOR_C0_0.PF_INIT_MONITOR_C0_0.I_INIT     System        INIT     FABRIC_POR_N      PF_INIT_MONITOR_C0_0_FABRIC_POR_N         0.000       21.977
+PF_INIT_MONITOR_C0_0.PF_INIT_MONITOR_C0_0.I_INIT     System        INIT     UIC_INIT_DONE     PF_INIT_MONITOR_C0_0_DEVICE_INIT_DONE     0.000       22.012
+==========================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                 Starting                                              Required           
+Instance                                         Reference     Type     Pin     Net                    Time         Slack 
+                                                 Clock                                                                    
+--------------------------------------------------------------------------------------------------------------------------
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_0[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_1[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_2[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_3[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_4[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_5[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_6[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_7[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_8[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_9[0]     System        SLE      ALn     un1_INTERNAL_RST_i     23.451       21.977
+==========================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      23.474
+    - Setup time:                            0.023
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         23.451
+
+    - Propagation time:                      1.474
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 21.977
+
+    Number of logic level(s):                1
+    Starting point:                          PF_INIT_MONITOR_C0_0.PF_INIT_MONITOR_C0_0.I_INIT / FABRIC_POR_N
+    Ending point:                            CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_0[0] / ALn
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV [rising] (rise=0.000 fall=11.737 period=23.474) on pin CLK
+
+Instance / Net                                                Pin              Pin               Arrival     No. of    
+Name                                                 Type     Name             Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------
+PF_INIT_MONITOR_C0_0.PF_INIT_MONITOR_C0_0.I_INIT     INIT     FABRIC_POR_N     Out     0.000     0.000 f     -         
+PF_INIT_MONITOR_C0_0_FABRIC_POR_N                    Net      -                -       0.139     -           1         
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.un1_D            CFG2     B                In      -         0.139 f     -         
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.un1_D            CFG2     Y                Out     0.091     0.231 f     -         
+un1_INTERNAL_RST_i                                   Net      -                -       1.244     -           16        
+CORERESET_PF_C0_0.CORERESET_PF_C0_0.dff_0[0]         SLE      ALn              In      -         1.474 f     -         
+=======================================================================================================================
+Total path delay (propagation time + setup) of 1.497 is 0.115(7.7%) logic and 1.383(92.3%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:11s; CPU Time elapsed 0h:00m:10s; Memory used current: 275MB peak: 278MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:11s; CPU Time elapsed 0h:00m:11s; Memory used current: 275MB peak: 278MB)
+
+---------------------------------------
+Resource Usage Report for dsn_top 
+
+Mapping to part: mpf300tfcg1152std
+Cell usage:
+BANKCTRL_GPIO   3 uses
+BANKCTRL_HSIO   4 uses
+CLKINT          1 use
+ICB_CLKDIV      1 use
+INIT            1 use
+OSC_RC160MHZ    1 use
+SYS_SERVICES    1 use
+CFG1           3 uses
+CFG2           132 uses
+CFG3           84 uses
+CFG4           339 uses
+
+Carry cells:
+ARI1            93 uses - used for arithmetic functions
+
+
+Sequential Cells: 
+SLE            508 uses
+
+DSP Blocks:    0 of 924 (0%)
+
+I/O ports: 3
+I/O primitives: 3
+INBUF          1 use
+OUTBUF         2 uses
+
+
+Global Clock Buffers: 1
+
+Total LUTs:    651
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 0; LUTs = 0;
+RAM1K20  Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  508 + 0 + 0 + 0 = 508;
+Total number of LUTs after P&R:  651 + 0 + 0 + 0 = 651;
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:11s; CPU Time elapsed 0h:00m:11s; Memory used current: 134MB peak: 278MB)
+
+Process took 0h:00m:11s realtime, 0h:00m:11s cputime
+# Mon Dec  7 15:42:56 2026
+
+###########################################################]

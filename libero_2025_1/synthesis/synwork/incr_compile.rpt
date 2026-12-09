@@ -1,0 +1,224 @@
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: HYD-LT-I77707A
+
+Implementation : synthesis
+Synopsys HDL compiler and linker, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+Modified Files: 1
+FID:  path (prevtimestamp, timestamp)
+15       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20)
+
+*******************************************************************
+Modules that may have changed as a result of file changes: 72
+MID:  lib.cell.view
+9        work.APBM.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+10       work.APBS.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+11       work.BANKCTRLM.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+12       work.BANKCTRL_GPIO.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+13       work.BANKCTRL_HSIO.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+14       work.BANKEN.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+15       work.CLKBUF_DIFF.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+16       work.CLKBUF_DIFF_ODT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+17       work.CORELNKTMR_V.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+20       work.CRN_COMMON.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+21       work.CRN_INT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+22       work.CRYPTO.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+23       work.CRYPTO_SOC.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+25       work.DEBUG.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+26       work.DLL.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+27       work.DRI.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+28       work.ENFORCE.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+29       work.GLITCHDETECT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+30       work.GPSS_COMMON.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+31       work.HS_IO_CLK.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+32       work.ICB_BANKCLK.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+33       work.ICB_CLKDIV.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+34       work.ICB_CLKDIVDELAY.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+35       work.ICB_CLKINT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+36       work.ICB_CLKSTOP.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+37       work.ICB_CLKSTOP_EN.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+38       work.ICB_INT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+39       work.ICB_MUXING.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+40       work.ICB_NGMUX.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+41       work.INIT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+42       work.IOD.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+43       work.LANECTRL.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+44       work.LANERST.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+45       work.MCHP_BLIC.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+46       work.OSC_RC160MHZ.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+47       work.OSC_RC200MHZ.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+48       work.OSC_RC2MHZ.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+49       work.PCIE.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+50       work.PCIE_COMMON.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+51       work.PFSOC_SCSM.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+58       work.PF_SPI.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+60       work.PLL.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+61       work.QUADRST.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+62       work.QUADRST_PCIE.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+63       work.SCB.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+64       work.SYSCTRL_RESET_STATUS.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+65       work.SYSRESET.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+66       work.SYS_SERVICES.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+67       work.TAMPER.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+68       work.TVS.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+69       work.TX_PLL.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+70       work.UPROM.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+71       work.USPI.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+72       work.VOLTAGEDETECT.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+73       work.VREFBANKDYN.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+74       work.VREFCTRL.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+75       work.XCVR.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+76       work.XCVR_64B6XB.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+77       work.XCVR_8B10B.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+78       work.XCVR_APB_LINK.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+79       work.XCVR_APB_LINK_V.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+80       work.XCVR_APB_LINK_V2.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+81       work.XCVR_DUAL_PCS.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+82       work.XCVR_PIPE.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+83       work.XCVR_PIPE_AXI0.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+84       work.XCVR_PIPE_AXI1.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+85       work.XCVR_PMA.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+86       work.XCVR_REF_CLK.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+87       work.XCVR_REF_CLK_N.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+88       work.XCVR_REF_CLK_P.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+89       work.XCVR_TEST.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+90       work.XCVR_VV.verilog may have changed because the following files changed:
+                        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\syn_comps.v (2026-12-07 15:40:28, 2026-12-07 15:42:20) <-- (module definition)
+
+*******************************************************************
+Unmodified files: 27
+FID:  path (timestamp)
+0        C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v (2025-04-29 18:42:56)
+1        C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\vlog\hypermods.v (2025-04-29 21:23:26)
+2        C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\vlog\scemi_objects.v (2025-04-29 21:23:26)
+3        C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\vlog\scemi_pipes.svh (2025-04-29 21:23:26)
+4        D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v (2026-12-07 15:08:23)
+5        D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v (2026-12-07 15:03:26)
+6        D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v (2026-12-07 15:05:01)
+7        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v (2026-12-03 22:14:08)
+8        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v (2026-12-03 22:14:08)
+9        D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v (2026-12-03 22:14:08)
+10       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v (2026-12-04 10:39:36)
+11       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v (2026-12-04 10:39:36)
+12       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v (2026-12-04 10:39:36)
+13       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v (2026-12-04 10:39:36)
+14       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v (2026-12-04 10:39:36)
+16       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v (2026-12-07 15:10:47)
+17       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v (2026-12-07 15:10:46)
+18       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v (2026-12-07 15:10:47)
+19       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v (2026-12-07 15:10:45)
+20       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v (2026-12-07 15:10:45)
+21       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v (2026-12-07 15:10:46)
+22       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v (2026-12-07 15:10:46)
+23       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v (2026-12-07 15:10:45)
+24       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v (2026-12-07 15:10:45)
+25       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v (2026-12-07 15:10:47)
+26       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v (2026-12-07 15:10:47)
+27       D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v (2026-12-07 15:10:48)
+
+*******************************************************************
+Unchanged modules: 23
+MID:  lib.cell.view
+0        COREAPB3_LIB.COREAPB3_MUXPTOB3.verilog
+1        COREAPB3_LIB.CoreAPB3.verilog
+2        COREAPB3_LIB.coreapb3_iaddr_reg.verilog
+3        CORESYSSERVICES_PF_LIB.CoreSysServices_PF_APBS.verilog
+4        CORESYSSERVICES_PF_LIB.CoreSysServices_PF_Ctrl.verilog
+5        CORESYSSERVICES_PF_LIB.CoreSysServices_PF_MBXIF.verilog
+6        CORESYSSERVICES_PF_LIB.CoreSysServices_PF_ReqArbiter.verilog
+7        CORESYSSERVICES_PF_LIB.CoreSysServices_PF_SSIIF.verilog
+8        CORESYSSERVICES_PF_LIB.PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES.verilog
+18       work.CORERESET_PF_C0.verilog
+19       work.CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF.verilog
+24       work.CoreAPB3_C0.verilog
+52       work.PF_CLK_DIV_C0.verilog
+53       work.PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.verilog
+54       work.PF_INIT_MONITOR_C0.verilog
+55       work.PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.verilog
+56       work.PF_OSC_C0.verilog
+57       work.PF_OSC_C0_PF_OSC_C0_0_PF_OSC.verilog
+59       work.PF_SYSTEM_SERVICES_C0.verilog
+91       work.dsn_reader.verilog
+92       work.dsn_top.verilog
+93       work.snvm_apb3_master.verilog
+94       work.start_sync.verilog

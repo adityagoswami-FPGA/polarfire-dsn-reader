@@ -1,0 +1,17 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)
+
+Date      :  Mon Dec  7 15:10:47 2026
+Project   :  D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1
+Component :  PF_SYSTEM_SERVICES_C0
+Family    :  PolarFire
+
+
+HDL source files for all Synthesis and Simulation tools:
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_APBS.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_Ctrl.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_ReqArbiter.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_MBXIF.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_SSIIF.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_SYSTEM_SERVICES_C0/PF_SYSTEM_SERVICES_C0_0/rtl/vlog/core/PF_System_Services.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_SYSTEM_SERVICES_C0/PF_SYSTEM_SERVICES_C0.v
+

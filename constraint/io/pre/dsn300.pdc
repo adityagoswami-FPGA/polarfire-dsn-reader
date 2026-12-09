@@ -1,0 +1,68 @@
+# Microchip I/O Physical Design Constraints file
+
+# User I/O Constraints file 
+
+# Version: 2025.1 2025.1.0.14
+
+# Family: PolarFire , Die: MPF300TS , Package: FCG1152
+
+# Date generated: Tue Dec  8 16:29:30 2026 
+
+
+# 
+# User Locked I/O Bank Settings
+# 
+
+set_iobank -bank_name Bank6  \
+    -vcci 1.80               \
+    -fixed true
+
+
+# 
+# Unlocked I/O Bank Settings
+# The I/O Bank Settings can be locked by directly editing this file
+# or by making changes in the I/O Attribute Editor
+# 
+
+
+# 
+# User Locked I/O settings
+# 
+
+set_io -port_name done  \
+    -pin_name F22       \
+    -fixed true         \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name pass  \
+    -pin_name B26       \
+    -fixed true         \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name start  \
+    -pin_name H23        \
+    -fixed true          \
+    -RES_PULL None       \
+    -DIRECTION INPUT
+
+
+
+# 
+# Dedicated Peripheral I/O Settings
+# 
+
+
+# 
+# Unlocked I/O settings
+# The I/Os in this section are unplaced or placed but are not locked
+# the other listed attributes have been applied
+# 
+
+
+#
+#Ports using Dedicated Pins
+
+#
+

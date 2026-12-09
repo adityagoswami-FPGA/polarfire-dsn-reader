@@ -1,0 +1,12 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)
+
+Date      :  Mon Dec  7 15:10:45 2026
+Project   :  D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1
+Component :  PF_OSC_C0
+Family    :  PolarFire
+
+
+HDL source files for all Synthesis and Simulation tools:
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_OSC_C0/PF_OSC_C0.v
+

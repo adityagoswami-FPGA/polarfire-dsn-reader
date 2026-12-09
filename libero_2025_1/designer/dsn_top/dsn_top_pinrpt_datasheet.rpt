@@ -1,0 +1,16 @@
+----------------------------------------------------------------
+-Pin Report - Date: Mon Dec  7 15:46:38 2026 Pinchecksum: NOT-AVAILABLE
+-Product: Designer
+-Release: 2025.1
+-Version: 2025.1.0.14
+-Design Name: dsn_top
+-Family: PolarFire
+-Die: MPF300TS
+-Package: FCG1152
+-----------------------------------------------------------------
+
+Port  |Pin |Fixed |Function  |Bank     |I/O Std   |Direction    |Used I/O Reg       |User I/O Lock Down |Clamp Diode   |Resistor Pull                     |Use I/O Calibration from the lane |Schmitt Trigger |Vcm Input Range    |On Die Termination |Odt Value (Ohm) |Input Delay |Slew              |Output Drive (mA) |Impedance (ohm)  |Output Load (pF)         |Source Termination (Ohm) |Output Delay |
+------|----|------|----------|---------|----------|-------------|-------------------|-------------------|--------------|----------------------------------|----------------------------------|----------------|-------------------|-------------------|----------------|------------|------------------|------------------|-----------------|-------------------------|-------------------------|-------------|
+done   F22  Yes    HSIO64NB6  Bank6     LVCMOS18   Output        None                No                  ON             None                               No                                 ---              ---                 ---                 120              ---          OFF                8                  ---               5                         ---                       OFF           
+pass   B26  Yes    HSIO71NB6  Bank6     LVCMOS18   Output        None                No                  ON             None                               No                                 ---              ---                 ---                 120              ---          OFF                8                  ---               5                         ---                       OFF           
+start  H23  Yes    HSIO60PB6  Bank6     LVCMOS18   Input         None                No                  ON             None                               No                                 OFF              ---                 OFF                 120              OFF          ---                ---                ---               ---                       ---                       ---           

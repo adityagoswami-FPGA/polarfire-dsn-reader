@@ -1,0 +1,107 @@
+m255
+K4
+z2
+!s11f vlog 2024.3 2024.09, Sep 11 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/AdiSan/PolarFire_DSN_Reader/simulation
+vdsn_reader
+Z1 2D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v|D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v
+Z2 !s110 1796636440
+!i10b 1
+!s100 9[n=`2eQOjz0ZWmk?_JKG3
+IKH?bnEIe`4N^7DelzA0gN0
+R0
+w1796636303
+8D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v
+FD:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v
+!i122 2
+L0 3 139
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OW;L;2024.3;79
+r1
+!s85 0
+31
+Z5 !s108 1796636440.000000
+!s107 D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v|
+Z6 !s90 -vlog01compat|-work|dsn_tb_work|D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v|D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v|
+!s101 -O0
+!i113 1
+Z7 o-vlog01compat -work dsn_tb_work -O0
+Z8 tCvgOpt 0
+vsnvm_apb3_master
+R1
+R2
+!i10b 1
+!s100 `kDizh=`lPZS?@]O`86LL0
+ILgZL8PWD^z<KmH>hS<je`0
+R0
+w1796636006
+8D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v
+FD:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v
+!i122 2
+L0 2 78
+R3
+R4
+r1
+!s85 0
+31
+R5
+Z9 !s107 D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v|D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v|
+R6
+!s101 -O0
+!i113 1
+R7
+R8
+vstart_sync
+R1
+R2
+!i10b 1
+!s100 JkM5dPa]oGjRjIKei9>Am2
+I88bacd3N62BB<ic_m0DGR3
+R0
+w1796636101
+8D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v
+FD:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v
+!i122 2
+L0 1 18
+R3
+R4
+r1
+!s85 0
+31
+R5
+R9
+R6
+!s101 -O0
+!i113 1
+R7
+R8
+vtb_dsn_reader
+R1
+R2
+!i10b 1
+!s100 @DjKjkRPBN4g]JFX4XkEC3
+IlSPjOOH_:2W`WUe2C1:nN2
+R0
+w1796636425
+8D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v
+FD:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v
+!i122 2
+L0 7 660
+R3
+R4
+r1
+!s85 0
+31
+R5
+R9
+R6
+!s101 -O0
+!i113 1
+R7
+R8

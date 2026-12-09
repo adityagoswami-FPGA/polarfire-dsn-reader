@@ -1,0 +1,85 @@
+{
+"Synplify Pro (R) Job Log" : {
+	"Date" : "15:42:56    07-Dec-2026",
+	"Working Directory" : "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/synthesis",
+	"Install" : "C:/Microchip/Libero_SoC_2025.1/Libero_SoC/Synplify_Pro"
+},
+"synthesis" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "15:42:22",
+   "Runtime" : "34s",
+   "Executable Run Time" : "32s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "15:42:22",
+      "Runtime" : "34s",
+      "Executable Run Time" : "32s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "15:42:22",
+         "Runtime" : "21s",
+         "Executable Run Time" : "20s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "15:42:22",
+            "Runtime" : "18s",
+            "Executable Run Time" : "17s",
+            "compiler" : {
+               "executable" : "bin64/c_hdl.exe",
+               "Run Directory" : "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Has Errors" : "no",
+               "Run Start Time" : "15:42:22",
+               "Run Time" : "18s",
+               "Exe Run Time" : "17s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin64/syn_nfilter.exe",
+               "Run Directory" : "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Has Errors" : "no",
+               "Run Start Time" : "15:42:40",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "1",
+            "Has Errors" : "no",
+            "Run Start Time" : "15:42:40",
+            "Run Time" : "03s",
+            "Exe Run Time" : "03s",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "15:42:44",
+         "Runtime" : "12s",
+         "Executable Run Time" : "12s",
+         "fpga_mapper" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "1",
+            "Has Errors" : "no",
+            "Run Start Time" : "15:42:44",
+            "Run Time" : "12s",
+            "Exe Run Time" : "12s",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+}
+}

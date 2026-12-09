@@ -1,0 +1,81 @@
+Info: Current Vault Location = C:\Microchip\Libero_SoC_2025.1\MicrochipCommon\vault
+WARNING: Explicit Libero 2025.1 compatibility build; not a 2025.2 build.
+DSN_TOOL_VERSION 2025.1.0.14
+DSN_PROJECT D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/PolarFire_DSN_Reader.prjx
+Info: This version of Libero supports only the enhanced constraint flow.
+The PolarFire_DSN_Reader project was created.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v'.
+Info: Core has been created successfully from 'dsn_reader' HDL module.
+Info:  <a href="liberoaction://open_online_help/70004">Read more</a> on how to create a core from your HDL module.
+Info:  This feature enables you to add bus interfaces to your HDL module and configure any generics/parameters in your HDL module.
+
+Info: Core has been created successfully from 'start_sync' HDL module.
+Info:  <a href="liberoaction://open_online_help/70004">Read more</a> on how to create a core from your HDL module.
+Info:  This feature enables you to add bus interfaces to your HDL module and configure any generics/parameters in your HDL module.
+
+Info: 'PF_OSC_C0' was successfully generated.
+Info: 'PF_OSC_C0' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_OSC_C0/PF_OSC_C0_manifest.txt' was successfully generated.
+
+Info: Component 'PF_OSC_C0' was successfully created and configured with vendor:Actel library:SgCore name:PF_OSC version:1.0.102.
+Info: 'PF_CLK_DIV_C0' was successfully generated.
+Info: 'PF_CLK_DIV_C0' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_CLK_DIV_C0/PF_CLK_DIV_C0_manifest.txt' was successfully generated.
+
+Info: Component 'PF_CLK_DIV_C0' was successfully created and configured with vendor:Actel library:SgCore name:PF_CLK_DIV version:1.0.103.
+Info: 'PF_INIT_MONITOR_C0' was successfully generated.
+Info: 'PF_INIT_MONITOR_C0' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_INIT_MONITOR_C0/PF_INIT_MONITOR_C0_manifest.txt' was successfully generated.
+
+Info: Component 'PF_INIT_MONITOR_C0' was successfully created and configured with vendor:Actel library:SgCore name:PF_INIT_MONITOR version:2.0.308.
+Info: 'CORERESET_PF_C0' was successfully generated.
+Info: 'CORERESET_PF_C0' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/CORERESET_PF_C0/CORERESET_PF_C0_manifest.txt' was successfully generated.
+
+Info: Component 'CORERESET_PF_C0' was successfully created and configured with vendor:Actel library:DirectCore name:CORERESET_PF version:2.2.107.
+Info: 'CoreAPB3_C0' was successfully generated.
+Info: 'CoreAPB3_C0' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/CoreAPB3_C0/CoreAPB3_C0_manifest.txt' was successfully generated.
+
+Info: Component 'CoreAPB3_C0' was successfully created and configured with vendor:Actel library:DirectCore name:CoreAPB3 version:4.2.100.
+Info: 'PF_SYSTEM_SERVICES_C0' was successfully generated.
+Info: 'PF_SYSTEM_SERVICES_C0' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_SYSTEM_SERVICES_C0/PF_SYSTEM_SERVICES_C0_manifest.txt' was successfully generated.
+
+Info: Component 'PF_SYSTEM_SERVICES_C0' was successfully created and configured with vendor:Actel library:SgCore name:PF_SYSTEM_SERVICES version:3.0.103.
+Info: 'dsn_top' was successfully generated.
+Info: 'dsn_top' manifest file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/dsn_top/dsn_top_manifest.txt' was successfully generated.
+
+Info: Successfully generated component 'dsn_top'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v'.
+To automatically associate the derived constraint SDC file to the 'Synthesis', 'Place and Route' and 'Timing Verification' tools click 'Yes' else click 'No'. [YES]
+Info: D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/constraint/dsn_top_derived_constraints.sdc was successfully generated.
+DSN_CREATE_COMPLETE D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/PolarFire_DSN_Reader.prjx
+The Execute Script command succeeded.
+The PolarFire_DSN_Reader project was closed.

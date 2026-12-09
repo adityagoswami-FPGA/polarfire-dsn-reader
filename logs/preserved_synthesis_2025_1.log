@@ -1,0 +1,124 @@
+Info: Current Vault Location = C:\Microchip\Libero_SoC_2025.1\MicrochipCommon\vault
+WARNING: Explicit Libero 2025.1 compatibility build; not a 2025.2 build.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v'.
+The PolarFire_DSN_Reader project was opened.
+Info: Importing below file(s) as you are trying to link files which are inside project Folder.
+ D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/constraint/dsn_debug_preserve.ndc
+.
+Warning: Importing file(s) as you are trying to link files which are inside project folder.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Synthesis tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool
+
+Info: Active implementation is 'synthesis'
+Starting Synplify Pro ME...
+Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A'.
+
+===============================================================================.
+
+Info: Global design data: 
+      Total globals:                       1 
+      Globals that cannot be demoted:      1 
+      Globals considered for demotion:     0 
+
+
+Info: List of globals that cannot be demoted: 
+    CLK    ASYN   DATA   Instance Name 
+    ---    ----   ----   ------------- 
+    507    0      0      'PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ' 
+
+Info: Demotion information: 
+Info: [127205381]:  CMPPF_302: Added 0 row global instances.
+Info: [127205382]:  CMPPF_303: Deleted 0 global instances.
+
+===============================================================================.
+
+Info: Read pdc files D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/constraint/dsn_debug_preserve.ndc.
+INFO: Reading User PDC file D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/constraint/dsn_debug_preserve.ndc. 0 error(s) and 0 warning(s)
+Cleaning tool 'Place and Route'...
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_layout_combinational_loops.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_place_and_route_constraint_coverage.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_pinrpt_name.rpt'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_pinrpt_number.rpt'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_pinrpt_boardlayout.csv'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_pinrpt_boardlayout.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_bankrpt.rpt'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_delayinstance.rpt'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_layout_ioff.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_layout_log.log'
+Cleaning tool 'Verify Timing'...
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\max_report.json'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\min_report.json'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_multi_corner.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_multi_corner.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_violations_multi_corner.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_violations_multi_corner.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_slow_lv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_slow_lv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_violations_slow_lv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_violations_slow_lv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_fast_hv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_fast_hv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_violations_fast_hv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_violations_fast_hv_lt.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_slow_lv_ht.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_slow_lv_ht.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_max_timing_violations_slow_lv_ht.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_min_timing_violations_slow_lv_ht.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_timing_constraints_coverage.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_timing_combinational_loops.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\timing_analysis_jitter_report.txt'
+Cleaning tool 'Generate FPGA Array Data'...
+Cleaning tool 'Generate SmartDebug FPGA Array Data'...
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_inst.db'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_pkg_pin.db'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_probe.db'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_fcb_block.db'
+Info: Cleaning tool 'Generate Design Initialization Data' for design 'dsn_top'.
+Info: Cleaning tool 'Generate Design Initialization Data' has completed successfully.
+Info: All Initialization clients have been removed.
+Cleaning tool 'Generate Design Initialization Data'...
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\Design_Initialization_Data_Report.xml'
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\Design_Initialization_Data_Report.txt'
+Info: Cleaning tool 'Generate Design Initialization Data' has completed successfully.
+      All Initialization clients have been removed.
+Cleaning tool 'Export SmartDebug Data'...
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_fp\dsn_top_exportSmartDebugData.log'
+Cleaning tool 'Generate Bitstream'...
+Deleting 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_fp\dsn_top_generateBitstream.log'
+Synthesis completed.
+DSN_STAGE_PASS SYNTHESIZE
+Info: Successfully wrote HDL file 'D:/AdiSan/PolarFire_DSN_Reader/logs/dsn_top_compiled.v'
+Info: Successfully exported Netlist file to D:/AdiSan/PolarFire_DSN_Reader/logs/dsn_top_compiled.v
+DSN_FLOW_COMPLETE synth 2025.1.0.14
+The Execute Script command succeeded.
+The PolarFire_DSN_Reader project was closed.

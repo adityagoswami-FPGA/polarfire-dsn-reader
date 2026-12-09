@@ -1,0 +1,2 @@
+# Preserve the original bytes of Libero data, vendor files, and archives.
+* -text

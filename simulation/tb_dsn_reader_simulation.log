@@ -1,0 +1,83 @@
+# do run.do
+# D:/AdiSan/PolarFire_DSN_Reader
+# D:/AdiSan/PolarFire_DSN_Reader/simulation/dsn_tb_work
+# D:/AdiSan/PolarFire_DSN_Reader/simulation/modelsim.ini
+# Model Technology ModelSim Microsemi Pro vmap 2024.3 Lib Mapping Utility 2024.09 Sep 11 2024
+# vmap -modelsimini D:/AdiSan/PolarFire_DSN_Reader/simulation/modelsim.ini dsn_tb_work D:/AdiSan/PolarFire_DSN_Reader/simulation/dsn_tb_work 
+# Modifying D:/AdiSan/PolarFire_DSN_Reader/simulation/modelsim.ini
+# Model Technology ModelSim Microsemi Pro vlog 2024.3 Compiler 2024.09 Sep 11 2024
+# Start time: 15:10:40 on Dec 07,2026
+# vlog -vlog01compat -work dsn_tb_work D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v 
+# -- Compiling module start_sync
+# -- Compiling module snvm_apb3_master
+# -- Compiling module dsn_reader
+# -- Compiling module tb_dsn_reader
+# 
+# Top level modules:
+# 	tb_dsn_reader
+# End time: 15:10:40 on Dec 07,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -modelsimini D:/AdiSan/PolarFire_DSN_Reader/simulation/modelsim.ini -t 1ps dsn_tb_work.tb_dsn_reader 
+# Start time: 15:10:41 on Dec 07,2026
+# //  ModelSim Microsemi Pro 2024.3 Sep 11 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading dsn_tb_work.tb_dsn_reader
+# Loading dsn_tb_work.start_sync
+# Loading dsn_tb_work.dsn_reader
+# Loading dsn_tb_work.snvm_apb3_master
+# 1
+# INFO pure Verilog2001 DSN regression: MAX_POLLS=8 MAX_APB_WAIT_CYCLES=12
+# INFO independent expected DSN=5b12f7cec06d8a3517e8b24996a53cf0; behavioral APB/service model only
+# PASS scenario 1: two-flop START synchronization rise/fall and asynchronous reset (setups=0 transfers=0 words=0 at 151000)
+# PASS scenario 2: success with zero APB waits and exact four-word assembly (setups=14 transfers=14 words=4 at 1271000)
+# PASS scenario 3: two APB waits, initial/interword/final polls, PSLVERR ignored without PREADY (setups=25 transfers=25 words=4 at 3661000)
+# PASS scenario 4: varied 0/1/2/5/10 APB waits and per-word/final poll-limit boundary (setups=49 transfers=49 words=4 at 8931000)
+# PASS scenario 5: PREADY on twelfth ACCESS cycle succeeds at watchdog boundary (setups=14 transfers=14 words=4 at 11591000)
+# PASS scenario 6: last RDVLD remains readable even when USER busy already zero (setups=14 transfers=14 words=4 at 12711000)
+# PASS scenario 7: nonzero service status AFTER all four data words (setups=14 transfers=14 words=4 at 13831000)
+# PASS scenario 8: early service failure without data still reads low16 STATUS (setups=6 transfers=6 words=0 at 14391000)
+# PASS scenario 9: early success status without data reports incomplete07, ignores upper16 (setups=6 transfers=6 words=0 at 14951000)
+# PASS scenario 10: early completion after two words reports incomplete07 with exact partial DSN (setups=10 transfers=10 words=2 at 15791000)
+# PASS scenario 11: CMDERROR05 on initial USER overrides simultaneous RDVLD (setups=5 transfers=5 words=0 at 16281000)
+# PASS scenario 12: CMDERROR05 between words preserves only completed words (setups=9 transfers=9 words=2 at 17051000)
+# PASS scenario 13: CMDERROR05 during final busy polling (setups=13 transfers=13 words=4 at 18101000)
+# PASS scenario 14: initial RDVLD timeout04 after exactly MAX_POLLS polls (setups=12 transfers=12 words=0 at 19081000)
+# PASS scenario 15: interword RDVLD timeout04 after exactly MAX_POLLS polls (setups=16 transfers=16 words=2 at 20341000)
+# PASS scenario 16: final busy timeout04 after four words despite RDVLD remaining high (setups=20 transfers=20 words=4 at 21881000)
+# PASS scenario 17: APB PSLVERR06 on CMD write with PREADY (setups=1 transfers=1 words=0 at 22081000)
+# PASS scenario 18: APB PSLVERR06 on REQ write after two waits (setups=4 transfers=4 words=0 at 22571000)
+# PASS scenario 19: APB PSLVERR06 on initial USER read (setups=5 transfers=5 words=0 at 23051000)
+# PASS scenario 20: APB PSLVERR06 on RDATA read does not assemble invalid data (setups=6 transfers=6 words=0 at 23601000)
+# PASS scenario 21: APB PSLVERR06 on STATUS read leaves service status unlatched (setups=14 transfers=14 words=4 at 24711000)
+# PASS scenario 22: permanent APB stall reports09 once, holds ACCESS, ignores new START (setups=1 transfers=0 words=0 at 25431000)
+# PASS scenario 23: late PREADY suppresses duplicate completion; held START ignored; fresh edge recovers (setups=15 transfers=15 words=4 at 26771000)
+# PASS scenario 24: START held high through completion cannot retrigger (setups=14 transfers=14 words=4 at 28291000)
+# PASS scenario 25: second fresh START clears previous successful DSN/status and reruns (setups=28 transfers=28 words=4 at 29371000)
+# PASS scenario 26: START edges while reader busy are ignored and not queued (setups=24 transfers=24 words=4 at 32071000)
+# PASS scenario 27: asynchronous reset during stalled APB ACCESS clears outputs and bus (setups=0 transfers=0 words=0 at 32601000)
+# PASS scenario 28: fresh START succeeds after reset during stalled APB operation (setups=14 transfers=14 words=4 at 33671000)
+# PASS scenario 29: asynchronous reset clears an observed two-word partial DSN (setups=0 transfers=0 words=0 at 34541000)
+# PASS scenario 30: fresh START succeeds after partial-DSN reset (setups=14 transfers=14 words=4 at 35611000)
+# PASS SUMMARY scenarios=30 failures=0 assertions=11431 setups=366
+# PASS COVERAGE zero_wait=250 two_wait=71 other_wait=44 ignored_PSLVERR_wait_cycles=112 completed_APB_errors=5 watchdog_cases=1
+# ** Note: $finish    : D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v(659)
+#    Time: 35611 ns  Iteration: 0  Instance: /tb_dsn_reader
+# 1
+# Break in Module tb_dsn_reader at D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v line 659
+# Stopped at D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v line 659
+# 0
+# 1
+# PASS regression exit: failures=0 finished=1
+# End time: 15:10:42 on Dec 07,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

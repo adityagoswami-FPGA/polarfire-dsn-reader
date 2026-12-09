@@ -1,0 +1,46 @@
+# vsim -c -modelsimini modelsim.ini -l tb_dsn_reader_negative_control.log dsn_tb_work.tb_dsn_reader -do "onerror {quit -force -code 2}; onbreak {resume}; set NoQuitOnFinish 1; force -freeze sim:/tb_dsn_reader/prdata 32'h00000000; run -all; set failure_count [examine -radix decimal sim:/tb_dsn_reader/failures]; set completed [examine -radix unsigned sim:/tb_dsn_reader/finished]; if {$failure_count != 0 || $completed != 1} {echo {EXPECTED negative-control assertion failure}; quit -force -code 1}; quit -force -code 2" 
+# Start time: 15:11:25 on Dec 07,2026
+# //  ModelSim Microsemi Pro 2024.3 Sep 11 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading dsn_tb_work.tb_dsn_reader
+# Loading dsn_tb_work.start_sync
+# Loading dsn_tb_work.dsn_reader
+# Loading dsn_tb_work.snvm_apb3_master
+# onerror {quit -force -code 2}
+#  Warning: onerror command for use within macro
+#  onbreak {resume}
+#  Warning: onbreak command for use within macro
+#  set NoQuitOnFinish 1
+# 1
+#  force -freeze sim:/tb_dsn_reader/prdata 32'h00000000
+#  run -all
+# INFO pure Verilog2001 DSN regression: MAX_POLLS=8 MAX_APB_WAIT_CYCLES=12
+# INFO independent expected DSN=5b12f7cec06d8a3517e8b24996a53cf0; behavioral APB/service model only
+# PASS scenario 1: two-flop START synchronization rise/fall and asynchronous reset (setups=0 transfers=0 words=0 at 151000)
+# FAIL at 635000 scenario=success with zero APB waits and exact four-word assembly: Expected exactly one RDATA read after RDVLD
+#   phase=5 words=0 setups=5 transfers=5 addr=00000008 write=0 data=00000000 ready=0
+#   busy=1 done=0 pass=0 fail=0 error=00 status=0000 dsn=00000000000000000000000000000000
+# ** Note: $finish    : D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v(88)
+#    Time: 635 ns  Iteration: 1  Instance: /tb_dsn_reader
+# 1
+# Break in Task check at D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v line 88
+# Stopped at D:/AdiSan/PolarFire_DSN_Reader/stimulus/tb_dsn_reader.v line 88
+#  set failure_count [examine -radix decimal sim:/tb_dsn_reader/failures]
+# 1
+#  set completed [examine -radix unsigned sim:/tb_dsn_reader/finished]
+# 0
+#  if {$failure_count != 0 || $completed != 1} {echo {EXPECTED negative-control assertion failure}; quit -force -code 1}
+# EXPECTED negative-control assertion failure
+# End time: 15:11:26 on Dec 07,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

@@ -1,0 +1,81 @@
+Software Version: 2025.1.0.14
+Programmer 'E20092RNDN' : JTAG TCK / SPI SCK frequency = 1 MHz
+programmer 'E20092RNDN' : FlashPro5
+Opened 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_fp\dsn_top.pro'
+The 'open_project' command succeeded.
+Info: Programming is already enabled for device 'MPF300TS'.
+The 'enable_device' command succeeded.
+PPD file 'D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/designer/dsn_top/dsn_top.ppd' has been loaded successfully.
+DESIGN : dsn_top;  CHECKSUM : D9C4;  PDB_VERSION : 1.0
+The 'set_programming_file' command succeeded.
+The 'set_programming_action' command succeeded.
+programmer 'E20092RNDN' : Scan Chain...
+Programmer 'E20092RNDN' : JTAG TCK / SPI SCK frequency = 1 MHz
+programmer 'E20092RNDN' : Check Chain...
+programmer 'E20092RNDN' : Scan and Check Chain PASSED.
+programmer 'E20092RNDN' : device 'MPF300TS' : Executing action DEVICE_INFO
+Programmer 'E20092RNDN' : JTAG TCK / SPI SCK frequency = 4 MHz
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT Algo_version[16] = 0002
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT IDCODE[32] = 5f8131cf
+programmer 'E20092RNDN' : device 'MPF300TS' : Family: PolarFire
+programmer 'E20092RNDN' : device 'MPF300TS' : Product: MPF300T
+programmer 'E20092RNDN' : device 'MPF300TS' : Die Revision: 5
+programmer 'E20092RNDN' : device 'MPF300TS' : Die Firmware Version: 3.19
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UDV[32] = 63510313
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT SILSIG[32] = 12345678
+programmer 'E20092RNDN' : device 'MPF300TS' : FPGA Array is programmed and enabled.
+programmer 'E20092RNDN' : device 'MPF300TS' : Design Name: dsn_top
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT CHECKSUM[16] = d9c4
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT READ_DESIGN_INFO: [288] = 000000000000000000000000000000000000000000000000000000706f745f6e7364d9c4
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT DESIGNVER[16] = 0000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT BACKLEVEL[16] = 0000
+programmer 'E20092RNDN' : device 'MPF300TS' : Reading digests for all the segments from the device...
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT CHECK FABRIC digest[256] = 18cad6eccbfac5685b5f94e6b97c1d38272ffc4a69160daac0e30a89a74e5728
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT CC digest[256] = 41a03441dc0d59aad57e98fac7f650850bd3bae8318000ffdc8181fe185f94b2
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT SNVM digest[256] = 042a1b26dd273282f17848cce8913053f2412c9e46cdb5c0b19389d64b1ba3a4
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UL digest[256] = 50c11730db7a6ce3ca82e6016510ab99c27d2a09456c670649d2f5e2f6b04b0a
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST0 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST1 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST2 digest[256] = d45264ac8021c51b0e1a01764b865b74ccf1bec3d20c40078063d19891aba92e
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST3 digest[256] = 4bfb5927a93198eae8f0d920233d00439b9709d36eef982730206ad142fda5f5
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST4 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST5 digest[256] = d45264ac8021c51b0e1a01764b865b74ccf1bec3d20c40078063d19891aba92e
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UKDIGEST6 digest[256] = 4bfb5927a93198eae8f0d920233d00439b9709d36eef982730206ad142fda5f5
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT UPERM digest[256] = 49a5818c4fff9561dff202eddf5d7b9dca9189afe8e0c6eb76de64f6726abb93
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT SYS digest[256] = e7250cf6e8a29ec2c90df8786357490888b1a25c723d4cb689103f277c1a5db8
+programmer 'E20092RNDN' : device 'MPF300TS' : Please refer to System Services User Guide for more details about different digests.
+programmer 'E20092RNDN' : device 'MPF300TS' : ---------------------------------------
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT DEBUG_INFO[672] = 000019ff100001000000000000000000000000000000004300000442000000ca0000030000000000000000007541c4012de802010000000000000000000019c4029e070709bb09b309bf001a0018002114000000
+programmer 'E20092RNDN' : device 'MPF300TS' : CYCLE COUNT: 67
+programmer 'E20092RNDN' : device 'MPF300TS' : Programming Mode: JTAG
+programmer 'E20092RNDN' : device 'MPF300TS' : Algorithm Version: 1
+programmer 'E20092RNDN' : device 'MPF300TS' : Programmer: FlashPro5
+programmer 'E20092RNDN' : device 'MPF300TS' : Software Version: 2025.1
+programmer 'E20092RNDN' : device 'MPF300TS' : Programming Software: FlashPro Express
+programmer 'E20092RNDN' : device 'MPF300TS' : Programming File Type: PPD
+programmer 'E20092RNDN' : device 'MPF300TS' : ===================================================================================
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT DSN[128] = 371f58cca6aa0513eccafc2bbc0f9d17
+programmer 'E20092RNDN' : device 'MPF300TS' : ===================================================================================
+programmer 'E20092RNDN' : device 'MPF300TS' : --- Security locks and configuration settings ---
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT QUERY_SECURITY[72] = 000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : Microsemi factory test mode access is allowed.
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT Factory Integrity Bits[256] = 4be48dc078655d410fcdce9bf440e55e2fab9525a27eb8f1e4b1db5c9d0caff6
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT Device Integrity Bits[256] = 0000000000000000000000000000000000000000000000000000000000000000
+programmer 'E20092RNDN' : device 'MPF300TS' : Device Integrity Status : FAIL
+programmer 'E20092RNDN' : device 'MPF300TS' : Please refer to Device Integrity Protection section of the PolarFire Family FPGA Security User Guide.
+programmer 'E20092RNDN' : device 'MPF300TS' : ===================================================================================
+programmer 'E20092RNDN' : device 'MPF300TS' : EXPORT DSN[128] = 371f58cca6aa0513eccafc2bbc0f9d17
+programmer 'E20092RNDN' : device 'MPF300TS' : ===================================================================================
+programmer 'E20092RNDN' : Finished: Tue Dec  8 17:12:11 2026 (Elapsed time 00:00:00)
+programmer 'E20092RNDN' : device 'MPF300TS' : Executing action DEVICE_INFO PASSED.
+programmer 'E20092RNDN' : Chain programming PASSED.
+Chain Programming Finished: Tue Dec  8 17:12:11 2026 (Elapsed time 00:00:00)
+
+                        o - o - o - o - o - o
+
+The 'run_selected_actions' command succeeded.
+Project saved.
+The 'save_project' command succeeded.
+Project closed.
+The 'close_project' command succeeded.
+The Execute Script command succeeded.

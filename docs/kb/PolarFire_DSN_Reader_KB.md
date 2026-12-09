@@ -39,11 +39,13 @@ The reference design uses SW11 DIP1 as START and two LEDs as DONE/PASS. SmartDeb
 - User Debug Access and Active Probes permitted by the device security configuration.
 - A supported ModelSim/Questa installation only if the optional RTL simulation is performed.
 
-**Project download:** **[INSERT FULL PROJECT ZIP DOWNLOAD LINK HERE]**
+**Project download:** [Full Libero 2025.1 project ZIP](https://github.com/adityagoswami-FPGA/polarfire-dsn-reader/raw/refs/heads/main/docs/kb/downloads/PolarFire_DSN_Reader_Libero_2025_1.zip)
 
-*Publisher note: this public source repository does not supply the full GUI ZIP.
-The archive includes restricted vendor IP; confirm the applicable redistribution
-approval and portability checks before hosting it or replacing this placeholder.*
+*The project owner confirmed redistribution approval. After extraction, cached
+tool stages may report settings/input changes, and some generated metadata
+retains machine paths. Registered source files resolved in an independent
+extraction, but run the required GUI flow after relocation rather than assuming
+the archive preserves an all-green cached build on every computer.*
 
 Use the full, preconfigured project, not a source-only archive. Pin assignments in this article are specific to the reference board; verify the schematic before using another board. Libero 2025.2 migration is outside this procedure and is not required for the current demonstration.
 
@@ -326,10 +328,13 @@ Replace the labelled placeholders with genuine screenshots or photographs. They 
 | 07 | Physical board photograph | DONE/PASS LEDs illuminated, SW11 DIP1 identified |
 | 08 | DEVICE_INFO output | Full independent DSN; optional action-selection companion image |
 
-Before publication, replace the project-download placeholder with the hosted full ZIP URL and test extraction/opening on another directory or computer. Include all linked HDL, SmartDesign/IP files, constraints, programming data, and matching debug data; do not require the reader to run author-side automation.
+Before publication, confirm the project-download link and test the required GUI
+flow on the target installation. The archive includes HDL, SmartDesign/IP files,
+constraints, programming data, and matching debug data; the reader does not need
+to run author-side automation. Preserve the documented relocation/cache warning.
 
-Confirm vendor-IP redistribution rights before attaching or publicly hosting the
-full GUI archive. The public repository contains custom source and reconstruction
-scripts, not the vendor RTL or ready-made programming/debug project.
+The project owner confirmed vendor-IP redistribution approval. Retain vendor
+copyright/licensing notices and do not describe that approval as a broader
+open-source license or proof of fully portable cached implementation state.
 
 Assign the Article Number and Article URL through the publisher. Review device identifiers and private paths before public publication. Libero 2025.2 migration can be documented separately later; it is not a prerequisite for this article.

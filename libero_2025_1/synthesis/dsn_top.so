@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<SynplifyOutput>
+	<result>Success</result>
+	<design>dsn_top</design>
+	<target_verilog>D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis\dsn_top.vm</target_verilog>
+</SynplifyOutput>

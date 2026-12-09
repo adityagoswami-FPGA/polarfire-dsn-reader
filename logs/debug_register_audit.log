@@ -1,0 +1,11 @@
+Info: Current Vault Location = C:\Microchip\Libero_SoC_2025.1\MicrochipCommon\vault
+DSN_REGISTER_AUDIT dsn_top_compiled.v
+PASS dsn width=128 indices=0..127
+PASS service_status width=16 indices=0..15
+PASS error_code width=8 indices=0..7
+DSN_REGISTER_AUDIT dsn_top_implemented.v
+PASS dsn width=128 indices=0..127
+PASS service_status width=16 indices=0..15
+PASS error_code width=8 indices=0..7
+DSN_REGISTER_AUDIT_COMPLETE 152_named_SLE_bits_per_netlist
+The Execute Script command succeeded.

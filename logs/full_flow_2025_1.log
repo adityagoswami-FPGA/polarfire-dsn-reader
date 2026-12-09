@@ -1,0 +1,175 @@
+Info: Current Vault Location = C:\Microchip\Libero_SoC_2025.1\MicrochipCommon\vault
+WARNING: Explicit Libero 2025.1 compatibility build; not a 2025.2 build.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CoreAPB3_C0\CoreAPB3_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\component\work\dsn_top\dsn_top.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v'.
+Reading file 'D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v'.
+The PolarFire_DSN_Reader project was opened.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Synthesis tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool
+
+Info: Active implementation is 'synthesis'
+Starting Synplify Pro ME...
+Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A'.
+
+===============================================================================.
+
+Info: Global design data: 
+      Total globals:                       1 
+      Globals that cannot be demoted:      1 
+      Globals considered for demotion:     0 
+
+
+Info: List of globals that cannot be demoted: 
+    CLK    ASYN   DATA   Instance Name 
+    ---    ----   ----   ------------- 
+    307    0      0      'PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ' 
+
+Info: Demotion information: 
+Info: [127205381]:  CMPPF_302: Added 0 row global instances.
+Info: [127205382]:  CMPPF_303: Deleted 0 global instances.
+
+===============================================================================.
+
+Synthesis completed.
+DSN_STAGE_PASS SYNTHESIZE
+INFO: Reading User SDC file D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\constraint\dsn_top_derived_constraints.sdc.
+INFO: Reading User SDC file D:\AdiSan\PolarFire_DSN_Reader\constraint\dsn_io.sdc.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool.
+
+No errors or warnings found.
+INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+***** Place and Route Configurations *****
+Timing-driven            : ON
+Power-driven             : OFF
+I/O Register Combining   : OFF
+Global Pins Demotion     : ON
+Driver Replication       : OFF
+High-effort              : OFF
+Repair min-delay         : OFF
+Incremental              : OFF
+Inter-clock optimization : ON
+
+INFO: No User PDC file(s) was specified.
+
+ Running Timing based Global Demotion. 
+        Demoted 0 global pins.
+
+ Timing based Global Demotion completed successfully. 
+
+Running the I/O Bank and Globals Assigner.
+Info:  I/O Bank and Globals Assigner identified 0 fixed I/O macros, 3 unfixed I/O macros
+
+I/O Bank and Globals Assigner completed successfully.
+Total time spent in I/O Bank and Globals Assigner: 7 seconds
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Placer V5.0 - 2025.1.0 
+Design: dsn_top                         Started: Mon Dec  7 15:13:23 2026
+
+Initializing Normal-Effort Timing-Driven Placement ...
+Clustering ...
+Placing ...
+Improving placement ...
+End of placement.
+
+Placer Runtime Summary   :
+Clustering (1 pass)      : 0 seconds
+Placement                : 7 seconds
+Improvement              : 15 seconds
+
+Placer completed successfully.
+
+Design: dsn_top                         
+Finished: Mon Dec  7 15:14:28 2026
+Total CPU Time:     00:00:59            Total Elapsed Time: 00:01:05
+Total Memory Usage: 1361.3 Mbytes
+                        o - o - o - o - o - o
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Router 
+Design: D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_topStarted: Mon Dec  7 15:14:37 2026
+
+
+Router completed successfully.
+
+Design: D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top
+Finished: Mon Dec  7 15:15:34 2026
+Total CPU Time:     00:01:01            Total Elapsed Time: 00:00:57
+Total Memory Usage: 5369.1 Mbytes
+                        o - o - o - o - o - o
+
+Resource Usage
++---------------------------+------+--------+------------+
+| Type                      | Used | Total  | Percentage |
++---------------------------+------+--------+------------+
+| 4LUT                      | 434  | 299544 | 0.14       |
+| DFF                       | 306  | 299544 | 0.10       |
+| Logic Element             | 462  | 299544 | 0.15       |
+| I/Os using I/O Registers  | 0    | 512    | 0.00       |
+| I/O Register Flip-Flops   | 0    | 1536   | 0.00       |
+| -- Input  I/O Flip-Flops  | 0    | 512    | 0.00       |
+| -- Output I/O Flip-Flops  | 0    | 512    | 0.00       |
+| -- Enable I/O Flip-Flops  | 0    | 512    | 0.00       |
++---------------------------+------+--------+------------+
+
+I/O Placement
++--------+-------+------------+
+| Type   | Count | Percentage |
++--------+-------+------------+
+| Locked |  0    | 0.00%      |
+| Placed |  3    | 100.00%    |
++--------+-------+------------+
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Completed writing pin report files.
+Place and Route Elapsed Time: 3.15 minutes.
+DSN_STAGE_PASS PLACEROUTE
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Verify Timing tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool.
+No errors or warnings found.
+Verify Timing Elapsed Time: 52.0794 seconds.
+Info: Timing constraints have been met.
+DSN_STAGE_PASS VERIFYTIMING
+Warning: You are about to 'Generate FPGA Array Data' without all IOs assigned and locked.  This is not recommended.
+         Do you want to continue? [OK]
+Warning: You are about to Generate FPGA Array Data without all IOs assigned and locked.  This is not recommended.
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Generating FPGA array data. 
+INFO: Writing PCBIT information for Lock Bits in file: D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_init_config_lock_bits.txt ...
+INFO: PCBIT information used for generating Design_Initialization_Data_Report file.
+Info: Generated map file D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top.map
+FPGA array data completed successfully. 
+DSN_STAGE_PASS GENERATEPROGRAMMINGDATA
+DSN_FLOW_COMPLETE full 2025.1.0.14
+The Execute Script command succeeded.
+The PolarFire_DSN_Reader project was closed.

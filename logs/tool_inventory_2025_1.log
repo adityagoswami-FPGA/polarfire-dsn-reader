@@ -1,0 +1,19 @@
+Info: Current Vault Location = C:\Microchip\Libero_SoC_2025.1\MicrochipCommon\vault
+DSN_LIBERO_RELEASE 2025.1
+DSN_LIBERO_VERSION 2025.1.0.14
+DSN_API new_project new_project
+DSN_API create_hdl_core create_hdl_core
+DSN_API hdl_core_add_bif hdl_core_add_bif
+DSN_API hdl_core_assign_bif_signal hdl_core_assign_bif_signal
+DSN_API sd_instantiate_hdl_core 
+DSN_API sd_instantiate_component 
+DSN_API sd_connect_pins 
+DSN_API sd_mark_pins_unused 
+DSN_API generate_component generate_component
+DSN_API derive_constraints_sdc derive_constraints_sdc
+DSN_API configure_tool configure_tool
+DSN_API run_tool run_tool
+DSN_API export_smart_debug_data 
+DSN_API export_netlist_file 
+DSN_INVENTORY_COMPLETE
+The Execute Script command succeeded.

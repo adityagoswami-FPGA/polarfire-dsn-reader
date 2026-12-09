@@ -1,0 +1,126 @@
+#--  Synopsys, Inc.
+#--  Version V-2023.09M-5
+#--  Project file D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis\scratchproject.prs
+
+#project files
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/syn_comps.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/CORERESET_PF_C0/CORERESET_PF_C0_0/core/corereset_pf.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v"
+add_file -verilog -lib COREAPB3_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_muxptob3.v"
+add_file -verilog -lib COREAPB3_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_iaddr_reg.v"
+add_file -verilog -lib COREAPB3_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/CoreAPB3_C0/CoreAPB3_C0.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_CLK_DIV_C0/PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_CLK_DIV_C0/PF_CLK_DIV_C0.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_INIT_MONITOR_C0/PF_INIT_MONITOR_C0_0/PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_INIT_MONITOR_C0/PF_INIT_MONITOR_C0.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_OSC_C0/PF_OSC_C0.v"
+add_file -verilog -lib CORESYSSERVICES_PF_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_APBS.v"
+add_file -verilog -lib CORESYSSERVICES_PF_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_MBXIF.v"
+add_file -verilog -lib CORESYSSERVICES_PF_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_ReqArbiter.v"
+add_file -verilog -lib CORESYSSERVICES_PF_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_SSIIF.v"
+add_file -verilog -lib CORESYSSERVICES_PF_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/SgCore/PF_SYSTEM_SERVICES/3.0.103/rtl/vlog/core/CoreSysServices_PF_Ctrl.v"
+add_file -verilog -lib CORESYSSERVICES_PF_LIB "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_SYSTEM_SERVICES_C0/PF_SYSTEM_SERVICES_C0_0/rtl/vlog/core/PF_System_Services.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/PF_SYSTEM_SERVICES_C0/PF_SYSTEM_SERVICES_C0.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/hdl/snvm_apb3_master.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/hdl/dsn_reader.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/hdl/start_sync.v"
+add_file -verilog "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/dsn_top/dsn_top.v"
+add_file -fpga_constraint "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/designer/dsn_top/synthesis.fdc"
+
+
+#implementation: "synthesis"
+impl -add D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\synthesis -type fpga
+
+#
+#implementation attributes
+
+set_option -vlog_std sysv
+
+#device options
+set_option -technology PolarFire
+set_option -part MPF300T
+set_option -package FCG1152
+set_option -speed_grade STD
+set_option -part_companion ""
+
+#compilation/mapping options
+set_option -use_fsm_explorer 0
+set_option -top_module "dsn_top"
+
+# hdl_compiler_options
+set_option -hdl_strict_syntax 0
+
+# mapper_without_write_options
+set_option -frequency 100.000
+set_option -resolve_multiple_driver 1
+set_option -srs_instrumentation 1
+
+# mapper_options
+set_option -write_verilog 0
+set_option -write_structural_verilog 0
+set_option -write_vhdl 0
+
+# actel_options
+set_option -rw_check_on_ram 0
+
+# Microchip G4
+set_option -run_prop_extract 1
+set_option -maxfan 10000
+set_option -infer_seqShift 1
+set_option -clock_globalthreshold 2
+set_option -async_globalthreshold 800
+set_option -globalthreshold 5000
+set_option -low_power_ram_decomp 0
+set_option -seqshift_to_uram 1
+set_option -disable_io_insertion 0
+set_option -opcond COMTC
+set_option -retiming 0
+set_option -report_path 4000
+set_option -update_models_cp 0
+set_option -preserve_registers 0
+set_option -disable_ramindex 0
+set_option -rep_clkint_driver 1
+set_option -microsemi_enhanced_flow 1
+set_option -ternary_adder_decomp 66
+set_option -async_clkint_removal 1
+
+# Microchip PolarFire
+set_option -automatic_compile_point 1
+set_option -rom_map_logic 1
+set_option -polarfire_ram_init 1
+set_option -gclkint_threshold 1000
+set_option -rgclkint_threshold 100
+set_option -clkint_rgclkint_limit 1
+set_option -low_power_gated_clock 0
+set_option -gclk_resource_count 24
+set_option -report_preserve_cdc 1
+set_option -min_cdc_sync_flops 2
+set_option -unsafe_cdc_netlist_property 0
+set_option -pack_uram_addr_reg 1
+set_option -act_wide_mul_size 35
+
+# NFilter
+set_option -no_sequential_opt 0
+
+# common_options
+set_option -add_dut_hierarchy 0
+set_option -prepare_readback 0
+
+# sequential_optimization_options
+set_option -symbolic_fsm_compiler 1
+
+# Compiler Options
+set_option -compiler_compatible 0
+set_option -resource_sharing 1
+
+# Compiler Options
+set_option -auto_infer_blackbox 0
+
+#automatic place and route (vendor) options
+set_option -write_apr_constraint 1
+
+#set result format/file last
+project -result_file "D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/synthesis/dsn_top.vm"
+impl -active "synthesis"

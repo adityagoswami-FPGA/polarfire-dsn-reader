@@ -1,0 +1,39 @@
+Jitter Estimation Report
+========================
+
+Date           : Mon Dec  7 15:43:13 2026
+Libero version : 2025.1.0.14
+Design         : dsn_top
+Family         : PolarFire
+Die            : MPF300TS
+Speed grade    : STD
+Data state     : Production
+All jitter values are peak-to-peak
+
+
+System Jitter Calculation
+-------------------------
+
+Worst aggressor based on load:    osc_rc160mhz
+System jitter (worst aggressor):  0.000 ns
+
+
+Jitter Calculation per Clock Domain
+-----------------------------------
+
+Clock: PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV
+
+ (1) System jitter (worst aggressor):              0.000 ns
+ (2) Master Clock jitter:                          0.600 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.600 ns
+
+
+Clock: osc_rc160mhz
+
+ (1) System jitter (worst aggressor):              0.000 ns
+ (2) RC Oscillator jitter:                         0.600 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.600 ns
+
+

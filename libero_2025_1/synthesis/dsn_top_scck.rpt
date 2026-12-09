@@ -1,0 +1,52 @@
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: HYD-LT-I77707A
+
+Implementation : synthesis
+
+# Written on Mon Dec  7 15:42:41 2026
+
+##### FILES SYNTAX CHECKED ##############################################
+Constraint File(s):      "D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\synthesis.fdc"
+
+#Run constraint checker to find more issues with constraints.
+#########################################################################
+
+
+
+No issues found in constraint syntax.
+
+
+
+Clock Summary
+*************
+
+          Start                                            Requested     Requested     Clock                             Clock                Clock
+Level     Clock                                            Frequency     Period        Type                              Group                Load 
+---------------------------------------------------------------------------------------------------------------------------------------------------
+0 -       osc_rc160mhz                                     170.4 MHz     5.869         declared                          default_clkgroup     1    
+1 .         PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     42.6 MHz      23.474        generated (from osc_rc160mhz)     default_clkgroup     696  
+                                                                                                                                                   
+0 -       System                                           100.0 MHz     10.000        system                            system_clkgroup      0    
+===================================================================================================================================================
+
+
+Clock Load Summary
+******************
+
+                                               Clock     Source                                                     Clock Pin                                  Non-clock Pin     Non-clock Pin                                
+Clock                                          Load      Pin                                                        Seq Example                                Seq Example       Comb Example                                 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+osc_rc160mhz                                   1         PF_OSC_C0_0.PF_OSC_C0_0.I_OSC_160.CLK(OSC_RC160MHZ)        PF_CLK_DIV_C0_0.PF_CLK_DIV_C0_0.I_CD.A     -                 -                                            
+PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV     696       PF_CLK_DIV_C0_0.PF_CLK_DIV_C0_0.I_CD.Y_DIV(ICB_CLKDIV)     start_sync_0.start_meta.C                  -                 PF_CLK_DIV_C0_0.PF_CLK_DIV_C0_0.I_1.A(CLKINT)
+                                                                                                                                                                                                                              
+System                                         0         -                                                          -                                          -                 -                                            
+==============================================================================================================================================================================================================================

@@ -1,0 +1,1286 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml-stylesheet href="rptstyle.xsl" type="text/xsl" ?>
+<doc>
+<title>Timing Multi Corner Report Max Delay Analysis
+</title>
+<text>SmartTime Version 2025.1.0.14</text>
+<text>Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)</text>
+<text>Date: Mon Dec  7 15:47:22 2026
+</text>
+<table>
+<header>
+</header>
+<row>
+ <cell>Design</cell>
+ <cell>dsn_top</cell>
+</row>
+<row>
+ <cell>Family</cell>
+ <cell>PolarFire</cell>
+</row>
+<row>
+ <cell>Die</cell>
+ <cell>MPF300TS</cell>
+</row>
+<row>
+ <cell>Package</cell>
+ <cell>FCG1152</cell>
+</row>
+<row>
+ <cell>Temperature Range</cell>
+ <cell>-40 - 100 C</cell>
+</row>
+<row>
+ <cell>Voltage Range</cell>
+ <cell>0.97 - 1.03 V</cell>
+</row>
+<row>
+ <cell>Speed Grade</cell>
+ <cell>STD</cell>
+</row>
+<row>
+ <cell>Design State</cell>
+ <cell>Post-Layout</cell>
+</row>
+<row>
+ <cell>Data source</cell>
+ <cell>Production</cell>
+</row>
+<row>
+ <cell>Multi Corner Report Operating Conditions</cell>
+ <cell>slow_lv_lt,fast_hv_lt,slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section>
+<name>Summary</name>
+<table>
+<header>
+ <cell>Clock Domain</cell>
+ <cell>Required Period (ns)</cell>
+ <cell>Required Frequency (MHz)</cell>
+ <cell>Worst Slack (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV</cell>
+ <cell>23.476</cell>
+ <cell>42.597</cell>
+ <cell>18.740</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>osc_rc160mhz</cell>
+ <cell>5.869</cell>
+ <cell>170.387</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+</table>
+<text></text>
+<table>
+<header>
+ <cell></cell>
+ <cell>Worst Slack (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Input to Output</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+</table>
+</section>
+<section>
+<name>Clock Domain PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV</name>
+<text></text>
+<section>
+<name>SET Register to Register</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Setup (ns)</cell>
+ <cell>Minimum Period (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/FSM_WITH_ONEHOT.mbx_curr_state[1]:CLK</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>3.947</cell>
+ <cell>18.740</cell>
+ <cell>6.762</cell>
+ <cell>25.502</cell>
+ <cell>0.152</cell>
+ <cell>4.136</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/FSM_WITH_ONEHOT.main_curr_state[0]:CLK</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>3.891</cell>
+ <cell>18.740</cell>
+ <cell>6.746</cell>
+ <cell>25.486</cell>
+ <cell>0.152</cell>
+ <cell>4.136</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/ac_reg_wcnt[2]:CLK</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>3.870</cell>
+ <cell>18.765</cell>
+ <cell>6.721</cell>
+ <cell>25.486</cell>
+ <cell>0.152</cell>
+ <cell>4.111</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_ReqArbiter/ARB_FFNONTIMEDREQ_INPROG:CLK</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>3.871</cell>
+ <cell>18.771</cell>
+ <cell>6.715</cell>
+ <cell>25.486</cell>
+ <cell>0.152</cell>
+ <cell>4.105</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/genblk1.mbxwr_cnt[3]:CLK</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>3.846</cell>
+ <cell>18.781</cell>
+ <cell>6.705</cell>
+ <cell>25.486</cell>
+ <cell>0.152</cell>
+ <cell>4.095</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/FSM_WITH_ONEHOT.mbx_curr_state[1]:CLK</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>25.502</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>6.762</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>18.740</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD:Y_DIV</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.730</cell>
+ <cell>0.730</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/Y_DIV</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.730</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.226</cell>
+ <cell>0.956</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.549</cell>
+ <cell>1.505</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.189</cell>
+ <cell>1.694</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.444</cell>
+ <cell>2.138</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.064</cell>
+ <cell>2.202</cell>
+ <cell>449</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/FSM_WITH_ONEHOT.mbx_curr_state[1]:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0_CLK_OUT</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.613</cell>
+ <cell>2.815</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/FSM_WITH_ONEHOT.mbx_curr_state[1]:Q</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>+</cell>
+ <cell>0.239</cell>
+ <cell>3.054</cell>
+ <cell>12</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/mbx_rdhold_ready.m1:B</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/mbx_curr_state[1]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.526</cell>
+ <cell>3.580</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/mbx_rdhold_ready.m1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG2</cell>
+ <cell>+</cell>
+ <cell>0.105</cell>
+ <cell>3.685</cell>
+ <cell>4</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/un1_BKIF_HOLD_READY:D</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/N_141_i_2</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.166</cell>
+ <cell>3.851</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/un1_BKIF_HOLD_READY:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.153</cell>
+ <cell>4.004</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/BKIF_HOLD_READY_0:C</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/un1_BKIF_HOLD_READY_i</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.426</cell>
+ <cell>4.430</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/BKIF_HOLD_READY_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG3</cell>
+ <cell>+</cell>
+ <cell>0.100</cell>
+ <cell>4.530</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/BKIF_HOLD_READY_u:D</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/N_149</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.265</cell>
+ <cell>4.795</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_Ctrl/u_MBXIF/BKIF_HOLD_READY_u:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.090</cell>
+ <cell>4.885</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/PREADY_1:D</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/BKIF_HOLD_READY</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.183</cell>
+ <cell>5.068</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/PREADY_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.197</cell>
+ <cell>5.265</cell>
+ <cell>4</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/apb_rden:D</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_C0_0_u_CoreSysServices_PF_APBS_PREADY_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.165</cell>
+ <cell>5.430</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/apb_rden:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.084</cell>
+ <cell>5.514</cell>
+ <cell>66</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/apb_rdvld8:A</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES_C0_0_u_CoreSysServices_PF_APBS_apb_rden</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.354</cell>
+ <cell>5.868</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/apb_rdvld8:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG2</cell>
+ <cell>+</cell>
+ <cell>0.058</cell>
+ <cell>5.926</cell>
+ <cell>4</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/un2_ca_clrmbxrdata_upd_pedge_i_0:A</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/apb_rdvld8_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.152</cell>
+ <cell>6.078</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/un2_ca_clrmbxrdata_upd_pedge_i_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG2</cell>
+ <cell>+</cell>
+ <cell>0.055</cell>
+ <cell>6.133</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>net</cell>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/un2_ca_clrmbxrdata_upd_pedge_i</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.629</cell>
+ <cell>6.762</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>6.762</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV</cell>
+ <cell>Clock Constraint</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>23.476</cell>
+ <cell>23.476</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD:Y_DIV</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>23.476</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.642</cell>
+ <cell>24.118</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/Y_DIV</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>24.118</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.196</cell>
+ <cell>24.314</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.501</cell>
+ <cell>24.815</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.172</cell>
+ <cell>24.987</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.405</cell>
+ <cell>25.392</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.057</cell>
+ <cell>25.449</cell>
+ <cell>449</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0_CLK_OUT</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.550</cell>
+ <cell>25.999</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>clock reconvergence pessimism</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.255</cell>
+ <cell>26.254</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>clock jitter</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell>0.600</cell>
+ <cell>25.654</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_SYSTEM_SERVICES_C0_0/PF_SYSTEM_SERVICES_C0_0/u_CoreSysServices_PF_APBS/reg_sysservuser[0]:EN</cell>
+ <cell>Library setup time</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>-</cell>
+ <cell>0.152</cell>
+ <cell>25.502</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>25.502</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET External Setup</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Clock to Output</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Register to Asynchronous</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Recovery (ns)</cell>
+ <cell>Minimum Period (ns)</cell>
+ <cell>Skew (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell>dsn_reader_0/stage[4]:ALn</cell>
+ <cell>1.663</cell>
+ <cell>20.848</cell>
+ <cell>4.519</cell>
+ <cell>25.367</cell>
+ <cell>0.248</cell>
+ <cell>2.028</cell>
+ <cell>0.117</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell>dsn_reader_0/poll_count[11]:ALn</cell>
+ <cell>1.595</cell>
+ <cell>20.939</cell>
+ <cell>4.451</cell>
+ <cell>25.390</cell>
+ <cell>0.232</cell>
+ <cell>1.937</cell>
+ <cell>0.110</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell>dsn_reader_0/poll_count[14]:ALn</cell>
+ <cell>1.594</cell>
+ <cell>20.940</cell>
+ <cell>4.450</cell>
+ <cell>25.390</cell>
+ <cell>0.232</cell>
+ <cell>1.936</cell>
+ <cell>0.110</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell>dsn_reader_0/poll_count[13]:ALn</cell>
+ <cell>1.594</cell>
+ <cell>20.940</cell>
+ <cell>4.450</cell>
+ <cell>25.390</cell>
+ <cell>0.232</cell>
+ <cell>1.936</cell>
+ <cell>0.110</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell>dsn_reader_0/poll_count[12]:ALn</cell>
+ <cell>1.594</cell>
+ <cell>20.940</cell>
+ <cell>4.450</cell>
+ <cell>25.390</cell>
+ <cell>0.232</cell>
+ <cell>1.936</cell>
+ <cell>0.110</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: dsn_reader_0/stage[4]:ALn</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>25.367</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>4.519</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>20.848</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD:Y_DIV</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.730</cell>
+ <cell>0.730</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/Y_DIV</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.730</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.226</cell>
+ <cell>0.956</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.549</cell>
+ <cell>1.505</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.189</cell>
+ <cell>1.694</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.444</cell>
+ <cell>2.138</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.064</cell>
+ <cell>2.202</cell>
+ <cell>449</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0_CLK_OUT</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.654</cell>
+ <cell>2.856</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]:Q</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>+</cell>
+ <cell>0.248</cell>
+ <cell>3.104</cell>
+ <cell>490</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>dsn_reader_0/stage[4]:ALn</cell>
+ <cell>net</cell>
+ <cell>CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.415</cell>
+ <cell>4.519</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4.519</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV</cell>
+ <cell>Clock Constraint</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>23.476</cell>
+ <cell>23.476</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD:Y_DIV</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>23.476</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.642</cell>
+ <cell>24.118</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/Y_DIV</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>24.118</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.196</cell>
+ <cell>24.314</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.501</cell>
+ <cell>24.815</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.172</cell>
+ <cell>24.987</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1_RGB0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.411</cell>
+ <cell>25.398</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1_RGB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.057</cell>
+ <cell>25.455</cell>
+ <cell>57</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>dsn_reader_0/stage[4]:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ/U0_RGB1_RGB0_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.559</cell>
+ <cell>26.014</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>clock reconvergence pessimism</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.201</cell>
+ <cell>26.215</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>clock jitter</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell>0.600</cell>
+ <cell>25.615</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>dsn_reader_0/stage[4]:ALn</cell>
+ <cell>Library recovery time</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>-</cell>
+ <cell>0.248</cell>
+ <cell>25.367</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>25.367</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET External Recovery</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Asynchronous to Register</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Clock Domain osc_rc160mhz</name>
+<text></text>
+<section>
+<name>SET Register to Register</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Setup</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Clock to Output</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Register to Asynchronous</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Recovery</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Asynchronous to Register</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Path Set Pin to Pin</name>
+<section>
+<name>SET Input to Output</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Path Set User Sets</name>
+</section>
+</doc>

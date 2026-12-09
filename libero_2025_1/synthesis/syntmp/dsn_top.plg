@@ -1,0 +1,21 @@
+@P:  Worst Slack : 15.555
+@P:  PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV - Estimated Frequency : 126.3 MHz
+@P:  PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV - Requested Frequency : 42.6 MHz
+@P:  PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV - Estimated Period : 7.919
+@P:  PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV - Requested Period : 23.474
+@P:  PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD/Y_DIV - Slack : 15.555
+@P:  osc_rc160mhz - Estimated Frequency : NA
+@P:  osc_rc160mhz - Requested Frequency : 170.4 MHz
+@P:  osc_rc160mhz - Estimated Period : NA
+@P:  osc_rc160mhz - Requested Period : 5.869
+@P:  osc_rc160mhz - Slack : NA
+@P:  System - Estimated Frequency : NA
+@P:  System - Requested Frequency : 100.0 MHz
+@P:  System - Estimated Period : NA
+@P:  System - Requested Period : 10.000
+@P:  System - Slack : 21.977
+@P: dsn_top Part : mpf300tfcg1152std
+@P: dsn_top Register bits  : 508 
+@P: dsn_top DSP Blocks  : 0
+@P: dsn_top I/O primitives : 3
+@P:  CPU Time : 0h:00m:11s

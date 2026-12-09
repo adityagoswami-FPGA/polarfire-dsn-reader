@@ -1,49 +1,14 @@
-# Generated working projects, vendor/tool caches, and private author evidence.
-/component/
-/libero/
-/libero_2025_1/
-/logs/
-/constraint/io/pre/
-
-# Simulator-generated state. The wrapper creates a local modelsim.ini.
-/simulation/work/
-/simulation/rtl_work/
-/simulation/dsn_tb_work/
-/simulation/modelsim.ini
-*.log
-*.wlf
-*.vcd
-*.vpd
-*.jou
-*.bak
-*.tmp
-
-# Author archives contain restricted vendor IP and are not public source.
-*.7z
-*.zip
-/docs/kb/downloads/
-
-# Programming/debug binaries remain local with the vendor-IP project.
-*.db
-*.pdb
-*.ppd
-*.map
-*.ddc
-
-# Older private GUI screenshots are not used by the current placeholder KB.
-/docs/kb/assets/dsn_smartdesign.png
-/docs/kb/assets/serial_number_service.png
-/docs/kb/assets/smartdebug_flow.png
-/docs/kb/assets/capture_manifest.json
-/docs/kb/assets/article_preview.png
-
-# Credentials, license material, and editor state are never committed.
+# Full project, vendor IP, generated outputs, reports, and archives are tracked.
+# Redistribution approval was confirmed by the project owner.
+# Credentials and license activation material are never uploaded.
 .env
 .env.*
 *.pem
 *.key
 *.lic
 license.dat
+
+# Non-project operating-system/editor state.
 .DS_Store
 Thumbs.db
 .vscode/

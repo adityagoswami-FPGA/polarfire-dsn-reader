@@ -1,0 +1,746 @@
+KEY LIBERO "2025.1"
+KEY CAPTURE "2025.1.0.14"
+KEY DEFAULT_IMPORT_LOC "C:\Actelprj\A3P_Verilog_labs\lab2"
+KEY DEFAULT_OPEN_LOC ""
+KEY ProjectID "0"
+KEY HDLTechnology "VERILOG"
+KEY VERILOGMODE "SYSTEMVERILOG"
+KEY VHDLMODE "VHDL2008"
+KEY SYSTEMVERILOGMFCU "FALSE"
+KEY UseConstraintFlowTechnology "TRUE"
+KEY VendorTechnology_Family "PolarFire"
+KEY VendorTechnology_Die "PA5M300TS"
+KEY VendorTechnology_Package "fcg1152"
+KEY VendorTechnology_Speed "STD"
+KEY VendorTechnology_DieVoltage "1.0"
+KEY VendorTechnology_PART_RANGE "IND"
+KEY VendorTechnology_DSW_VCCA_VOLTAGE_RAMP_RATE ""
+KEY VendorTechnology_IO_DEFT_STD "LVCMOS18"
+KEY VendorTechnology_OPCONR ""
+KEY VendorTechnology_PLL_SUPPLY ""
+KEY VendorTechnology_RAD_EXPOSURE ""
+KEY VendorTechnology_RESERVEMIGRATIONPINS "1"
+KEY VendorTechnology_RESTRICTPROBEPINS "1"
+KEY VendorTechnology_RESTRICTSPIPINS "0"
+KEY VendorTechnology_SYSTEM_CONTROLLER_SUSPEND_MODE "0"
+KEY VendorTechnology_TARGETDEVICESFORMIGRATION "PA5M300TS"
+KEY VendorTechnology_TEMPR "IND"
+KEY VendorTechnology_UNUSED_MSS_IO_RESISTOR_PULL "None"
+KEY VendorTechnology_VCCI_1.2_VOLTR "IND"
+KEY VendorTechnology_VCCI_1.5_VOLTR "IND"
+KEY VendorTechnology_VCCI_1.8_VOLTR "IND"
+KEY VendorTechnology_VCCI_2.5_VOLTR "IND"
+KEY VendorTechnology_VCCI_3.3_VOLTR "IND"
+KEY VendorTechnology_VOLTR "IND"
+KEY ProjectLocation "D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1"
+KEY ProjectDescription ""
+KEY UseRootLocationForLinkedFiles "FALSE"
+KEY RootLocationENVForLinkedFiles ""
+KEY RootLocationForLinkedFiles ""
+KEY GlobalIncludePaths ""
+KEY Pa4PeripheralNewSeq "GOOD"
+KEY MemoryMapDrcSeverity "FALSE"
+KEY LossOfDataDRCSeverity "TRUE"
+KEY IdWidthMismatchDRCSeverity "TRUE"
+KEY SimulationType "VERILOG"
+KEY Vendor "Actel"
+KEY ActiveRoot "dsn_top::work"
+LIST REVISIONS
+VALUE="Impl1",NUM=1
+CURREV=1
+ENDLIST
+LIST LIBRARIES
+COREAPB3_LIB
+CORESYSSERVICES_PF_LIB
+ENDLIST
+LIST LIBRARY_COREAPB3_LIB
+ALIAS=COREAPB3_LIB
+COMPILE_OPTION=COMPILE
+CUSTOMPATH=false
+ENDLIST
+LIST LIBRARY_CORESYSSERVICES_PF_LIB
+ALIAS=CORESYSSERVICES_PF_LIB
+COMPILE_OPTION=COMPILE
+CUSTOMPATH=false
+ENDLIST
+LIST GlobalIncludeFileList
+ENDLIST
+LIST FileManager
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636447"
+SIZE="2736"
+PARENT="<project>\component\work\CoreAPB3_C0\CoreAPB3_C0.cxf"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v,tb_hdl"
+STATE="utd"
+TIME="1796636447"
+SIZE="1284"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+IS_INCLUDED="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\mti\scripts\wave_user.do,do"
+STATE="utd"
+TIME="1796316248"
+SIZE="912"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v,tb_hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="4645"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v,tb_hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="9100"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v,tb_hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="25147"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v,tb_hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="36284"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v,tb_hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="122465"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v,hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="29701"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v,hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="4465"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v,hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="5708"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v,tb_hdl"
+STATE="utd"
+TIME="1796316248"
+SIZE="23813"
+LIBRARY="COREAPB3_LIB"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+MODULE_UNDER_TEST="testbench"
+SIMULATION_TIME="-all"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\DirectCore\CORERESET_PF\2.2.107\CORERESET_PF.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636446"
+SIZE="485"
+PARENT="<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0.cxf"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_CLK_DIV\1.0.103\PF_CLK_DIV.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636445"
+SIZE="247"
+PARENT="<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.cxf"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_INIT_MONITOR\2.0.308\PF_INIT_MONITOR.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636446"
+SIZE="288"
+PARENT="<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.cxf"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_OSC\1.0.102\PF_OSC.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636445"
+SIZE="243"
+PARENT="<project>\component\work\PF_OSC_C0\PF_OSC_C0.cxf"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\PF_SYSTEM_SERVICES.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636447"
+SIZE="1183"
+PARENT="<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.cxf"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v,hdl"
+STATE="utd"
+TIME="1796360976"
+SIZE="32170"
+LIBRARY="CORESYSSERVICES_PF_LIB"
+PARENT="<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\PF_SYSTEM_SERVICES.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v,hdl"
+STATE="utd"
+TIME="1796360976"
+SIZE="64171"
+LIBRARY="CORESYSSERVICES_PF_LIB"
+PARENT="<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\PF_SYSTEM_SERVICES.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v,hdl"
+STATE="utd"
+TIME="1796360976"
+SIZE="54220"
+LIBRARY="CORESYSSERVICES_PF_LIB"
+PARENT="<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\PF_SYSTEM_SERVICES.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v,hdl"
+STATE="utd"
+TIME="1796360976"
+SIZE="16294"
+LIBRARY="CORESYSSERVICES_PF_LIB"
+PARENT="<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\PF_SYSTEM_SERVICES.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v,hdl"
+STATE="utd"
+TIME="1796360976"
+SIZE="22955"
+LIBRARY="CORESYSSERVICES_PF_LIB"
+PARENT="<project>\component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\PF_SYSTEM_SERVICES.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\CoreAPB3_C0\CoreAPB3_C0.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636447"
+SIZE="8547"
+ENDFILE
+VALUE "<project>\component\work\CoreAPB3_C0\CoreAPB3_C0.v,hdl"
+STATE="utd"
+TIME="1796636447"
+SIZE="12823"
+PARENT="<project>\component\work\CoreAPB3_C0\CoreAPB3_C0.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636447"
+SIZE="3376"
+ENDFILE
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0.v,hdl"
+STATE="utd"
+TIME="1796636447"
+SIZE="3417"
+PARENT="<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636446"
+SIZE="871"
+PARENT="<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0.cxf"
+ENDFILE
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v,hdl"
+STATE="utd"
+TIME="1796636446"
+SIZE="2667"
+PARENT="<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v,tb_hdl"
+STATE="utd"
+TIME="1796636446"
+SIZE="5491"
+PARENT="<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF.cxf"
+MODULE_UNDER_TEST="corereset_pf_tb"
+SIMULATION_TIME="-all"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\dsn_top\dsn_top.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636448"
+SIZE="2626"
+ENDFILE
+VALUE "<project>\component\work\dsn_top\dsn_top.v,hdl"
+STATE="utd"
+TIME="1796636448"
+SIZE="8335"
+PARENT="<project>\component\work\dsn_top\dsn_top.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636445"
+SIZE="2321"
+ENDFILE
+VALUE "<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v,hdl"
+STATE="utd"
+TIME="1796636445"
+SIZE="2606"
+PARENT="<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636445"
+SIZE="503"
+PARENT="<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.cxf"
+ENDFILE
+VALUE "<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v,hdl"
+STATE="utd"
+TIME="1796636445"
+SIZE="424"
+PARENT="<project>\component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636446"
+SIZE="10377"
+ENDFILE
+VALUE "<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v,hdl"
+STATE="utd"
+TIME="1796636446"
+SIZE="11455"
+PARENT="<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636446"
+SIZE="533"
+PARENT="<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.cxf"
+ENDFILE
+VALUE "<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v,hdl"
+STATE="utd"
+TIME="1796636446"
+SIZE="5596"
+PARENT="<project>\component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_OSC_C0\PF_OSC_C0.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636445"
+SIZE="2376"
+ENDFILE
+VALUE "<project>\component\work\PF_OSC_C0\PF_OSC_C0.v,hdl"
+STATE="utd"
+TIME="1796636445"
+SIZE="2167"
+PARENT="<project>\component\work\PF_OSC_C0\PF_OSC_C0.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636445"
+SIZE="479"
+PARENT="<project>\component\work\PF_OSC_C0\PF_OSC_C0.cxf"
+ENDFILE
+VALUE "<project>\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v,hdl"
+STATE="utd"
+TIME="1796636445"
+SIZE="377"
+PARENT="<project>\component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636447"
+SIZE="6755"
+ENDFILE
+VALUE "<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v,hdl"
+STATE="utd"
+TIME="1796636447"
+SIZE="7061"
+PARENT="<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES.cxf,actgen_cxf"
+STATE="utd"
+TIME="1796636447"
+SIZE="591"
+PARENT="<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.cxf"
+ENDFILE
+VALUE "<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v,hdl"
+STATE="utd"
+TIME="1796636447"
+SIZE="20058"
+LIBRARY="CORESYSSERVICES_PF_LIB"
+PARENT="<project>\component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES.cxf"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "<project>\constraint\dsn_debug_preserve.ndc,ndc"
+STATE="utd"
+TIME="1796638340"
+SIZE="7886"
+ENDFILE
+VALUE "<project>\constraint\dsn_top_derived_constraints.sdc,sdc"
+STATE="utd"
+TIME="1796636450"
+SIZE="785"
+ENDFILE
+VALUE "<project>\simulation\bfmtovec_compile.tcl,sim"
+STATE="utd"
+TIME="1796316248"
+SIZE="1229"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+ENDFILE
+VALUE "<project>\simulation\coreapb3_usertb_master.bfm,sim"
+STATE="utd"
+TIME="1796316248"
+SIZE="8016"
+PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
+ENDFILE
+VALUE "<project>\synthesis\dsn_top.so,so"
+STATE="utd"
+TIME="1796638375"
+SIZE="233"
+ENDFILE
+VALUE "<project>\synthesis\dsn_top.vm,syn_vm"
+STATE="ood"
+TIME="1796638374"
+SIZE="306448"
+ENDFILE
+VALUE "<project>\synthesis\dsn_top_syn.prj,prj"
+STATE="utd"
+TIME="1796638376"
+SIZE="5963"
+ENDFILE
+VALUE "<project>\synthesis\dsn_top_vm.sdc,syn_sdc"
+STATE="utd"
+TIME="1796638374"
+SIZE="1226"
+ENDFILE
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\dsn_io.sdc,sdc"
+STATE="utd"
+TIME="1796636275"
+SIZE="316"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\io\dsn300.pdc,io_pdc"
+STATE="utd"
+TIME="1796636226"
+SIZE="366"
+IS_READONLY="TRUE"
+ENDFILE
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v,hdl"
+STATE="utd"
+TIME="1796636303"
+SIZE="6922"
+ENDFILE
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v,hdl"
+STATE="utd"
+TIME="1796636006"
+SIZE="3048"
+ENDFILE
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v,hdl"
+STATE="utd"
+TIME="1796636101"
+SIZE="492"
+ENDFILE
+ENDLIST
+LIST UsedFile
+ENDLIST
+LIST NewModulesInfo
+LIST "CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF::work"
+FILE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v,hdl"
+LIST Other_Association
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v,tb_hdl"
+ENDLIST
+ENDLIST
+LIST "dsn_top::work"
+FILE "<project>\component\work\dsn_top\dsn_top.v,hdl"
+LIST SynthesisConstraints
+VALUE "<project>\constraint\dsn_top_derived_constraints.sdc,sdc"
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\dsn_io.sdc,sdc"
+VALUE "<project>\constraint\dsn_debug_preserve.ndc,ndc"
+ENDLIST
+LIST TimingConstraints
+VALUE "<project>\constraint\dsn_top_derived_constraints.sdc,sdc"
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\dsn_io.sdc,sdc"
+ENDLIST
+LIST PNRConstraints
+VALUE "<project>\constraint\dsn_top_derived_constraints.sdc,sdc"
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\dsn_io.sdc,sdc"
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\io\dsn300.pdc,io_pdc"
+ENDLIST
+LIST synthesis_implementations
+VALUE "synthesis"
+ENDLIST
+ENDLIST
+LIST "CoreAPB3::COREAPB3_LIB"
+FILE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v,hdl"
+LIST Other_Association
+VALUE "<project>\simulation\bfmtovec_compile.tcl,sim"
+VALUE "<project>\simulation\coreapb3_usertb_master.bfm,sim"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\mti\scripts\wave_user.do,do"
+ENDLIST
+ENDLIST
+ENDLIST
+LIST AssociatedStimulus
+ENDLIST
+LIST Other_Association
+LIST CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF
+VALUE "<project>\component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v,tb_hdl"
+ENDLIST
+LIST CoreAPB3
+VALUE "<project>\simulation\bfmtovec_compile.tcl,sim"
+VALUE "<project>\simulation\coreapb3_usertb_master.bfm,sim"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v,tb_hdl"
+VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\mti\scripts\wave_user.do,do"
+ENDLIST
+ENDLIST
+LIST SimulationOptions
+UseAutomaticDoFile=true
+IncludeWaveDo=false
+Type=max
+RunTime=1000ns
+Resolution=1ps
+VsimOpt=
+EntityName=testbench
+TopInstanceName=<top>_0
+DoFileName=
+DoFileName2=wave.do
+DoFileParams=
+DisplayDUTWave=false
+LogAllSignals=false
+DisablePulseFiltering=false
+DumpVCD=false
+VCDFileName=power.vcd
+VHDL2008=false
+Verilog2001=false
+SystemVerilog=false
+TimeUnit=1
+TimeUnitBase=ns
+Precision=100
+PrecisionBase=ps
+SdfCorner=slow_lv_ht
+PliPath=C:/Microchip/Libero_SoC_2025.1/Libero_SoC/Designer/lib/questasim/pli/pf_crypto_win_questa_me64_pli.dll
+UseCustomPliPath=false
+ENDLIST
+LIST ModelSimLibPath
+UseCustomPath=FALSE
+LibraryPath=
+ENDLIST
+LIST GlobalFlowOptions
+GenerateHDLAfterSynthesis=FALSE
+GenerateHDLAfterPhySynthesis=FALSE
+RunDRCAfterSynthesis=FALSE
+AutoCheckConstraints=TRUE
+UpdateModelSimIni=TRUE
+NoIOMode=FALSE
+PeriInitStandalone=FALSE
+OnDemandBuildDH=TRUE
+EnableViewDraw=FALSE
+UpdateViewDrawIni=TRUE
+GenerateHDLFromSchematic=TRUE
+VmNetlistFlowOn=TRUE
+EnableDesignSeparationOn=FALSE
+EnableSETMitigationOn=FALSE
+DisplayFanoutLimit=10
+AbortFlowOnPDCErrorsOn=TRUE
+AbortFlowOnSDCErrorsOn=TRUE
+AbortFlowOn3.3V_IO_ON=FALSE
+InstantiateInSmartDesign=TRUE
+FlashProInputFile=pdb
+SmartGenCompileReport=T
+ENDLIST
+LIST PhySynthesisOptions
+ENDLIST
+LIST Profiles
+NAME="SoftConsole"
+FUNCTION="SoftwareIDE"
+TOOL="SoftConsole"
+LOCATION="eclipse.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="Synplify Pro ME"
+FUNCTION="Synthesis"
+TOOL="Synplify Pro ME"
+LOCATION="C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\bin\synplify_pro.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="QuestaSim ME"
+FUNCTION="Simulation"
+TOOL="QuestaSim ME"
+LOCATION="C:\Microchip\Libero_SoC_2025.1\Libero_SoC\QuestaSim_Pro\win64\questasim.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="Identify Debugger"
+FUNCTION="IdentifyDebugger"
+TOOL="Identify Debugger"
+LOCATION="C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Identify\bin\identify_debugger.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+ENDLIST
+LIST ProjectState5.1
+ENDLIST
+LIST ExcludePackageForSimulation
+ENDLIST
+LIST ExcludePackageForSynthesis
+ENDLIST
+LIST IncludeModuleForSimulation
+ENDLIST
+LIST CDBOrder
+ENDLIST
+LIST UserCustomizedFileList
+ENDLIST
+LIST OpenedFileList
+ORIENTATION;HORIZONTAL
+Reports;Reports;0
+ReportsCurrentItem;Run Programming Action:dsn_top_DEVICE_INFO.log
+StartPage;StartPage;0
+SmartDesign;dsn_top;0
+ACTIVEVIEW;dsn_top
+ENDLIST
+LIST ModuleSubBlockList
+LIST "CoreAPB3_C0::work","component\work\CoreAPB3_C0\CoreAPB3_C0.v","TRUE","FALSE"
+SUBBLOCK "CoreAPB3::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v","FALSE","FALSE"
+ENDLIST
+LIST "CORERESET_PF_C0::work","component\work\CORERESET_PF_C0\CORERESET_PF_C0.v","TRUE","FALSE"
+SUBBLOCK "CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF::work","component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v","FALSE","FALSE"
+ENDLIST
+LIST "CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF::work","component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v","FALSE","FALSE"
+ENDLIST
+LIST "dsn_top::work","component\work\dsn_top\dsn_top.v","TRUE","FALSE"
+SUBBLOCK "CORERESET_PF_C0::work","component\work\CORERESET_PF_C0\CORERESET_PF_C0.v","TRUE","FALSE"
+SUBBLOCK "CoreAPB3_C0::work","component\work\CoreAPB3_C0\CoreAPB3_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_CLK_DIV_C0::work","component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_INIT_MONITOR_C0::work","component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_OSC_C0::work","component\work\PF_OSC_C0\PF_OSC_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_SYSTEM_SERVICES_C0::work","component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v","TRUE","FALSE"
+SUBBLOCK "dsn_reader::work","D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v","FALSE","FALSE"
+SUBBLOCK "start_sync::work","D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v","FALSE","FALSE"
+ENDLIST
+LIST "dsn_reader::work","D:\AdiSan\PolarFire_DSN_Reader\hdl\dsn_reader.v","FALSE","FALSE"
+SUBBLOCK "snvm_apb3_master::work","D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v","FALSE","FALSE"
+ENDLIST
+LIST "snvm_apb3_master::work","D:\AdiSan\PolarFire_DSN_Reader\hdl\snvm_apb3_master.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_CLK_DIV_C0::work","component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV::work","component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV::work","component\work\PF_CLK_DIV_C0\PF_CLK_DIV_C0_0\PF_CLK_DIV_C0_PF_CLK_DIV_C0_0_PF_CLK_DIV.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_INIT_MONITOR_C0::work","component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR::work","component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR::work","component\work\PF_INIT_MONITOR_C0\PF_INIT_MONITOR_C0_0\PF_INIT_MONITOR_C0_PF_INIT_MONITOR_C0_0_PF_INIT_MONITOR.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_OSC_C0::work","component\work\PF_OSC_C0\PF_OSC_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_OSC_C0_PF_OSC_C0_0_PF_OSC::work","component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_OSC_C0_PF_OSC_C0_0_PF_OSC::work","component\work\PF_OSC_C0\PF_OSC_C0_0\PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_SYSTEM_SERVICES_C0::work","component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0.v","TRUE","FALSE"
+SUBBLOCK "PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES::CORESYSSERVICES_PF_LIB","component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v","FALSE","FALSE"
+ENDLIST
+LIST "start_sync::work","D:\AdiSan\PolarFire_DSN_Reader\hdl\start_sync.v","FALSE","FALSE"
+ENDLIST
+LIST "corereset_pf_tb::work","component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\test\corereset_pf_tb.v","FALSE","TRUE"
+SUBBLOCK "CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF::work","component\work\CORERESET_PF_C0\CORERESET_PF_C0_0\core\corereset_pf.v","FALSE","FALSE"
+ENDLIST
+LIST "CoreAPB3::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v","FALSE","FALSE"
+SUBBLOCK "COREAPB3_MUXPTOB3::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v","FALSE","FALSE"
+SUBBLOCK "coreapb3_iaddr_reg::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v","FALSE","FALSE"
+ENDLIST
+LIST "coreapb3_iaddr_reg::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v","FALSE","FALSE"
+ENDLIST
+LIST "COREAPB3_MUXPTOB3::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v","FALSE","FALSE"
+ENDLIST
+LIST "COREAPB3_BFM_APB::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v","FALSE","TRUE"
+SUBBLOCK "COREAPB3_BFMA1l1OII::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v","FALSE","TRUE"
+SUBBLOCK "COREAPB3_BFM_MAIN::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v","FALSE","TRUE"
+ENDLIST
+LIST "COREAPB3_BFM_APBSLAVE::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v","FALSE","TRUE"
+SUBBLOCK "COREAPB3_BFM_APBSLAVEEXT::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v","FALSE","TRUE"
+ENDLIST
+LIST "COREAPB3_BFM_APBSLAVEEXT::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslaveext.v","FALSE","TRUE"
+ENDLIST
+LIST "COREAPB3_BFM_MAIN::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_main.v","FALSE","TRUE"
+ENDLIST
+LIST "COREAPB3_BFMA1l1OII::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_ahbtoapb.v","FALSE","TRUE"
+ENDLIST
+LIST "testbench::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\test\user\testbench.v","FALSE","TRUE"
+SUBBLOCK "CoreAPB3::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v","FALSE","FALSE"
+SUBBLOCK "COREAPB3_BFM_APB::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apb.v","FALSE","TRUE"
+SUBBLOCK "COREAPB3_BFM_APBSLAVE::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\amba_bfm\bfm_apbslave.v","FALSE","TRUE"
+ENDLIST
+LIST "CoreSysServices_PF_APBS::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v","FALSE","FALSE"
+ENDLIST
+LIST "CoreSysServices_PF_Ctrl::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v","FALSE","FALSE"
+SUBBLOCK "CoreSysServices_PF_MBXIF::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v","FALSE","FALSE"
+SUBBLOCK "CoreSysServices_PF_ReqArbiter::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v","FALSE","FALSE"
+SUBBLOCK "CoreSysServices_PF_SSIIF::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v","FALSE","FALSE"
+ENDLIST
+LIST "CoreSysServices_PF_MBXIF::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_MBXIF.v","FALSE","FALSE"
+ENDLIST
+LIST "CoreSysServices_PF_ReqArbiter::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_ReqArbiter.v","FALSE","FALSE"
+ENDLIST
+LIST "CoreSysServices_PF_SSIIF::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_SSIIF.v","FALSE","FALSE"
+ENDLIST
+LIST "PF_SYSTEM_SERVICES_C0_PF_SYSTEM_SERVICES_C0_0_PF_SYSTEM_SERVICES::CORESYSSERVICES_PF_LIB","component\work\PF_SYSTEM_SERVICES_C0\PF_SYSTEM_SERVICES_C0_0\rtl\vlog\core\PF_System_Services.v","FALSE","FALSE"
+SUBBLOCK "CoreSysServices_PF_APBS::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_APBS.v","FALSE","FALSE"
+SUBBLOCK "CoreSysServices_PF_Ctrl::CORESYSSERVICES_PF_LIB","component\Actel\SgCore\PF_SYSTEM_SERVICES\3.0.103\rtl\vlog\core\CoreSysServices_PF_Ctrl.v","FALSE","FALSE"
+ENDLIST
+ENDLIST
+LIST ActiveTestBenchList
+ENDLIST
+LIST IOTabList
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\io\dsn300.pdc"
+ENDLIST
+LIST FPTabList
+ENDLIST
+LIST TimingTabList
+VALUE "constraint\dsn_top_derived_constraints.sdc"
+VALUE "D:\AdiSan\PolarFire_DSN_Reader\constraint\dsn_io.sdc"
+ENDLIST
+LIST FDCTabList
+VALUE "constraint\dsn_debug_preserve.ndc"
+ENDLIST

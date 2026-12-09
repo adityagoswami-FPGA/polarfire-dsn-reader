@@ -1,0 +1,23 @@
+Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ:A'.
+
+===============================================================================.
+
+Info: Global design data: 
+      Total globals:                       1 
+      Globals that cannot be demoted:      1 
+      Globals considered for demotion:     0 
+
+
+Info: List of globals that cannot be demoted: 
+    CLK    ASYN   DATA   Instance Name 
+    ---    ----   ----   ------------- 
+    507    0      0      'PF_CLK_DIV_C0_0/PF_CLK_DIV_C0_0/I_CD_RNIF7QJ' 
+
+Info: Demotion information: 
+Info: [127205381]:  CMPPF_302: Added 0 row global instances.
+Info: [127205382]:  CMPPF_303: Deleted 0 global instances.
+
+===============================================================================.
+
+Info: Read pdc files D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/constraint/dsn_debug_preserve.ndc.
+INFO: Reading User PDC file D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/constraint/dsn_debug_preserve.ndc. 0 error(s) and 0 warning(s)

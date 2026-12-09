@@ -1,0 +1,44 @@
+
+fsm_encoding {25564561} sequential
+
+fsm_state_encoding {25564561} IDLE {00}
+
+fsm_state_encoding {25564561} ISSUE {01}
+
+fsm_state_encoding {25564561} WAIT_APB {10}
+
+fsm_state_encoding {25564561} HANDLE {11}
+
+fsm_registers {25564561} {state[1]}  {state[0]} 
+
+fsm_encoding {25564562} onehot
+
+fsm_state_encoding {25564562} CMD {00000001}
+
+fsm_state_encoding {25564562} COUNT {00000010}
+
+fsm_state_encoding {25564562} ADDRESS {00000100}
+
+fsm_state_encoding {25564562} REQUEST {00001000}
+
+fsm_state_encoding {25564562} POLL_VALID {00010000}
+
+fsm_state_encoding {25564562} READ_WORD {00100000}
+
+fsm_state_encoding {25564562} POLL_BUSY {01000000}
+
+fsm_state_encoding {25564562} STATUS {10000000}
+
+fsm_registers {25564562} {stage[7]}  {stage[6]}  {stage[5]}  {stage[4]}  {stage[3]}  {stage[2]}  {stage[1]}  {stage[0]} 
+
+fsm_encoding {24384383} sequential
+
+fsm_state_encoding {24384383} IDLE {00}
+
+fsm_state_encoding {24384383} SETUP {01}
+
+fsm_state_encoding {24384383} ACCESS {10}
+
+fsm_state_encoding {24384383} RESPONSE {11}
+
+fsm_registers {24384383} {state[1]}  {state[0]} 

@@ -1,0 +1,29 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)
+
+Date      :  Mon Dec  7 15:10:47 2026
+Project   :  D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1
+Component :  CoreAPB3_C0
+Family    :  PolarFire
+
+
+HDL source files for all Synthesis and Simulation tools:
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_muxptob3.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_iaddr_reg.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/work/CoreAPB3_C0/CoreAPB3_C0.v
+
+Stimulus files for all Simulation tools:
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/wave_user.do
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/bfmtovec_compile.tcl
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/bfmtovec.exe
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/bfmtovec.lin
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/coreapb3_usertb_master.bfm
+
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/coreparameters.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_main.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_ahbtoapb.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_apb.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_apbslaveext.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_apbslave.v
+    D:/AdiSan/PolarFire_DSN_Reader/libero_2025_1/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/test/user/testbench.v
+

@@ -1,0 +1,43 @@
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1716:3:1716:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.NONFF_TIMED_ENTRY_FLAG because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.FF_TIMED_ENTRY_FLAG. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1281:3:1281:8|Removing sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.fftimed_req_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ffnontimed_req_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: MO129 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ctrl.v":1151:3:1151:8|Sequential instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.ca_unrecog_cmd is reduced to a combinational gate by constant propagation.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":1252:3:1252:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_MBXIF.mbxrd_active_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbxrd_active_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_reqarbiter.v":401:3:401:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_ReqArbiter.ARB_FF_BUSY_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.SS_BUSY_SYNC_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_ssiif.v":535:3:535:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_SSIIF.SS_BUSY_SYNC_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_APBS.ca_ss_busy_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\actel\sgcore\pf_system_services\3.0.103\rtl\vlog\core\coresysservices_pf_mbxif.v":1252:3:1252:8|Removing instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.u_MBXIF.mbxwr_active_r because it is equivalent to instance PF_SYSTEM_SERVICES_C0_0.PF_SYSTEM_SERVICES_C0_0.u_CoreSysServices_PF_Ctrl.mbxwr_active_r. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: BN169 |Cyclic dependency detected among libraries: 
+@W: BN170 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\dsn_top\dsn_top.v":9:7:9:13|Cyclic dependencies among libraries found.
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_osc_c0\pf_osc_c0_0\pf_osc_c0_pf_osc_c0_0_pf_osc.v":13:17:13:25|Blackbox OSC_RC160MHZ is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_init_monitor_c0\pf_init_monitor_c0_0\pf_init_monitor_c0_pf_init_monitor_c0_0_pf_init_monitor.v":107:12:107:25|Blackbox BANKCTRL_GPIO is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_init_monitor_c0\pf_init_monitor_c0_0\pf_init_monitor_c0_pf_init_monitor_c0_0_pf_init_monitor.v":86:12:86:25|Blackbox BANKCTRL_HSIO is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)
+@W: MT246 :"d:\adisan\polarfire_dsn_reader\libero_2025_1\component\work\pf_init_monitor_c0\pf_init_monitor_c0_0\pf_init_monitor_c0_pf_init_monitor_c0_0_pf_init_monitor.v":52:53:52:58|Blackbox INIT is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results)

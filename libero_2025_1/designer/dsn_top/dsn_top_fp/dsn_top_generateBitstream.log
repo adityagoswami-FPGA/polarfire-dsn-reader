@@ -1,0 +1,15 @@
+Software Version: 2025.1.0.14
+Opened 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top_fp\dsn_top.pro'
+PDB file 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top.pdb' has been loaded successfully.
+DESIGN : dsn_top;  CHECKSUM : D9C4;  PDB_VERSION : 1.9
+Info: Programming Interface selected is JTAG.
+Info: Design version: 0
+File/Folder 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top.ppd' will be overwritten.
+Successfully exported PPD file for currently secured device: 'D:\AdiSan\PolarFire_DSN_Reader\libero_2025_1\designer\dsn_top\dsn_top.ppd'; file programs Fabric and sNVM.
+Fabric component bitstream digest: 7115fb543a987b39dc7b0bf2944b12227fda49f9a913e8f15599df8c87f7f263
+sNVM component bitstream digest: 79dfc8f8733ab3227a151990d92f5f1338fe8053c53c26cc7616cd593c8fd566
+Entire bitstream digest: 6468ae447908a9154834ca2040b557f3dc62bd3b4a537238cd1169488c88461b
+Finished: Mon Dec 07 15:53:07 2026 (Elapsed time 00:01:31)
+
+Project saved.
+Project closed.
